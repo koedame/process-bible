@@ -153,3 +153,13 @@ test('when text sits between two comments on the same line, it is reported', () 
   const dir = rebuilt(`<!-- a --> ${CLAIM} <!-- b -->`);
   assertFinding(check(dir), 'raw-html', { path: at, message: /Markdown/ });
 });
+
+for (const [name, line] of [
+  ['an empty comment written as <!-->', '<!--> <b>bold</b> <!-- -->'],
+  ['a comment closed with --!>', '<!-- a --!> <b>bold</b> <!-- -->'],
+]) {
+  test(`when HTML follows ${name}, it is reported`, () => {
+    const dir = rebuilt(line);
+    assertFinding(check(dir), 'raw-html', { path: at, message: /Markdown/ });
+  });
+}

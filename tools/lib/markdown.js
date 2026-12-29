@@ -4,7 +4,7 @@ import { gfm } from 'micromark-extension-gfm';
 
 export const FOOTNOTE_REF = /\[\^([^\]\s]+)\](?!:)/g;
 
-const ONLY_COMMENTS = /^(?:\s|<!--(?:(?!-->)[\s\S])*-->)*$/;
+const ONLY_COMMENTS = /^(?:\s|<!--(?:-?>|(?!-?>)(?:(?!--!?>)[\s\S])*--!?>))*$/;
 
 export const parseTree = (markdown) => fromMarkdown(markdown, { extensions: [gfm()], mdastExtensions: [gfmFromMarkdown()] });
 

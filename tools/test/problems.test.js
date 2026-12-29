@@ -74,3 +74,10 @@ test('when a process cites a source inside "how", the problem page drops the mar
   build(dir);
   assert.match(read(dir, solved), /until something finishes\. From the proposer/);
 });
+
+test('when a source title ends with a backslash, the list on the problem page still links to it', () => {
+  const dir = validBundle();
+  edit(dir, 'processes/kanban-method.md', 'The Official Guide to the Kanban Method', 'The Guide\\');
+  build(dir);
+  assert.ok(read(dir, solved).includes('[The Guide\\\\](https://kanban.university/kanban-guide/)'));
+});

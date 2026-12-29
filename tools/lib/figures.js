@@ -91,10 +91,9 @@ export function figureYears(svg) {
 export const TAGS = /<(\/)?([A-Za-z][\w:.-]*)((?:\s+[\w:.-]+\s*=\s*(?:"[^"]*"|'[^']*'))*)\s*(\/)?>/g;
 const ELEMENTS = ['svg', 'title', 'style', 'rect', 'path', 'circle', 'polygon', 'text'];
 
-export function figureProblems(svg) {
+export function figureProblems(markup) {
+  if (/<[!?]/.test(markup)) return ['remove comments, processing instructions, CDATA and doctypes; a figure holds only what it draws.'];
   const problems = [];
-  if (/<[!?]/.test(svg)) problems.push('remove comments, processing instructions, CDATA and doctypes; a figure holds only what it draws.');
-  const markup = svg.replace(/<!--[\s\S]*?-->|<\?[\s\S]*?\?>|<!\[CDATA\[[\s\S]*?\]\]>/g, '');
   const open = [];
   let roots = 0;
   let broken = markup.replace(TAGS, '').includes('<');

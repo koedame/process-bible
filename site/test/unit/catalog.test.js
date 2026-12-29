@@ -136,3 +136,7 @@ test('when a starter kit is read as a page or as Markdown, the note for all kits
     for (const text of [kit.body, kit.text]) assert.ok(text.includes(`## Hand it to your agent\n\n${note}\n\n`), kit.id);
   }
 });
+
+test('when removing one comment leaves another behind, the Markdown version removes that one too', () => {
+  assert.ok(!rewrite('a <!<!-- x -->-- y --> b\n', 'guides', data).includes('<!--'));
+});

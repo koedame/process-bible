@@ -1,1 +1,2 @@
 bundle/**/index.md merge=union
+skills/process-bible/references/catalog/** linguist-generated=true

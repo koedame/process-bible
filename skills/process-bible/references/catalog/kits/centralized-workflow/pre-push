@@ -1,0 +1,8 @@
+#!/bin/sh
+top=$(git rev-parse --show-toplevel) || exit 1
+cd "$top" || exit 1
+if [ ! -x ./check ]; then
+  echo "pre-push: add an executable file named check at the repository root that runs your tests" >&2
+  exit 1
+fi
+exec ./check

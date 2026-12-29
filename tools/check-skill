@@ -10,7 +10,8 @@ Puts the agent skill of <repository dir> (default: the repository that holds thi
 hand-written files in skills/process-bible/ and the catalog made from bundle/, and prints one line per problem:
   <file>: <how to fix>
 
-It fails when SKILL.md has bad frontmatter, when a link points to a file the skill does not hold, when a process page
+It fails when the catalog committed in skills/process-bible/references/catalog/ differs from the one the pages give
+(run build-skill), when SKILL.md has bad frontmatter, when a link points to a file the skill does not hold, when a process page
 gets no card, when a Markdown template does not end with a newline, when the skill's LICENSE differs from the
 repository's and when the skill is over 5 MB unpacked or over 512 files.
 

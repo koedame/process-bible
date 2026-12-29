@@ -1,0 +1,42 @@
+name: release
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Run ID of the passed pipeline run to release
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    environment: production
+    concurrency: production
+    steps:
+      - name: Check that the run passed on main
+        id: run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          set -eu
+          case "$RUN_ID" in ''|*[!0-9]*) echo "run_id must be a number" >&2; exit 1 ;; esac
+          info=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" --jq '[.conclusion, .head_branch, .event, .path, .head_sha] | join(" ")')
+          read -r conclusion branch event path sha <<< "$info"
+          if [ "$conclusion $branch $event $path" != "success main push .github/workflows/pipeline.yml" ]; then
+            echo "not a passed pipeline run on main: $info" >&2
+            exit 1
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.run.outputs.sha }}
+      - uses: actions/download-artifact@v8
+        with:
+          name: package
+          path: dist/
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: ./scripts/deploy.sh production
+      - run: ./scripts/smoke.sh production

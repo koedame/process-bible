@@ -1,0 +1,12 @@
+{
+  "consumer": "shop-web",
+  "request": { "method": "GET", "path": "/orders/42" },
+  "response": {
+    "status": 200,
+    "body": {
+      "id": 42,
+      "state": "paid",
+      "lines": [{ "sku": "A-1", "quantity": 2 }]
+    }
+  }
+}

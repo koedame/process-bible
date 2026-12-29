@@ -1,7 +1,7 @@
 ---
 type: Guide
 title: Use the catalog with an agent
-description: Install the skill, or point an agent at the Markdown version of any page and the file that lists them all.
+description: Install the skill with one or two commands, connect over MCP, or point an agent at the Markdown pages.
 x-pb-id: use-with-agents
 ---
 An agent can read this catalog without a browser.
@@ -11,18 +11,20 @@ An agent can read this catalog without a browser.
 The `process-bible` skill lets the agent on your machine look up and compare processes, suggest some for your
 situation, set one up in your repository and review the way you work now.
 
-Download [process-bible.zip](https://process-bible.koeda.me/skill/process-bible.zip). It holds one folder,
-`process-bible`.
-
-- **Claude Code, for all your projects:** unpack it into `~/.claude/skills/`.
-- **Claude Code, for one project:** unpack it into `.claude/skills/` at the root of the project.
-- **Claude.ai:** upload the zip file as a skill in the settings.
-- **Other agents:** unpack it anywhere, then tell the agent to read `process-bible/SKILL.md` and follow it.
+In Claude Code:
 
 ```bash
-mkdir -p ~/.claude/skills
-unzip process-bible.zip -d ~/.claude/skills/
+claude plugin marketplace add koedame/process-bible
+claude plugin install koedame@process-bible
 ```
+
+In Codex, Cursor, GitHub Copilot, Gemini CLI and other agents, use the [skills CLI](https://github.com/vercel-labs/skills). It needs Node.js and asks which agents to install for:
+
+```bash
+npx skills add koedame/process-bible
+```
+
+In Claude Desktop and claude.ai, upload [process-bible.zip](https://process-bible.koeda.me/skill/process-bible.zip) as a skill in the settings. For any other agent, unpack the zip file and tell the agent to read `process-bible/SKILL.md` and follow it.
 
 Then describe your situation in your own words:
 
@@ -31,8 +33,16 @@ We are five people, and every release brings new bugs. What should we change?
 ```
 
 The skill carries the lists of processes, problems and situations, one card per process, the comparison, combination
-and tool pages and the starter kits, so it also works without network access. To get newer pages, delete the folder and unpack a new download. The skill files are released under
+and tool pages and the starter kits, so it also works without network access. The skill files are released under
 the MIT License.
+
+### Get newer pages
+
+| Installed with | Update with |
+|---|---|
+| Claude Code | `claude plugin marketplace update process-bible`, then `claude plugin update koedame@process-bible` |
+| The skills CLI | `npx skills update process-bible` |
+| The zip file | Replace the folder, or the uploaded skill, with a new download |
 
 ## Without the skill
 
@@ -53,9 +63,9 @@ Other clients take the same address as a remote server.
 
 The server also serves the `process-bible` skill, through the
 [skills extension](https://modelcontextprotocol.io/extensions/skills/overview) of MCP, so a client that supports the
-extension can load it without the zip file. Claude Code does so only in some versions, plans and kinds of session:
+extension can load it without installing anything. Claude Code does so only in some versions, plans and kinds of session:
 see [its conditions](https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers). Where they are not met, install
-the skill from the zip file.
+the skill as above.
 
 | Tool | What it returns |
 |---|---|

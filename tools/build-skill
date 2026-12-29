@@ -1,18 +1,18 @@
 #!/usr/bin/env node
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SKILL_NAME, skillFiles } from './lib/skill.js';
+import { hasSkill, SKILL_NAME, writeCatalog } from './lib/skill.js';
 
-const USAGE = `Usage: build-skill [--catalog <file>] <output dir> [<repository dir>]
+const USAGE = `Usage: build-skill [--catalog <file>] [<repository dir>]
 
-Writes the agent skill, as the site serves it, to <output dir>/process-bible/, to try it on your machine. It takes the
-hand-written files from skills/process-bible/ and makes the catalog from the pages in bundle/. It does not write over
-a folder that exists. Inside the repository, use a directory that git ignores, such as ../dist.
+Writes the catalog the agent skill carries, skills/process-bible/references/catalog/, from the pages in bundle/ of
+<repository dir> (default: the repository that holds this script). It replaces the whole directory, so do not edit the
+files in it by hand. Run it after build-index and commit what it changes together with the page.
 
   --catalog <file>  list of the processes the site will cover (default: ./catalog.json)
 
-Exit status: 0 written, 1 the folder exists, 2 usage error.`;
+Exit status: 0 written, 1 the repository has no skill, 2 usage error.`;
 
 const here = (path) => fileURLToPath(new URL(path, import.meta.url));
 const args = process.argv.slice(2);
@@ -22,18 +22,14 @@ if (args.includes('--help')) {
 }
 let catalogFile = here('./catalog.json');
 if (args[0] === '--catalog' && args[1]) catalogFile = args.splice(0, 2)[1];
-if (args.length < 1 || args.length > 2 || args[0].startsWith('-')) {
+if (args.length > 1 || args[0]?.startsWith('-')) {
   console.error(USAGE);
   process.exit(2);
 }
-const target = resolve(args[0], SKILL_NAME);
-if (existsSync(target)) {
-  console.error(`${target} exists; delete it or choose another directory.`);
+const repo = resolve(args[0] ?? here('..'));
+if (!hasSkill(resolve(repo, 'skills', SKILL_NAME))) {
+  console.error(`${repo} has no skills/${SKILL_NAME}/SKILL.md.`);
   process.exit(1);
 }
-const files = skillFiles(resolve(args[1] ?? here('..')), JSON.parse(readFileSync(catalogFile, 'utf8')));
-for (const [rel, data] of files) {
-  mkdirSync(dirname(join(target, rel)), { recursive: true });
-  writeFileSync(join(target, rel), data);
-}
-console.log(`${files.size} skill files written to ${target}`);
+const written = writeCatalog(repo, JSON.parse(readFileSync(catalogFile, 'utf8')));
+console.log(`${written} catalog files written to skills/${SKILL_NAME}/`);

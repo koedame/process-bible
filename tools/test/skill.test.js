@@ -4,7 +4,7 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, write
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { checkSkill, skillFiles } from '../lib/skill.js';
+import { checkSkill, skillFiles, writeCatalog } from '../lib/skill.js';
 import { catalog, edit, tempDir, validBundle, write, read } from './helpers.js';
 
 const tool = (name) => fileURLToPath(new URL(`../${name}`, import.meta.url));
@@ -42,20 +42,38 @@ function repo() {
   put(root, 'catalog.json', JSON.stringify(listed));
   const bundle = join(root, 'bundle');
   const args = ['--catalog', join(root, 'catalog.json')];
-  return { root, bundle, args, checkSkill: () => run('check-skill', [...args, root]), checkBundle: () => run('check-bundle', [...args, bundle]), buildIndex: () => run('build-index', [...args, bundle]) };
+  return { root, bundle, args, buildSkill: () => run('build-skill', [...args, root]), checkSkill: () => run('check-skill', [...args, root]), checkBundle: () => run('check-bundle', [...args, bundle]), buildIndex: () => run('build-index', [...args, bundle]) };
 }
 
-test('when a repository holds only the hand-written files of the skill, check-skill and check-bundle exit 0', () => {
+test('when the committed catalog is what build-skill wrote, check-skill and check-bundle exit 0', () => {
   const r = repo();
+  assert.equal(r.buildSkill().status, 0);
   assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
   assert.equal(r.checkBundle().status, 0, r.checkBundle().stdout);
 });
 
-test('when a page changes, the card changes with no command run in between', () => {
+test('when a page changes and build-skill has not run, the served card is new and check-skill names the committed one', () => {
   const r = repo();
+  r.buildSkill();
   assert.match(skillFile(r.root, CARD), /then agree on a limit for each one\./);
   edit(r.bundle, 'processes/kanban-method.md', 'then agree on a limit for each one.', 'then set a limit.');
   assert.match(skillFile(r.root, CARD), /then set a limit\./);
+  const result = r.checkSkill();
+  assert.equal(result.status, 1);
+  assert.match(result.stdout, /catalog\/processes\/kanban-method\.md: differs from what bundle\/ gives; run \.\/build-skill/);
+  r.buildSkill();
+  assert.match(readFileSync(join(r.root, CARD_ON_DISK), 'utf8'), /then set a limit\./);
+  assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
+});
+
+test('when the committed catalog holds a card for a page that is gone, check-skill names it and build-skill removes it', () => {
+  const r = repo();
+  r.buildSkill();
+  const gone = 'skills/process-bible/references/catalog/processes/gone.md';
+  put(r.root, gone, '# Gone\n');
+  assert.match(r.checkSkill().stdout, /processes\/gone\.md: differs from what bundle\/ gives/);
+  r.buildSkill();
+  assert.equal(existsSync(join(r.root, gone)), false);
   assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
 });
 
@@ -83,13 +101,16 @@ test('when a process page gets no card, check-skill names the page', () => {
 });
 
 test('when the skill is larger than the limit, check-skill says by how much', () => {
-  const { findings } = checkSkill(repo().root, listed, { maxBytes: 100 });
+  const { root } = repo();
+  writeCatalog(root, listed);
+  const { findings } = checkSkill(root, listed, { maxBytes: 100 });
   assert.equal(findings.length, 1);
   assert.match(findings[0].message, /^\d+ bytes unpacked, over the limit of 100;/);
 });
 
 test('when the skill holds more files than the limit, check-skill says how many', () => {
   const { root } = repo();
+  writeCatalog(root, listed);
   const count = skillFiles(root, listed).size;
   assert.deepEqual(checkSkill(root, listed, { maxFiles: count }).findings, []);
   const { findings } = checkSkill(root, listed, { maxFiles: count - 1 });
@@ -106,24 +127,22 @@ test('when the skill has more than 512 files, check-skill fails', () => {
   assert.match(result.stdout, /513 files, over the limit of 512;/);
 });
 
-test('when build-skill is given an empty directory, it writes every file of the skill into a process-bible folder', () => {
+test('when build-skill runs, the folder on disk holds exactly the files the site serves', () => {
   const r = repo();
-  const out = tempDir('pb-out-');
-  const result = run('build-skill', [...r.args, out, r.root]);
+  const result = r.buildSkill();
   assert.equal(result.status, 0, result.stderr);
   const files = skillFiles(r.root, listed);
-  for (const [rel, data] of files) assert.ok(readFileSync(join(out, 'process-bible', rel)).equals(data), rel);
-  assert.equal(readdirSync(join(out, 'process-bible'), { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).length, files.size);
+  const folder = join(r.root, 'skills/process-bible');
+  for (const [rel, data] of files) assert.ok(readFileSync(join(folder, rel)).equals(data), rel);
+  assert.equal(readdirSync(folder, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).length, files.size);
 });
 
-test('when the folder build-skill would write already exists, it stops and leaves it as it was', () => {
-  const r = repo();
-  const out = tempDir('pb-out-');
-  put(out, 'process-bible/SKILL.md', 'mine\n');
-  const result = run('build-skill', [...r.args, out, r.root]);
+test('when the repository has no skill, build-skill writes nothing and says so', () => {
+  const root = tempDir('pb-none-');
+  const result = run('build-skill', [root]);
   assert.equal(result.status, 1);
-  assert.match(result.stderr, /process-bible exists/);
-  assert.equal(readFileSync(join(out, 'process-bible/SKILL.md'), 'utf8'), 'mine\n');
+  assert.match(result.stderr, /has no skills\/process-bible\/SKILL\.md/);
+  assert.deepEqual(readdirSync(root), []);
 });
 
 test('when a process is in the bundle, the lists name it with its problems and the situations where it fits or strains', () => {
@@ -177,14 +196,15 @@ Copy [the board](kanban-method/board.md) and [the log](kanban-method/flow-log.cs
   const kit = skillFile(r.root, 'references/catalog/kits/kanban-method.md');
   assert.match(kit, /\[the page\]\(\.\.\/processes\/kanban-method\.md\)/);
   assert.match(kit, /\[the problem\]\(https:\/\/process-bible\.koeda\.me\/problems\/too-much-wip\.md\)/);
-  assert.match(kit, /\[the board\]\(kanban-method\.md#boardmd\)/);
+  assert.match(kit, /\[the board\]\(kanban-method\.md#file-boardmd\)/);
   assert.match(kit, /\[the log\]\(kanban-method\/flow-log\.csv\)/);
-  assert.match(kit, /## Template files\n\n[^\n]+\n\n### board\.md\n\n````markdown\n/);
+  assert.match(kit, /## Template files\n\n[^\n]+\n\n### File: board\.md\n\n````markdown\n/);
   assert.ok(kit.includes(`\n\`\`\`\`markdown\n${BOARD_MD}\`\`\`\`\n`), kit);
   const files = skillFiles(r.root, listed);
   assert.equal(files.has('references/catalog/kits/kanban-method/board.md'), false);
   assert.equal(files.get('references/catalog/kits/kanban-method/flow-log.csv').toString('utf8'), 'item,started\n');
   assert.match(skillFile(r.root, 'references/catalog/processes.md'), /kanban-method.*starter kit/);
+  r.buildSkill();
   assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
 });
 
@@ -245,6 +265,7 @@ test('when a kit template is a dot file, the skill ships it, and a .DS_Store bes
   const files = skillFiles(r.root, listed);
   assert.equal(files.get('references/catalog/kits/kanban-method/.editorconfig').toString('utf8'), 'indent_size = 2\n');
   assert.equal(files.has('references/catalog/kits/kanban-method/.DS_Store'), false);
+  r.buildSkill();
   assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
 });
 
@@ -278,6 +299,7 @@ test('when a kit links from the root of the bundle, the link resolves in the ski
   const kit = skillFile(r.root, KIT);
   assert.match(kit, /\[the page\]\(\.\.\/processes\/kanban-method\.md\)/);
   assert.match(kit, /\[the problem\]\(https:\/\/process-bible\.koeda\.me\/problems\/too-much-wip\.md\)/);
+  r.buildSkill();
   assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
 });
 
@@ -367,6 +389,7 @@ test('when the bundle has comparison, combination and tool pages, the skill carr
   assert.match(skillFile(r.root, COMBINE), /\[the comparison\]\(\.\.\/compare\/kanban-vs-scrum\.md\)/);
   assert.match(skillFile(r.root, COMBINE), /These work together\./);
   assert.match(skillFile(r.root, TOOL), /Columns with limits\./);
+  r.buildSkill();
   assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
 });
 
@@ -431,6 +454,7 @@ test('when a candidate is covered on a process page, the skill links its card fr
   put(r.bundle, 'en/guides/inclusion.md', '---\ntype: Guide\ntitle: What gets in\nx-pb-id: inclusion\n---\nCriteria.\n\n## Covered on another page\n\n* **Kanban board:** Counted under [Kanban Method](../processes/kanban-method.md). The same method.\n');
   const list = skillFile(r.root, 'references/catalog/left-out.md');
   assert.match(list, /\* \*\*Kanban board:\*\* Counted under \[Kanban Method\]\(processes\/kanban-method\.md\)\. The same method\./);
+  r.buildSkill();
   assert.equal(r.checkSkill().status, 0);
 });
 

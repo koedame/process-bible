@@ -152,7 +152,7 @@ some way and something hurts (**Review**).
    configuration, pull request and issue templates, and history (how long branches live, how often releases are
    tagged). Only read. Ask about what you cannot see, such as boards, meetings and who decides.
 3. If the card links a starter kit, follow it: what must be true before you start, then the smallest version, the
-   templates and the first day. For a template under "Template files", make a file with the name in its heading
+   templates and the first day. For a template under "Template files", make a file with the name its heading gives
    from the lines between the fences. Fit the templates to their tools and names. A card may say the process is started as
    part of another: say so, and follow that kit.
 4. If there is no kit, say so as under "When the catalog has nothing". If the card does not say "nothing to start",

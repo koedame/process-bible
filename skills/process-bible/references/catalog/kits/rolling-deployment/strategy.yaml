@@ -1,0 +1,18 @@
+spec:
+  revisionHistoryLimit: 10
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    spec:
+      containers:
+        - name: TODO-container-name
+          image: TODO-registry/TODO-image:TODO-tag
+          readinessProbe:
+            httpGet:
+              path: /TODO-ready
+              port: 8080
+            periodSeconds: 5
+            failureThreshold: 3

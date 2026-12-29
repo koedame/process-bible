@@ -1,0 +1,9 @@
+{
+  "name": "koedame",
+  "description": "Look up, compare, choose, start and review ways of working, from the Process Bible catalog that cites its sources: the process-bible skill, with the whole catalog in it.",
+  "author": { "name": "koedame" },
+  "homepage": "https://process-bible.koeda.me/",
+  "repository": "https://github.com/koedame/process-bible",
+  "license": "MIT",
+  "keywords": ["process", "agile", "scrum", "kanban", "software-development", "product-management", "design"]
+}

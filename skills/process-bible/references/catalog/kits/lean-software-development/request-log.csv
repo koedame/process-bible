@@ -1,0 +1,2 @@
+item,requester,requested_on,answer,promised_on,released_on,hours_of_work,total_working_hours,flow_efficiency_percent,got_the_result
+EXAMPLE delete before use,sales,2027-01-04,date,2027-01-15,2027-01-15,8,80,10,yes

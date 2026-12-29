@@ -1,0 +1,14 @@
+Subject: [PATCH 0/3] retry: stop retrying requests that cannot succeed
+
+The client retries every failed request five times, including ones the
+server rejects as invalid. This series retries only timeouts and server
+errors.
+
+Patch 1 adds a test that shows the current behavior.
+Patch 2 moves the retry rule into one function.
+Patch 3 changes the rule and the test.
+
+Changes since v1:
+- Patch 3: retry on connection reset too, as suggested on the list.
+
+Tested with the full test suite on Linux.

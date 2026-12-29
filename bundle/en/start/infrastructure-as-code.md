@@ -73,7 +73,7 @@ Put this repository's infrastructure under infrastructure as code. Work only on 
 1. Read the README, the deployment and setup scripts, the CI configuration and any existing definition files. Name the tool already in use. If there is none, choose the one the scripts fit best, say why in infra/README.md and mark it as a proposal.
 2. Write definitions under infra/ only for what the repository shows. Write TODO for unknown values. No secrets in any file.
 3. In infra/check.sh, put the tool's format check and validate commands, and a secret scan if one is available. The script must fail when a command is missing, not skip it.
-4. Make sure .github/workflows/infra-check.yml runs infra/check.sh on pull requests, installing the tool first. Create it if it is missing.
+4. Make sure .github/workflows/infra-check.yml runs infra/check.sh on pull requests, installing the tool first. Create it if it is missing, with only the permission contents: read.
 5. Make sure .github/pull_request_template.md asks for the preview output and how to undo. Create it if it is missing.
 6. Do not ask me questions. End with what exists in the live system that the files do not yet describe, as far as the scripts show, and what I must do myself.
 ```

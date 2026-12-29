@@ -70,7 +70,7 @@ Set up Trunk-Based Development files for this repository. Work only on files; do
 
 1. Read the README, build files and CI configuration. List the remote branches and the date of their last commit, and change none of them.
 2. Create scripts/check.sh (set -eu) with the real build and test commands, make it executable, run it and report how long it took. If there are no tests, make it exit 1 with a message. If you cannot make a file executable, leave it as it is and tell me the command to run.
-3. Create .github/workflows/ci.yml with one job named check, on push to main and on pull_request, that installs what the script needs and runs it. Use a current major version of each action.
+3. Create .github/workflows/ci.yml with one job named check, on push to main and on pull_request, that installs what the script needs and runs it. Use a current major version of each action. Give the workflow only the permission contents: read.
 4. Create docs/trunk.md with these rules: one trunk, main; a branch lasts two days at most and has one owner; run scripts/check.sh before every push; review as soon as a change is ready; fix or revert a red trunk before new work; unfinished work is hidden behind a flag listed in docs/flags.md; releases are cut from the trunk.
 5. Create docs/flags.md: a table of flag, what it hides, owner, added on, remove by. List only flags you find in the code.
 6. Do not ask me questions. End by listing old branches, what I must decide and the settings I must change.

@@ -85,8 +85,9 @@ build; a list of defects marked "fix now" or "may wait".
    product. If there is none, write TODO and say what is missing.
 3. If there is such a command, add a daily scheduled job that runs it, in the CI
    system the repository already uses. If it has no CI and is on GitHub, add
-   .github/workflows/daily-build.yml with a schedule and a manual trigger and
-   actions/checkout@v7. Do not change existing jobs.
+   .github/workflows/daily-build.yml with a schedule, a manual trigger,
+   actions/checkout@v7 and only the permission contents: read. Do not change
+   existing jobs.
 4. In milestone-plan.md list candidate features found in the files, marked
    "proposed", with the source file. Leave dates and owners as TODO.
 5. In stabilization.md list known defects found in the files. Leave the choice

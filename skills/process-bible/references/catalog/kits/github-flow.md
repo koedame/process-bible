@@ -67,7 +67,7 @@ Set up GitHub Flow files for this repository. Work only on files; do not push, d
 
 1. Read the README, the build files, the CI configuration and any deploy script.
 2. Create scripts/check.sh (set -eu) with the real build and test commands, make it executable and run it. If there are no tests, make it exit 1 with a message. If you cannot make a file executable, leave it as it is and tell me the command to run.
-3. Create .github/workflows/ci.yml with one job named check that runs on push and pull_request, installs what the script needs and runs it. Use a current major version of each action.
+3. Create .github/workflows/ci.yml with one job named check that runs on push and pull_request, installs what the script needs and runs it. Use a current major version of each action. Give the workflow only the permission contents: read.
 4. Create .github/pull_request_template.md asking: what changes and why, how it was tested, how to undo it.
 5. Create docs/deploy.md: branch from main, open a pull request, one approval, then the order of merge and deploy, the exact deploy command, how to verify and how to go back. Take commands only from the repository; write TODO where there is none, including the order if nothing shows it.
 6. Do not ask me questions. End by listing what I must decide and the settings I must change.

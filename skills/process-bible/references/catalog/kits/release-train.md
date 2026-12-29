@@ -67,7 +67,7 @@ Set up a release train in this repository. Work only on files; do not push or cr
 2. Create docs/release-schedule.md with a table of departure date, freeze date, release owner, what rode and what missed. Use TODO for dates and names you do not know.
 3. Create docs/release-rules.md: the date does not move; the release branch is cut on the departure date, not on the freeze date; from the freeze date no new feature joins that train and it takes the next one; after departure only fixes go on the release branch; each fix also goes to main; who may approve an urgent fix, and how.
 4. Create scripts/cut-train.sh (POSIX sh, executable) that takes a date YYYY-MM-DD, fetches origin, refuses to overwrite an existing branch, creates release/<date> from origin/main and pushes it. If you cannot make a file executable, leave it as it is and tell me the command to run.
-5. If CI runs only on main, add release/** to its push branches.
+5. If the tests run only on main, make them run on pushes to release/** too. Do this only for workflows that build and test. If a workflow also deploys, publishes or uses secrets, leave it as it is and tell me, so that a release branch cannot start a deployment.
 6. Do not ask me questions. End by listing what I must decide and the settings I must change.
 ```
 

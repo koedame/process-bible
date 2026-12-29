@@ -67,7 +67,7 @@ The guide treats an incident as an unplanned service event. It becomes a problem
 
 ## Hand it to your agent
 
-Save the three templates into `docs/service/` in your repository, then paste this to your coding agent.
+Save the three templates into `docs/service/` in your repository, then paste this to your coding agent. If other people can read the repository, keep the filled log and change records in a private place, because they name people and list faults that are still open.
 
 ```text
 Set up service management records for this repository. The templates are in

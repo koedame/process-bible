@@ -66,7 +66,7 @@ NASA's guide lists eight steps. **Our reading:** the smallest version that is st
 
 ## Hand it to your agent
 
-Save the two templates into `docs/aar/` in your repository, then paste this to your coding agent.
+Save the two templates into `docs/aar/` in your repository, then paste this to your coding agent. If other people can read the repository, keep the filled records in a private place, because they hold what real people said and did.
 
 ```text
 Set up after action review files for this repository. The templates are in

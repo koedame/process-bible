@@ -15,6 +15,11 @@ It fails when the catalog committed in skills/process-bible/references/catalog/ 
 gets no card, when a Markdown template does not end with a newline, when the skill's LICENSE differs from the
 repository's, when the skill holds a symbolic link and when the skill is over 5 MB unpacked or over 512 files.
 
+The plugin's source is the root of the repository, so it also fails when the root holds something Claude Code loads
+from a plugin (hooks, commands, agents, bin, .mcp.json, settings.json and the like), when skills/ holds a second
+directory, when a manifest in .claude-plugin/ has a key beyond those that describe the plugin and when a plugin of
+the marketplace has another source than "./".
+
   --catalog <file>  list of the processes the site will cover (default: ./catalog.json)
 
 Exit status: 0 clean, 1 problems found, 2 usage error.`;

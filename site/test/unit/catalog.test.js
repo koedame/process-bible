@@ -7,6 +7,7 @@ import { appearsIn, loadCatalog, relationsOf } from '../../src/lib/catalog.js';
 import { rewrite } from '../../src/lib/markdown-pages.js';
 import { inlineFigure } from '../../src/lib/figure.js';
 import { citations, renderBody, renderPage } from '../../src/lib/render.js';
+import { TYPES } from '../../../tools/lib/schema.js';
 import { resolveLink } from '../../src/lib/urls.js';
 
 const data = loadCatalog();
@@ -126,4 +127,12 @@ test('when a comparison or a tool page names a process, the process knows where 
   const page = (id, extra) => ({ id, title: id, data: extra });
   const fake = { sections: { compare: [page('a', { 'x-pb-items': ['scrum', 'kanban-method'] })], combine: [], tools: [page('t', { 'x-pb-implements': [{ process: 'scrum' }] })] } };
   assert.deepEqual(appearsIn(fake, 'scrum').map((item) => `${item.section}/${item.page.id}`), ['compare/a', 'tools/t']);
+});
+
+test('when a starter kit is read as a page or as Markdown, the note for all kits comes before what it tells the reader to save', () => {
+  const { note } = TYPES.start;
+  assert.ok(data.sections.start.length > 0);
+  for (const kit of data.sections.start) {
+    for (const text of [kit.body, kit.text]) assert.ok(text.includes(`## Hand it to your agent\n\n${note}\n\n`), kit.id);
+  }
 });

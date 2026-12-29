@@ -4,6 +4,8 @@
 
 What you need to start one process: steps and templates.
 
+Before you write down people's names or what they said, flaws that are not fixed yet or production data, check whether the repository is public. If it is, keep the filled files in a private place instead. An agent doing this for someone leaves them out of the repository and tells that person.
+
 * [Continuous Discovery starter kit](continuous-discovery.md) - One outcome, weekly customer interviews and an opportunity solution tree for one product trio.
 * [Customer Development starter kit](customer-development.md) - Written hypotheses, founder interviews with likely buyers, and a record of what each conversation disproved.
 * [Dual-track agile starter kit](dual-track-agile.md) - One team that tests ideas and builds software side by side, with a board for both and a rule for what crosses between them.

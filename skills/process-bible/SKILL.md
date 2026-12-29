@@ -157,9 +157,12 @@ some way and something hurts (**Review**).
    part of another: say so, and follow that kit.
 4. If there is no kit, say so as under "When the catalog has nothing". If the card does not say "nothing to start",
    work from its "How to adopt it" and "How it goes wrong", and mark every file you draft as your own.
-5. Propose the changes as a list: file or setting, what changes, why. Apply only what they approve. Do not change
+5. Before you write a filled template that will hold people's names or what they said, flaws that are not fixed yet
+   or production data, check whether the repository is public. If it is, or you cannot tell, do not put the file
+   there, and tell them.
+6. Propose the changes as a list: file or setting, what changes, why. Apply only what they approve. Do not change
    settings on a hosted service, invite people or push without asking.
-6. End with the rows marked as straining that apply to them, also when they approved the changes in advance, and with
+7. End with the rows marked as straining that apply to them, also when they approved the changes in advance, and with
    what to look at after two weeks to tell whether it is working.
 
 ## Review

@@ -62,7 +62,7 @@ Watching the load, comparing the two paths and adding the entry point once perfo
 
 ## Hand it to your agent
 
-Save the two templates into `docs/dark-launch/`, then paste this to your coding agent, naming the code to shadow if you have chosen it.
+Save the two templates into `docs/dark-launch/`, then paste this to your coding agent, naming the code to shadow if you have chosen it. If other people can read the repository, keep the filled plan and comparison log in a private place, because they can hold production data and name side effects that are not yet disabled.
 
 ```text
 Prepare a dark launch for this repository. Templates may be in docs/dark-launch/:

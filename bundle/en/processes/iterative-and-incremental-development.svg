@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 594" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Incremental adds parts, iterative redoes them, and a blend does both: three schematic schedules on one time axis</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="594"/>
+  <text x="20" y="24" class="strong">Count the dots on a row: how many times that part is looked at.</text>
+  <text x="20" y="44" class="note">Schematic. A line shows which part is worked on in a period, not how much effort.</text>
+  <text x="20" y="82" class="strong">Incremental: add one part at a time</text>
+  <text x="700" y="82" class="note" text-anchor="end">each part is looked at once</text>
+  <rect class="period" x="122" y="92" width="140" height="104" rx="4"/>
+  <rect class="period" x="266" y="92" width="140" height="104" rx="4"/>
+  <rect class="period" x="410" y="92" width="140" height="104" rx="4"/>
+  <rect class="period" x="554" y="92" width="140" height="104" rx="4"/>
+  <text x="20" y="131">part A</text>
+  <text x="20" y="159">part B</text>
+  <text x="20" y="187">part C</text>
+  <path class="work" d="M134 126L250 126"/>
+  <circle class="ink-fill" cx="250" cy="126" r="6"/>
+  <text x="134" y="120" class="on-work">build</text>
+  <path class="work" d="M278 154L394 154"/>
+  <circle class="ink-fill" cx="394" cy="154" r="6"/>
+  <text x="278" y="148" class="on-work">build</text>
+  <path class="work" d="M422 182L538 182"/>
+  <circle class="ink-fill" cx="538" cy="182" r="6"/>
+  <text x="422" y="176" class="on-work">build</text>
+  <path class="measure" d="M120 210H552M120 205V215M552 205V215"/>
+  <text x="562" y="214" class="note">all parts first exist</text>
+  <text x="20" y="246" class="strong">Iterative: redo the same whole</text>
+  <text x="700" y="246" class="note" text-anchor="end">each part is looked at three times</text>
+  <rect class="period" x="122" y="256" width="140" height="104" rx="4"/>
+  <rect class="period" x="266" y="256" width="140" height="104" rx="4"/>
+  <rect class="period" x="410" y="256" width="140" height="104" rx="4"/>
+  <rect class="period" x="554" y="256" width="140" height="104" rx="4"/>
+  <text x="20" y="295">part A</text>
+  <text x="20" y="323">part B</text>
+  <text x="20" y="351">part C</text>
+  <path class="work" d="M134 290L250 290"/>
+  <circle class="ink-fill" cx="250" cy="290" r="6"/>
+  <text x="134" y="284" class="on-work">build</text>
+  <path class="work" d="M134 318L250 318"/>
+  <circle class="ink-fill" cx="250" cy="318" r="6"/>
+  <text x="134" y="312" class="on-work">build</text>
+  <path class="work" d="M134 346L250 346"/>
+  <circle class="ink-fill" cx="250" cy="346" r="6"/>
+  <text x="134" y="340" class="on-work">build</text>
+  <path class="loop" d="M278 290L394 290"/>
+  <circle class="ink-fill" cx="394" cy="290" r="6"/>
+  <text x="278" y="284" class="on-loop">redo</text>
+  <path class="loop" d="M278 318L394 318"/>
+  <circle class="ink-fill" cx="394" cy="318" r="6"/>
+  <text x="278" y="312" class="on-loop">redo</text>
+  <path class="loop" d="M278 346L394 346"/>
+  <circle class="ink-fill" cx="394" cy="346" r="6"/>
+  <text x="278" y="340" class="on-loop">redo</text>
+  <path class="loop" d="M422 290L538 290"/>
+  <circle class="ink-fill" cx="538" cy="290" r="6"/>
+  <text x="422" y="284" class="on-loop">redo</text>
+  <path class="loop" d="M422 318L538 318"/>
+  <circle class="ink-fill" cx="538" cy="318" r="6"/>
+  <text x="422" y="312" class="on-loop">redo</text>
+  <path class="loop" d="M422 346L538 346"/>
+  <circle class="ink-fill" cx="538" cy="346" r="6"/>
+  <text x="422" y="340" class="on-loop">redo</text>
+  <path class="measure" d="M120 374H264M120 369V379M264 369V379"/>
+  <text x="274" y="378" class="note">all parts first exist, still rough</text>
+  <text x="20" y="410" class="strong">Both: add a part, and redo the one before</text>
+  <text x="700" y="410" class="note" text-anchor="end">each part is looked at twice</text>
+  <rect class="period" x="122" y="420" width="140" height="104" rx="4"/>
+  <rect class="period" x="266" y="420" width="140" height="104" rx="4"/>
+  <rect class="period" x="410" y="420" width="140" height="104" rx="4"/>
+  <rect class="period" x="554" y="420" width="140" height="104" rx="4"/>
+  <text x="20" y="459">part A</text>
+  <text x="20" y="487">part B</text>
+  <text x="20" y="515">part C</text>
+  <path class="work" d="M134 454L250 454"/>
+  <circle class="ink-fill" cx="250" cy="454" r="6"/>
+  <text x="134" y="448" class="on-work">build</text>
+  <path class="loop" d="M278 454L394 454"/>
+  <circle class="ink-fill" cx="394" cy="454" r="6"/>
+  <text x="278" y="448" class="on-loop">redo</text>
+  <path class="work" d="M278 482L394 482"/>
+  <circle class="ink-fill" cx="394" cy="482" r="6"/>
+  <text x="278" y="476" class="on-work">build</text>
+  <path class="loop" d="M422 482L538 482"/>
+  <circle class="ink-fill" cx="538" cy="482" r="6"/>
+  <text x="422" y="476" class="on-loop">redo</text>
+  <path class="work" d="M422 510L538 510"/>
+  <circle class="ink-fill" cx="538" cy="510" r="6"/>
+  <text x="422" y="504" class="on-work">build</text>
+  <path class="loop" d="M566 510L682 510"/>
+  <circle class="ink-fill" cx="682" cy="510" r="6"/>
+  <text x="566" y="504" class="on-loop">redo</text>
+  <path class="measure" d="M120 538H552M120 533V543M552 533V543"/>
+  <text x="562" y="542" class="note">all parts first exist</text>
+  <path class="axis" d="M120 570L698 570"/>
+  <polygon class="axis-head" points="704,570 696.8,566.5 696.8,573.5"/>
+  <text x="704" y="587" class="note" text-anchor="end">time</text>
+</svg>

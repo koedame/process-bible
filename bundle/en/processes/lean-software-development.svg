@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" data-pb-shows="time feedback-delay wip-limit" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Lean Software Development: the same hands-on work with a long wait and with a short one</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="460"/>
+  <text x="20" y="24" class="strong">At 10% flow efficiency, work waits nine times its length; above 50%, less than once.</text>
+  <text x="20" y="44" class="note">Schematic. Flow efficiency (working time ÷ total time): figures from a 2019 essay, not measured here.</text>
+  <text x="20" y="84" class="strong">Typical software process: about 10% flow efficiency</text>
+  <path class="loop" d="M140 176C248 101.5 572 101.5 680 176"/>
+  <polygon class="loop-head" points="680,176 676,169 672.1,174.8"/>
+  <text x="410" y="111" class="on-loop" text-anchor="middle">from request to release, before customers can respond</text>
+  <rect class="card" x="30" y="184" width="56" height="18" rx="3"/>
+  <rect class="card" x="33" y="179" width="56" height="18" rx="3"/>
+  <rect class="card" x="36" y="174" width="56" height="18" rx="3"/>
+  <rect class="card" x="39" y="169" width="56" height="18" rx="3"/>
+  <rect class="card" x="42" y="164" width="56" height="18" rx="3"/>
+  <text x="20" y="224" class="note">backlog of</text>
+  <text x="20" y="240" class="note">requests</text>
+  <rect class="wait-fill" x="140" y="181" width="540" height="18"/>
+  <path class="work" d="M140 190L153.5 190"/>
+  <path class="work" d="M294 190L307.5 190"/>
+  <path class="work" d="M476 190L489.5 190"/>
+  <path class="work" d="M666.5 190L680 190"/>
+  <text x="146.8" y="218" class="on-work" text-anchor="middle">design</text>
+  <text x="300.8" y="218" class="on-work" text-anchor="middle">develop</text>
+  <text x="482.8" y="218" class="on-work" text-anchor="middle">test</text>
+  <text x="673.3" y="218" class="on-work" text-anchor="middle">deploy</text>
+  <text x="395" y="218" class="on-wait" text-anchor="middle">waiting</text>
+  <circle class="ink-fill" cx="140" cy="190" r="6"/>
+  <path class="done" d="M680 190L680 160"/>
+  <polygon class="done-fill" points="680,160 694,165 680,170"/>
+  <text x="20" y="268" class="strong">Lean: should be over 50% flow efficiency</text>
+  <path class="loop" d="M140 340C159.6 294.8 218.5 294.8 238.2 340"/>
+  <polygon class="loop-head" points="238.2,340 238.5,332 232.1,334.8"/>
+  <text x="248.2" y="318" class="on-loop">released sooner, so customers can respond sooner</text>
+  <rect class="card" x="30" y="348" width="56" height="18" rx="3"/>
+  <rect class="card" x="33" y="343" width="56" height="18" rx="3"/>
+  <text x="20" y="388" class="note">small buffer</text>
+  <rect class="wait-fill" x="140" y="345" width="98" height="18"/>
+  <path class="work" d="M140 354L194 354"/>
+  <circle class="ink-fill" cx="140" cy="354" r="6"/>
+  <path class="done" d="M238.2 354L238.2 324"/>
+  <polygon class="done-fill" points="238.2,324 252.2,329 238.2,334"/>
+  <path class="reject" d="M119.5 393.5L128.5 402.5M119.5 402.5L128.5 393.5"/>
+  <path class="ghost" d="M124 362L124 392"/>
+  <text x="140" y="403" class="note">no capacity: the request is refused at once</text>
+  <text x="262.2" y="359" class="on-wait">the team accepts work only as fast as it finishes it</text>
+  <path class="axis" d="M140 434L698 434"/>
+  <polygon class="axis-head" points="704,434 696.8,430.5 696.8,437.5"/>
+  <text x="704" y="451" class="note" text-anchor="end">time from request</text>
+</svg>

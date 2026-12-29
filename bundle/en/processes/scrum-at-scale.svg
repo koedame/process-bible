@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time handoff feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Scrum@Scale: blocked work moves up daily, direction comes back at least once a Sprint</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">Impediments travel daily; priorities at least once a Sprint.</text>
+  <text x="20" y="44" class="note">Schematic of one Sprint. Straight arrows pass something on; the arc returns direction.</text>
+  <rect class="period" x="200" y="68" width="410" height="296" rx="4"/>
+  <text x="20" y="115">Executive MetaScrum</text>
+  <circle class="ink-fill" cx="220" cy="110" r="6"/>
+  <circle class="ink-fill" cx="650" cy="110" r="6"/>
+  <text x="20" y="185">Executive Action Team</text>
+  <text x="20" y="265">scaled Daily Scrum</text>
+  <text x="20" y="345">team Daily Scrums</text>
+  <circle class="ink-fill" cx="240" cy="340" r="6"/>
+  <circle class="ink-fill" cx="256" cy="260" r="6"/>
+  <path class="measure" d="M243 331L254 270"/>
+  <polygon class="ink-fill" points="254,270 249.3,276.5 256.1,277.7"/>
+  <circle class="ink-fill" cx="320" cy="340" r="6"/>
+  <circle class="ink-fill" cx="336" cy="260" r="6"/>
+  <path class="measure" d="M323 331L334 270"/>
+  <polygon class="ink-fill" points="334,270 329.3,276.5 336.1,277.7"/>
+  <circle class="ink-fill" cx="400" cy="340" r="6"/>
+  <circle class="ink-fill" cx="416" cy="260" r="6"/>
+  <path class="measure" d="M403 331L414 270"/>
+  <polygon class="ink-fill" points="414,270 409.3,276.5 416.1,277.7"/>
+  <circle class="ink-fill" cx="480" cy="340" r="6"/>
+  <circle class="ink-fill" cx="496" cy="260" r="6"/>
+  <path class="measure" d="M483 331L494 270"/>
+  <polygon class="ink-fill" points="494,270 489.3,276.5 496.1,277.7"/>
+  <circle class="ink-fill" cx="560" cy="340" r="6"/>
+  <circle class="ink-fill" cx="576" cy="260" r="6"/>
+  <path class="measure" d="M563 331L574 270"/>
+  <polygon class="ink-fill" points="574,270 569.3,276.5 576.1,277.7"/>
+  <path class="measure" d="M340 251L358 190"/>
+  <polygon class="ink-fill" points="358,190 352.6,195.9 359.3,197.9"/>
+  <circle class="ink-fill" cx="360" cy="180" r="6"/>
+  <path class="measure" d="M500 251L518 190"/>
+  <polygon class="ink-fill" points="518,190 512.6,195.9 519.3,197.9"/>
+  <circle class="ink-fill" cx="520" cy="180" r="6"/>
+  <text x="420" y="148" class="note" text-anchor="middle">what the teams cannot remove</text>
+  <path class="loop back" d="M220 118C224 144.6 236 356.6 240 330"/>
+  <polygon class="loop-head back" points="240,330 235.5,336.6 242.4,337.6"/>
+  <text x="228" y="90" class="on-loop">direction, at least once a Sprint</text>
+  <text x="405" y="388" class="note" text-anchor="middle">1 Sprint</text>
+  <path class="axis" d="M20 408L698 408"/>
+  <polygon class="axis-head" points="704,408 696.8,404.5 696.8,411.5"/>
+  <text x="704" y="425" class="note" text-anchor="end">time</text>
+</svg>

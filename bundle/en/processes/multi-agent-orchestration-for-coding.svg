@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" data-pb-shows="time branch-merge wip-limit handoff gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Multi-agent orchestration for coding: a lead splits work among parallel workers, and the results queue for one-at-a-time review</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="370"/>
+  <text x="20" y="24" class="strong">Workers run at once; the review takes one change at a time, as Willison describes.</text>
+  <text x="20" y="42" class="note">Schematic. Lengths are not measured. The thick bar is human review.</text>
+  <text x="20" y="185" class="strong">lead</text>
+  <circle class="commit" cx="100" cy="180" r="4.5"/>
+  <path class="work" d="M105 180C147.5 180 147.5 110 190 110"/>
+  <path class="work" d="M190 110L370 110"/>
+  <text x="280" y="100" text-anchor="middle">worker 1</text>
+  <circle class="commit" cx="370" cy="110" r="4.5"/>
+  <path class="measure" d="M376 110L460 172"/>
+  <polygon class="ink-fill" points="460,172 456.3,164.9 452.1,170.5"/>
+  <path class="work" d="M105 180C147.5 180 147.5 180 190 180"/>
+  <path class="work" d="M190 180L370 180"/>
+  <text x="280" y="170" text-anchor="middle">worker 2</text>
+  <circle class="commit" cx="370" cy="180" r="4.5"/>
+  <path class="measure" d="M376 180L453 180"/>
+  <polygon class="ink-fill" points="453,180 445.8,176.5 445.8,183.5"/>
+  <path class="work" d="M105 180C147.5 180 147.5 250 190 250"/>
+  <path class="work" d="M190 250L370 250"/>
+  <text x="280" y="240" text-anchor="middle">worker 3</text>
+  <circle class="commit" cx="370" cy="250" r="4.5"/>
+  <path class="measure" d="M376 250L449 198"/>
+  <polygon class="ink-fill" points="449,198 441.1,199.3 445.2,205"/>
+  <text x="466" y="134" class="on-wait" text-anchor="middle">results wait</text>
+  <rect class="card" x="455" y="184" width="30" height="18" rx="3"/>
+  <rect class="card" x="458" y="179" width="30" height="18" rx="3"/>
+  <rect class="card" x="461" y="174" width="30" height="18" rx="3"/>
+  <path class="measure" d="M504 180L560 180"/>
+  <polygon class="ink-fill" points="560,180 552.8,176.5 552.8,183.5"/>
+  <rect class="ink-fill" x="567" y="150" width="6" height="60"/>
+  <text x="570" y="138" text-anchor="middle">review</text>
+  <path class="measure" d="M580 180L640 180"/>
+  <polygon class="ink-fill" points="640,180 632.8,176.5 632.8,183.5"/>
+  <circle class="merge" cx="652" cy="180" r="6"/>
+  <text x="652" y="208" text-anchor="middle">merged</text>
+  <path class="axis" d="M20 336L698 336"/>
+  <polygon class="axis-head" points="704,336 696.8,332.5 696.8,339.5"/>
+  <text x="704" y="353" class="note" text-anchor="end">time</text>
+</svg>

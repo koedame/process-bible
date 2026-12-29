@@ -1,0 +1,30 @@
+#!/usr/bin/env node
+import { existsSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { drawnFigures } from './lib/drawn.js';
+import { readText } from './lib/load.js';
+
+const USAGE = `Usage: build-figures [<bundle dir>]
+
+Writes the SVG of every figure described in ./figures/ beside its page. The bundle directory defaults to ../bundle.`;
+
+const args = process.argv.slice(2);
+if (args.includes('--help')) {
+  console.log(USAGE);
+  process.exit(0);
+}
+if (args.length > 1 || args[0]?.startsWith('-')) {
+  console.error(USAGE);
+  process.exit(2);
+}
+const root = resolve(args[0] ?? fileURLToPath(new URL('../bundle', import.meta.url)));
+let written = 0;
+for (const [rel, svg] of await drawnFigures()) {
+  const path = join(root, 'en', rel);
+  if (existsSync(path) && readText(path) === svg) continue;
+  writeFileSync(path, svg);
+  console.log(`wrote en/${rel}`);
+  written += 1;
+}
+console.log(`${written} figure${written === 1 ? '' : 's'} written`);

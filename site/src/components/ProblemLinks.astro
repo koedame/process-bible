@@ -1,0 +1,9 @@
+---
+const { problems } = Astro.props;
+---
+{problems.length > 0 && (
+  <div class="listed-under">
+    <p>Listed under:</p>
+    <ul>{problems.map((problem) => <li><a href={`/problems/${problem.id}/`}>{problem.title}</a></li>)}</ul>
+  </div>
+)}

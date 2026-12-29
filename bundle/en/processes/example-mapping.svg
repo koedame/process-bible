@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 516" data-pb-shows="time divergence-convergence gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Example Mapping: one story spreads into rules, examples and parked questions, then meets a vote</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="516"/>
+  <text x="20" y="24" class="strong">One story opens into rules; questions nobody can answer are set aside.</text>
+  <text x="20" y="44" class="note">Schematic. One dot is one example. The number of cards shown is only an illustration.</text>
+  <rect class="period" x="44" y="60" width="476" height="304" rx="4"/>
+  <text x="54" y="80" class="note">about 25 minutes for a well-understood, well-sized story</text>
+  <text x="36" y="246">story</text>
+  <circle class="ink-fill" cx="44" cy="262" r="6"/>
+  <path class="work" d="M44 262C97 262 97 206 150 206"/>
+  <path class="work" d="M150 206L410 206"/>
+  <path class="work" d="M410 206C457 206 457 262 504 262"/>
+  <text x="156" y="195">rule</text>
+  <circle class="commit" cx="262" cy="206" r="4.5"/>
+  <circle class="commit" cx="312" cy="206" r="4.5"/>
+  <path class="work" d="M44 262C97 262 97 262 150 262"/>
+  <path class="work" d="M150 262L410 262"/>
+  <path class="work" d="M410 262C457 262 457 262 504 262"/>
+  <text x="156" y="251">rule</text>
+  <circle class="commit" cx="240" cy="262" r="4.5"/>
+  <circle class="commit" cx="290" cy="262" r="4.5"/>
+  <circle class="commit" cx="340" cy="262" r="4.5"/>
+  <path class="work" d="M44 262C97 262 97 318 150 318"/>
+  <path class="work" d="M150 318L410 318"/>
+  <path class="work" d="M410 318C457 318 457 262 504 262"/>
+  <text x="156" y="307">rule that needs no example</text>
+  <path class="ghost" d="M44 262C97 262 97 134 150 134"/>
+  <path class="ghost" d="M150 134L262 134"/>
+  <text x="272" y="139" class="note">sliced off: a later story</text>
+  <rect class="card" x="430" y="170" width="30" height="18" rx="3"/>
+  <rect class="card" x="433" y="165" width="30" height="18" rx="3"/>
+  <path class="wait" d="M446 188L414 206"/>
+  <text x="420" y="175" class="on-wait" text-anchor="end">open questions, parked</text>
+  <path class="work" d="M504 262L520 262"/>
+  <rect class="ink-fill" x="517" y="216" width="6" height="92"/>
+  <text x="532" y="226">thumb vote (Cucumber):</text>
+  <text x="532" y="243">ready to build?</text>
+  <path class="work" d="M520 262L680 262"/>
+  <circle class="ink-fill" cx="680" cy="262" r="6"/>
+  <text x="696" y="288" text-anchor="end">development</text>
+  <path class="loop back optional" d="M520 314C424.8 468.3 139.2 428.3 44 274"/>
+  <polygon class="loop-head back" points="44,274 44.8,282 50.7,278.3"/>
+  <text x="360" y="454" class="on-loop" text-anchor="middle">too big or uncertain: slice it, or the product person does homework, then map again</text>
+  <path class="axis" d="M20 488L698 488"/>
+  <polygon class="axis-head" points="704,488 696.8,484.5 696.8,491.5"/>
+  <text x="704" y="505" class="note" text-anchor="end">time</text>
+</svg>

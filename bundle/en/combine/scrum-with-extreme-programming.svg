@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 476" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Scrum with Extreme Programming: how long work runs before each check, on one compressed scale from very short cycles to weeks</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="476"/>
+  <text x="20" y="22" class="strong">XP checks the code within hours, where Scrum names no technique.</text>
+  <text x="20" y="40" class="strong">They meet at the end.</text>
+  <text x="20" y="58" class="note">Schematic. The scale is compressed: each mark is several times later than the one before.</text>
+  <text x="20" y="84" class="strong">Scrum</text>
+  <path class="loop" d="M64 216C175.2 48.4 508.6 48.4 619.8 216"/>
+  <polygon class="loop-head" points="619.8,216 618.7,208.1 612.9,211.9"/>
+  <text x="341.9" y="76" class="on-loop" text-anchor="middle">the Sprint: Developers choose how much, the Review judges it</text>
+  <path class="loop" d="M64 216C147.5 133.5 397.9 133.5 481.4 216"/>
+  <polygon class="loop-head" points="481.4,216 478.8,208.5 473.9,213.4"/>
+  <text x="336" y="144" class="on-loop" text-anchor="middle">a day: the Daily Scrum checks the plan</text>
+  <text x="272.7" y="196" class="note" text-anchor="middle">techniques are left to the team</text>
+  <circle class="ink-fill" cx="64" cy="224" r="6"/>
+  <circle class="ink-fill" cx="220.9" cy="224" r="6"/>
+  <circle class="ink-fill" cx="387.5" cy="224" r="6"/>
+  <circle class="ink-fill" cx="481.4" cy="224" r="6"/>
+  <circle class="ink-fill" cx="619.8" cy="224" r="6"/>
+  <text x="629.8" y="221" class="strong">one end,</text>
+  <text x="629.8" y="239" class="strong">two names</text>
+  <path class="loop" d="M64 232C95.4 263.9 189.5 263.9 220.9 232"/>
+  <polygon class="loop-head" points="220.9,232 213.4,234.7 218.4,239.6"/>
+  <text x="226.9" y="256" class="on-loop">first: a unit test</text>
+  <path class="loop" d="M64 232C128.7 357 322.8 357 387.5 232"/>
+  <polygon class="loop-head" points="387.5,232 381.1,236.8 387.3,240"/>
+  <text x="226" y="281" class="on-loop" text-anchor="middle">hours: the whole system</text>
+  <text x="226" y="298" class="on-loop" text-anchor="middle">is integrated and tested</text>
+  <path class="loop" d="M64 232C175.2 418.2 508.6 418.2 619.8 232"/>
+  <polygon class="loop-head" points="619.8,232 613.1,236.4 619.1,240"/>
+  <text x="341.9" y="396" class="on-loop" text-anchor="middle">the iteration: the customer picks the stories, the customer’s tests judge them</text>
+  <text x="20" y="380" class="strong">XP</text>
+  <path class="axis" d="M64 426L698 426"/>
+  <polygon class="axis-head" points="704,426 696.8,422.5 696.8,429.5"/>
+  <text x="704" y="443" class="note" text-anchor="end"></text>
+  <text x="64" y="443" class="note" text-anchor="middle">work starts</text>
+  <text x="387.5" y="443" class="note" text-anchor="middle">a few hours</text>
+  <text x="481.4" y="443" class="note" text-anchor="middle">1 day</text>
+  <text x="619.8" y="443" class="note" text-anchor="middle">2 weeks</text>
+  <text x="704" y="464" class="note" text-anchor="end">time until the check</text>
+</svg>

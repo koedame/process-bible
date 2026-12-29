@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 476" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Scrum: from plan to judgement over a day and over a Sprint, on one time axis</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="476"/>
+  <text x="20" y="24" class="strong">The longer the arc, the longer work runs before someone judges it.</text>
+  <text x="20" y="44" class="note">Schematic. An arc runs from where work is planned to where it is judged.</text>
+  <rect class="period" x="100" y="72" width="430" height="308" rx="4"/>
+  <rect class="period" x="534" y="72" width="170" height="308" rx="4"/>
+  <text x="108" y="90" class="note">Sprint</text>
+  <text x="544" y="90" class="note">next Sprint,</text>
+  <text x="544" y="107" class="note">starts at once</text>
+  <rect class="card" x="16" y="244" width="44" height="18" rx="3"/>
+  <rect class="card" x="19" y="239" width="44" height="18" rx="3"/>
+  <rect class="card" x="22" y="234" width="44" height="18" rx="3"/>
+  <rect class="card" x="25" y="229" width="44" height="18" rx="3"/>
+  <text x="14" y="284" class="note">Product</text>
+  <text x="14" y="300" class="note">Backlog</text>
+  <path class="work" d="M70 250L696 250"/>
+  <path class="loop" d="M100 242C172 79.7 388 79.7 460 242"/>
+  <polygon class="loop-head" points="460,242 460.3,234 453.9,236.8"/>
+  <text x="280" y="110" class="on-loop strong" text-anchor="middle">Sprint Review judges what was built</text>
+  <path class="loop" d="M100 242C108 215.4 132 215.4 140 242"/>
+  <polygon class="loop-head" points="140,242 141.3,234.1 134.6,236.1"/>
+  <path class="loop" d="M140 242C148 215.4 172 215.4 180 242"/>
+  <polygon class="loop-head" points="180,242 181.3,234.1 174.6,236.1"/>
+  <path class="loop" d="M180 242C188 215.4 212 215.4 220 242"/>
+  <polygon class="loop-head" points="220,242 221.3,234.1 214.6,236.1"/>
+  <path class="loop" d="M220 242C228 215.4 252 215.4 260 242"/>
+  <polygon class="loop-head" points="260,242 261.3,234.1 254.6,236.1"/>
+  <path class="loop" d="M260 242C268 215.4 292 215.4 300 242"/>
+  <polygon class="loop-head" points="300,242 301.3,234.1 294.6,236.1"/>
+  <path class="loop" d="M300 242C308 215.4 332 215.4 340 242"/>
+  <polygon class="loop-head" points="340,242 341.3,234.1 334.6,236.1"/>
+  <path class="loop" d="M340 242C348 215.4 372 215.4 380 242"/>
+  <polygon class="loop-head" points="380,242 381.3,234.1 374.6,236.1"/>
+  <path class="loop" d="M380 242C388 215.4 412 215.4 420 242"/>
+  <polygon class="loop-head" points="420,242 421.3,234.1 414.6,236.1"/>
+  <path class="loop" d="M420 242C428 215.4 452 215.4 460 242"/>
+  <polygon class="loop-head" points="460,242 461.3,234.1 454.6,236.1"/>
+  <text x="150" y="195" class="on-loop">Daily plan, judged</text>
+  <text x="150" y="211" class="on-loop">the next day</text>
+  <circle class="ink-fill" cx="100" cy="250" r="6"/>
+  <circle class="ink-fill" cx="140" cy="250" r="6"/>
+  <circle class="ink-fill" cx="180" cy="250" r="6"/>
+  <circle class="ink-fill" cx="220" cy="250" r="6"/>
+  <circle class="ink-fill" cx="260" cy="250" r="6"/>
+  <circle class="ink-fill" cx="300" cy="250" r="6"/>
+  <circle class="ink-fill" cx="340" cy="250" r="6"/>
+  <circle class="ink-fill" cx="380" cy="250" r="6"/>
+  <circle class="ink-fill" cx="420" cy="250" r="6"/>
+  <circle class="ink-fill" cx="460" cy="250" r="6"/>
+  <circle class="ink-fill" cx="492" cy="250" r="6"/>
+  <circle class="ink-fill" cx="576" cy="250" r="6"/>
+  <circle class="ink-fill" cx="616" cy="250" r="6"/>
+  <circle class="ink-fill" cx="656" cy="250" r="6"/>
+  <circle class="ink-fill" cx="696" cy="250" r="6"/>
+  <text x="94" y="274" class="note">Sprint Planning</text>
+  <text x="454" y="274" class="note" text-anchor="middle">Review</text>
+  <text x="502" y="292" class="note" text-anchor="end">Retrospective</text>
+  <text x="704" y="274" class="note" text-anchor="end">next Sprint Planning</text>
+  <path class="loop" d="M100 280C178.4 346.5 413.6 364.5 492 298"/>
+  <polygon class="loop-head" points="492,298 484.3,300 488.8,305.3"/>
+  <text x="296" y="362" class="on-loop strong" text-anchor="middle">Sprint Retrospective judges how the team worked</text>
+  <path class="loop" d="M460 243V216M492 243V216M460 216H576V237"/>
+  <polygon class="loop-head" points="576,243 579.5,235.8 572.5,235.8"/>
+  <text x="544" y="162" class="on-loop">what both learn</text>
+  <text x="544" y="179" class="on-loop">goes into the</text>
+  <text x="544" y="196" class="on-loop">next plan</text>
+  <path class="done" d="M360 250L360 190"/>
+  <polygon class="done-fill" points="360,190 374,195 360,200"/>
+  <path class="done" d="M400 250L400 190"/>
+  <polygon class="done-fill" points="400,190 414,195 400,200"/>
+  <text x="346" y="156" class="on-done" text-anchor="end">done work can be</text>
+  <text x="346" y="173" class="on-done" text-anchor="end">released early</text>
+  <path class="measure" d="M140 398H180M140 393V403M180 393V403"/>
+  <text x="190" y="402" class="note">1 working day</text>
+  <path class="measure" d="M100 424H532M100 419V429M532 419V429"/>
+  <text x="542" y="428" class="note">1 Sprint: a month or less</text>
+  <path class="axis" d="M20 448L698 448"/>
+  <polygon class="axis-head" points="704,448 696.8,444.5 696.8,451.5"/>
+  <text x="704" y="465" class="note" text-anchor="end">time</text>
+</svg>

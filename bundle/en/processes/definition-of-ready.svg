@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Definition of Ready: an open question can be answered before the Sprint instead of stopping the item inside it</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">A readiness check can move the wait for an answer to before the work starts.</text>
+  <text x="20" y="44" class="note">Schematic. One possible case, not measured data.</text>
+  <rect class="period" x="270" y="62" width="320" height="322" rx="4"/>
+  <text x="280" y="80" class="note">Sprint</text>
+  <text x="20" y="100">No check</text>
+  <path class="work" d="M270 130L370 130"/>
+  <circle class="ink-fill" cx="370" cy="130" r="6"/>
+  <text x="370" y="116" text-anchor="middle">question found</text>
+  <path class="wait" d="M370 130L510 130"/>
+  <rect class="card" x="425" y="144" width="30" height="18" rx="3"/>
+  <text x="440" y="180" class="on-wait" text-anchor="middle">waits for an answer</text>
+  <path class="work" d="M510 130L680 130"/>
+  <circle class="ink-fill" cx="680" cy="130" r="6"/>
+  <text x="700" y="116" text-anchor="end">finishes late</text>
+  <text x="20" y="204">With a Definition of Ready</text>
+  <path class="work" d="M20 270L90 270"/>
+  <circle class="ink-fill" cx="90" cy="270" r="6"/>
+  <text x="90" y="256" text-anchor="middle">question found</text>
+  <path class="wait" d="M90 270L222 270"/>
+  <rect class="card" x="138" y="284" width="30" height="18" rx="3"/>
+  <text x="153" y="320" class="on-wait" text-anchor="middle">waits for an answer</text>
+  <path class="work" d="M222 270L270 270"/>
+  <rect class="ink-fill" x="267" y="236" width="6" height="130"/>
+  <text x="280" y="242">ready?</text>
+  <path class="work" d="M270 270L510 270"/>
+  <circle class="ink-fill" cx="510" cy="270" r="6"/>
+  <text x="510" y="256" class="on-done" text-anchor="middle">done</text>
+  <rect class="card" x="212" y="352" width="30" height="18" rx="3"/>
+  <rect class="card" x="215" y="347" width="30" height="18" rx="3"/>
+  <text x="202" y="364" class="on-wait" text-anchor="end">no answer yet</text>
+  <text x="282" y="356" class="note">stays out of this Sprint</text>
+  <path class="axis" d="M20 416L698 416"/>
+  <polygon class="axis-head" points="704,416 696.8,412.5 696.8,419.5"/>
+  <text x="704" y="433" class="note" text-anchor="end">time</text>
+</svg>

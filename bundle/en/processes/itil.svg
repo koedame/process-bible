@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" data-pb-shows="time handoff gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>An incident that recurs becomes a problem, its fix passes a change authority before release, and an emergency change may go around that gate</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="430"/>
+  <text x="20" y="22" class="strong">A repeated failure is handed on until a fix is authorized</text>
+  <text x="20" y="40" class="strong">and released, with a way back.</text>
+  <text x="20" y="57" class="note">Schematic, not to scale. It follows the change and incident terms of a UK government guide.</text>
+  <text x="20" y="114">Incident</text>
+  <path class="ghost" d="M150 110L696 110"/>
+  <text x="20" y="200">Problem</text>
+  <path class="ghost" d="M150 196L696 196"/>
+  <text x="20" y="306">Change</text>
+  <path class="ghost" d="M150 302L696 302"/>
+  <path class="work" d="M160 110L240 110"/>
+  <text x="160" y="92" class="note">not fixed at once, or likely to recur</text>
+  <path class="measure" d="M240 110L270 190"/>
+  <polygon class="ink-fill" points="270,190 270.7,182 264.2,184.5"/>
+  <text x="264" y="146" class="note">becomes a problem</text>
+  <path class="work" d="M272 196L360 196"/>
+  <text x="272" y="218" class="note">find the cause</text>
+  <path class="measure" d="M360 196L390 296"/>
+  <polygon class="ink-fill" points="390,296 391.3,288.1 384.6,290.1"/>
+  <path class="work" d="M392 302L476 302"/>
+  <text x="210" y="290" class="note">plan and back-out plan</text>
+  <rect class="ink-fill" x="479" y="278" width="6" height="48"/>
+  <text x="482" y="268" class="note" text-anchor="middle">change authority</text>
+  <path class="work" d="M488 302L580 302"/>
+  <path class="done" d="M580 302L580 280"/>
+  <polygon class="done-fill" points="580,280 594,285 580,290"/>
+  <text x="556" y="268" class="note">change window</text>
+  <path class="wait" d="M392 302L440 360"/>
+  <path class="wait" d="M440 360L612 360"/>
+  <path class="measure" d="M612 360L644 308"/>
+  <polygon class="ink-fill" points="644,308 637.3,312.3 643.2,316"/>
+  <path class="done" d="M580 302L680 302"/>
+  <text x="490" y="380" class="note" text-anchor="middle">emergency: may skip the gate, tell those affected</text>
+  <path class="axis" d="M150 406L690 406"/>
+  <polygon class="axis-head" points="696,406 688.8,402.5 688.8,409.5"/>
+  <text x="696" y="423" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 456" data-pb-shows="abstraction-level divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Impact Mapping: one goal widening into actors, behavior changes and deliverables, with one branch built and checked</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="456"/>
+  <text x="20" y="24" class="strong">Many ways lead to one goal. Build a few, then check the behavior.</text>
+  <text x="20" y="42" class="note">Schematic. The number of branches is not a target.</text>
+  <polygon class="envelope" points="390,96 610,356 155,356"/>
+  <text x="20" y="92" class="strong">Goal</text>
+  <text x="20" y="109" class="note">value wanted</text>
+  <text x="20" y="172" class="strong">Actors</text>
+  <text x="20" y="189" class="note">people affected</text>
+  <text x="20" y="256" class="strong">Impacts</text>
+  <text x="20" y="273" class="note">change wanted</text>
+  <text x="20" y="352" class="strong">Deliverables</text>
+  <text x="20" y="369" class="note">what to build</text>
+  <path class="ghost" d="M390 96C390 136 240 136 240 176"/>
+  <path class="ghost" d="M240 176C240 218 195 218 195 260"/>
+  <path class="ghost" d="M195 260C195 308 170 308 170 356"/>
+  <path class="ghost" d="M195 260C195 308 195 308 195 356"/>
+  <path class="ghost" d="M195 260C195 308 220 308 220 356"/>
+  <path class="ghost" d="M240 176C240 218 280 218 280 260"/>
+  <path class="ghost" d="M280 260C280 308 260 308 260 356"/>
+  <path class="ghost" d="M280 260C280 308 290 308 290 356"/>
+  <path class="ghost" d="M390 96C390 136 390 136 390 176"/>
+  <path class="ghost" d="M390 176C390 218 360 218 360 260"/>
+  <path class="ghost" d="M360 260C360 308 335 308 335 356"/>
+  <path class="ghost" d="M360 260C360 308 370 308 370 356"/>
+  <path class="ghost" d="M390 176C390 218 430 218 430 260"/>
+  <path class="ghost" d="M430 260C430 308 410 308 410 356"/>
+  <path class="ghost" d="M430 260C430 308 445 308 445 356"/>
+  <path class="work" d="M390 96C390 136 520 136 520 176"/>
+  <path class="ghost" d="M520 176C520 218 500 218 500 260"/>
+  <path class="ghost" d="M500 260C500 308 485 308 485 356"/>
+  <path class="ghost" d="M500 260C500 308 515 308 515 356"/>
+  <path class="work" d="M520 176C520 218 570 218 570 260"/>
+  <path class="work" d="M570 260C570 308 552 308 552 356"/>
+  <path class="work" d="M570 260C570 308 596 308 596 356"/>
+  <text x="390" y="86" text-anchor="middle">one goal, for one milestone</text>
+  <path class="done" d="M552 356L552 334"/>
+  <polygon class="done-fill" points="552,334 566,339 552,344"/>
+  <path class="done" d="M596 356L596 334"/>
+  <polygon class="done-fill" points="596,334 610,339 596,344"/>
+  <path class="loop" d="M614 342C642 316 638 264 582 260"/>
+  <polygon class="loop-head" points="578,260 585.2,263.5 585.2,256.5"/>
+  <text x="638" y="298" class="on-loop">did their</text>
+  <text x="638" y="315" class="on-loop">behavior</text>
+  <text x="638" y="332" class="on-loop">change?</text>
+  <text x="360" y="396" class="note" text-anchor="middle">dashed: options not built</text>
+  <text x="574" y="396" text-anchor="middle">built first</text>
+  <text x="360" y="434" text-anchor="middle">When the target is met, move to another branch.</text>
+</svg>

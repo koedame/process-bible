@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 442" data-pb-shows="time handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Planning Game: estimates and choices pass between customer and programmers, for a release and then for each iteration</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="442"/>
+  <text x="20" y="24" class="strong">Programmers put the price on the work; the customer chooses what to buy with it.</text>
+  <text x="20" y="44" class="note">Schematic. Arrows between the two lanes are hand-offs.</text>
+  <rect class="period" x="112" y="64" width="138" height="300" rx="4"/>
+  <rect class="period" x="256" y="64" width="326" height="300" rx="4"/>
+  <rect class="period" x="588" y="64" width="116" height="300" rx="4"/>
+  <text x="120" y="82" class="note">Release planning</text>
+  <text x="264" y="82" class="note">Iteration</text>
+  <text x="596" y="82" class="note">Next iteration</text>
+  <text x="20" y="155" class="strong">Customer</text>
+  <text x="20" y="305" class="strong">Programmers</text>
+  <path class="axis" d="M132 150L704 150"/>
+  <path class="axis" d="M132 300L704 300"/>
+  <circle class="ink-fill" cx="142" cy="300" r="6"/>
+  <path class="measure" d="M142 292L182 159"/>
+  <polygon class="ink-fill" points="182,159 176.6,164.9 183.3,166.9"/>
+  <circle class="ink-fill" cx="186" cy="150" r="6"/>
+  <text x="120" y="324" class="note">estimate</text>
+  <text x="120" y="341" class="note">each story</text>
+  <text x="120" y="116" class="note">choose the</text>
+  <text x="120" y="133" class="note">release's stories</text>
+  <text x="164" y="232" class="note">estimates</text>
+  <circle class="ink-fill" cx="278" cy="150" r="6"/>
+  <path class="measure" d="M278 158L310 291"/>
+  <polygon class="ink-fill" points="310,291 311.7,283.2 304.9,284.8"/>
+  <circle class="ink-fill" cx="314" cy="300" r="6"/>
+  <text x="264" y="116" class="note">choose this</text>
+  <text x="264" y="133" class="note">iteration's stories</text>
+  <text x="264" y="324" class="note">split into tasks,</text>
+  <text x="264" y="341" class="note">sign up, estimate</text>
+  <path class="measure" d="M324 292L388 159"/>
+  <polygon class="ink-fill" points="388,159 381.7,164 388,167"/>
+  <circle class="ink-fill" cx="394" cy="150" r="6"/>
+  <text x="384" y="116" class="note">too much: put</text>
+  <text x="384" y="133" class="note">a story off</text>
+  <text x="370" y="232" class="note">task total</text>
+  <path class="work" d="M408 300L566 300"/>
+  <circle class="ink-fill" cx="566" cy="300" r="6"/>
+  <text x="422" y="324" class="note">build and test</text>
+  <path class="loop" d="M566 293V248M566 248H620V287"/>
+  <polygon class="loop-head" points="620,293 623.5,285.8 616.5,285.8"/>
+  <circle class="ink-fill" cx="620" cy="300" r="6"/>
+  <text x="630" y="232" class="on-loop">work done</text>
+  <text x="630" y="249" class="on-loop">sets the</text>
+  <text x="630" y="266" class="on-loop">next limit</text>
+  <path class="measure" d="M256 388H582M256 383V393M582 383V393"/>
+  <text x="419" y="407" class="note" text-anchor="middle">one iteration, 1 to 3 weeks</text>
+  <path class="axis" d="M20 420L698 420"/>
+  <polygon class="axis-head" points="704,420 696.8,416.5 696.8,423.5"/>
+  <text x="704" y="437" class="note" text-anchor="end">time</text>
+</svg>

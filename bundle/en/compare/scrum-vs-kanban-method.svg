@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" data-pb-shows="time wip-limit" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Scrum and the Kanban Method: the same team, the same eight items and one urgent request over the same twenty days</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="480"/>
+  <text x="20" y="22" class="strong">Scrum bounds the time and Kanban bounds the count,</text>
+  <text x="20" y="40" class="strong">so a late request waits differently.</text>
+  <text x="20" y="58" class="note">Schematic with example numbers. One team, two items at a time, five days an item.</text>
+  <text x="207" y="74" class="on-urgent">day 3: an urgent request arrives</text>
+  <path class="axis" d="M199 62L199 226"/>
+  <path class="axis" d="M199 286L199 414"/>
+  <text x="16" y="146" class="strong">Scrum</text>
+  <text x="16" y="164" class="note">a box of time</text>
+  <rect class="period" x="113" y="88" width="288" height="138" rx="4"/>
+  <rect class="period" x="403" y="88" width="288" height="138" rx="4"/>
+  <path class="wait" d="M199 116H405V149"/>
+  <text x="207" y="108" class="on-wait">waits 7 days for the next Sprint</text>
+  <path class="work" d="M115 152L254 152"/>
+  <path class="done" d="M254 145L254 159"/>
+  <text x="119" y="144">item 1</text>
+  <path class="work" d="M260 152L399 152"/>
+  <path class="done" d="M399 145L399 159"/>
+  <text x="264" y="144">item 3</text>
+  <path class="urgent" d="M405 152L544 152"/>
+  <path class="done" d="M544 145L544 159"/>
+  <text x="409" y="144" class="on-urgent strong">the request</text>
+  <path class="work" d="M550 152L689 152"/>
+  <path class="done" d="M689 145L689 159"/>
+  <text x="554" y="144">item 6</text>
+  <text x="537" y="169" class="on-done" text-anchor="end">done on day 15</text>
+  <path class="work" d="M115 198L254 198"/>
+  <path class="done" d="M254 191L254 205"/>
+  <text x="119" y="190">item 2</text>
+  <path class="work" d="M260 198L399 198"/>
+  <path class="done" d="M399 191L399 205"/>
+  <text x="264" y="190">item 4</text>
+  <path class="work" d="M405 198L544 198"/>
+  <path class="done" d="M544 191L544 205"/>
+  <text x="409" y="190">item 5</text>
+  <path class="work" d="M550 198L689 198"/>
+  <path class="done" d="M689 191L689 205"/>
+  <text x="554" y="190">item 7</text>
+  <text x="392" y="215" class="on-done" text-anchor="end">done on day 10</text>
+  <circle class="ink-fill" cx="118" cy="240" r="6"/>
+  <circle class="ink-fill" cx="411" cy="240" r="6"/>
+  <circle class="ink-fill" cx="393" cy="240" r="6"/>
+  <circle class="ink-fill" cx="683" cy="240" r="6"/>
+  <text x="112" y="262" class="note">Sprint Planning</text>
+  <text x="402" y="262" class="note" text-anchor="middle">Review, then the next Sprint Planning</text>
+  <text x="692" y="262" class="note" text-anchor="end">Review</text>
+  <text x="16" y="336" class="strong">Kanban</text>
+  <text x="16" y="354" class="strong">Method</text>
+  <text x="16" y="372" class="note">a cap on count</text>
+  <path class="wait" d="M199 298H260V337"/>
+  <text x="269" y="302" class="on-wait">waits 2 days for a free place</text>
+  <polygon class="wait-fill" points="112,316 692,316 692,410 112,410"/>
+  <path class="work" d="M115 340L254 340"/>
+  <path class="done" d="M254 333L254 347"/>
+  <text x="119" y="332">item 1</text>
+  <path class="urgent" d="M260 340L399 340"/>
+  <path class="done" d="M399 333L399 347"/>
+  <text x="264" y="332" class="on-urgent strong">the request</text>
+  <path class="work" d="M405 340L544 340"/>
+  <path class="done" d="M544 333L544 347"/>
+  <text x="409" y="332">item 5</text>
+  <path class="work" d="M550 340L689 340"/>
+  <path class="done" d="M689 333L689 347"/>
+  <text x="554" y="332">item 6</text>
+  <text x="392" y="357" class="on-done" text-anchor="end">done on day 10</text>
+  <path class="work" d="M115 386L254 386"/>
+  <path class="done" d="M254 379L254 393"/>
+  <text x="119" y="378">item 2</text>
+  <path class="work" d="M260 386L399 386"/>
+  <path class="done" d="M399 379L399 393"/>
+  <text x="264" y="378">item 3</text>
+  <path class="work" d="M405 386L544 386"/>
+  <path class="done" d="M544 379L544 393"/>
+  <text x="409" y="378">item 4</text>
+  <path class="work" d="M550 386L689 386"/>
+  <path class="done" d="M689 379L689 393"/>
+  <text x="554" y="378">item 7</text>
+  <text x="537" y="403" class="on-done" text-anchor="end">done on day 15</text>
+  <text x="692" y="428" class="on-wait" text-anchor="end">shaded band: the limit, two items open at once</text>
+  <path class="axis" d="M112 446L698 446"/>
+  <polygon class="axis-head" points="704,446 696.8,442.5 696.8,449.5"/>
+  <text x="704" y="463" class="note" text-anchor="end">day 20</text>
+  <text x="112" y="463" class="note">day 0</text>
+  <text x="257" y="463" class="note" text-anchor="middle">day 5</text>
+  <text x="402" y="463" class="note" text-anchor="middle">day 10</text>
+  <text x="547" y="463" class="note" text-anchor="middle">day 15</text>
+</svg>

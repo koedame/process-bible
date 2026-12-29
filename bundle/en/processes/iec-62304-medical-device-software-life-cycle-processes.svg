@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Rows of a clause table of IEC 62304 by safety class: class A owes no architecture, detailed design or integration rows, class B adds most of them, and class C adds a few more</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="450"/>
+  <text x="20" y="24" class="strong">Most of the extra rows arrive between class A and class B.</text>
+  <text x="20" y="44" class="note">Schematic. One mark per numbered requirement in a vendor’s table; marks are not effort.</text>
+  <text x="20" y="62" class="note">Numbers over a column: the count for class A · B · C. One number: the same for all.</text>
+  <text x="20" y="80" class="note">Class A · B · C in this table: 48 · 83 · 89 rows. It lists no rows for 5.7.1 and 5.7.2.</text>
+  <polygon class="ink-fill" points="20,98 44,98 44,108 20,108"/>
+  <text x="52" y="108" class="note">A, B and C</text>
+  <polygon class="reject" points="150,98 174,98 174,108 150,108"/>
+  <text x="182" y="108" class="note">B and C only</text>
+  <polygon class="commit" points="300,108 312,97 324,108"/>
+  <text x="332" y="108" class="note">C only</text>
+  <text x="20" y="142">Development, by clause</text>
+  <text x="520" y="142">Run alongside and after</text>
+  <polygon class="ink-fill" points="33,330 57,330 57,340 33,340"/>
+  <polygon class="ink-fill" points="33,317 57,317 57,327 33,327"/>
+  <polygon class="ink-fill" points="33,304 57,304 57,314 33,314"/>
+  <polygon class="ink-fill" points="33,291 57,291 57,301 33,301"/>
+  <polygon class="ink-fill" points="33,278 57,278 57,288 33,288"/>
+  <polygon class="ink-fill" points="33,265 57,265 57,275 33,275"/>
+  <polygon class="ink-fill" points="33,252 57,252 57,262 33,262"/>
+  <polygon class="reject" points="33,239 57,239 57,249 33,249"/>
+  <polygon class="reject" points="33,226 57,226 57,236 33,236"/>
+  <polygon class="reject" points="33,213 57,213 57,223 33,223"/>
+  <polygon class="reject" points="33,200 57,200 57,210 33,210"/>
+  <polygon class="commit" points="33,197 45,186 57,197"/>
+  <text x="45" y="176" class="note" text-anchor="middle">7·11·12</text>
+  <text x="45" y="358" class="note" text-anchor="middle">plan</text>
+  <text x="45" y="392" class="note" text-anchor="middle">5.1</text>
+  <polygon class="ink-fill" points="87,330 111,330 111,340 87,340"/>
+  <polygon class="ink-fill" points="87,317 111,317 111,327 87,327"/>
+  <polygon class="ink-fill" points="87,304 111,304 111,314 87,314"/>
+  <polygon class="ink-fill" points="87,291 111,291 111,301 87,301"/>
+  <polygon class="ink-fill" points="87,278 111,278 111,288 87,288"/>
+  <polygon class="reject" points="87,265 111,265 111,275 87,275"/>
+  <text x="99" y="254" class="note" text-anchor="middle">5·6·6</text>
+  <text x="99" y="358" class="note" text-anchor="middle">require-</text>
+  <text x="99" y="374" class="note" text-anchor="middle">ments</text>
+  <text x="99" y="392" class="note" text-anchor="middle">5.2</text>
+  <polygon class="reject" points="141,330 165,330 165,340 141,340"/>
+  <polygon class="reject" points="141,317 165,317 165,327 141,327"/>
+  <polygon class="reject" points="141,304 165,304 165,314 141,314"/>
+  <polygon class="reject" points="141,291 165,291 165,301 141,301"/>
+  <polygon class="reject" points="141,278 165,278 165,288 141,288"/>
+  <polygon class="commit" points="141,275 153,264 165,275"/>
+  <text x="153" y="254" class="note" text-anchor="middle">0·5·6</text>
+  <text x="153" y="358" class="note" text-anchor="middle">archi-</text>
+  <text x="153" y="374" class="note" text-anchor="middle">tecture</text>
+  <text x="153" y="392" class="note" text-anchor="middle">5.3</text>
+  <polygon class="reject" points="195,330 219,330 219,340 195,340"/>
+  <polygon class="commit" points="195,327 207,316 219,327"/>
+  <polygon class="commit" points="195,314 207,303 219,314"/>
+  <polygon class="commit" points="195,301 207,290 219,301"/>
+  <text x="207" y="280" class="note" text-anchor="middle">0·1·4</text>
+  <text x="207" y="358" class="note" text-anchor="middle">detailed</text>
+  <text x="207" y="374" class="note" text-anchor="middle">design</text>
+  <text x="207" y="392" class="note" text-anchor="middle">5.4</text>
+  <polygon class="ink-fill" points="249,330 273,330 273,340 249,340"/>
+  <polygon class="reject" points="249,317 273,317 273,327 249,327"/>
+  <polygon class="reject" points="249,304 273,304 273,314 249,314"/>
+  <polygon class="reject" points="249,291 273,291 273,301 249,301"/>
+  <polygon class="commit" points="249,288 261,277 273,288"/>
+  <text x="261" y="267" class="note" text-anchor="middle">1·4·5</text>
+  <text x="261" y="358" class="note" text-anchor="middle">units</text>
+  <text x="261" y="392" class="note" text-anchor="middle">5.5</text>
+  <polygon class="reject" points="303,330 327,330 327,340 303,340"/>
+  <polygon class="reject" points="303,317 327,317 327,327 303,327"/>
+  <polygon class="reject" points="303,304 327,304 327,314 303,314"/>
+  <polygon class="reject" points="303,291 327,291 327,301 303,301"/>
+  <polygon class="reject" points="303,278 327,278 327,288 303,288"/>
+  <polygon class="reject" points="303,265 327,265 327,275 303,275"/>
+  <polygon class="reject" points="303,252 327,252 327,262 303,262"/>
+  <polygon class="reject" points="303,239 327,239 327,249 303,249"/>
+  <text x="315" y="228" class="note" text-anchor="middle">0·8·8</text>
+  <text x="315" y="358" class="note" text-anchor="middle">integra-</text>
+  <text x="315" y="374" class="note" text-anchor="middle">tion</text>
+  <text x="315" y="392" class="note" text-anchor="middle">5.6</text>
+  <polygon class="ink-fill" points="357,330 381,330 381,340 357,340"/>
+  <polygon class="ink-fill" points="357,317 381,317 381,327 357,327"/>
+  <polygon class="ink-fill" points="357,304 381,304 381,314 357,314"/>
+  <text x="369" y="293" class="note" text-anchor="middle">3</text>
+  <text x="369" y="358" class="note" text-anchor="middle">system</text>
+  <text x="369" y="374" class="note" text-anchor="middle">test</text>
+  <text x="369" y="392" class="note" text-anchor="middle">5.7</text>
+  <polygon class="ink-fill" points="411,330 435,330 435,340 411,340"/>
+  <polygon class="ink-fill" points="411,317 435,317 435,327 411,327"/>
+  <polygon class="ink-fill" points="411,304 435,304 435,314 411,314"/>
+  <polygon class="ink-fill" points="411,291 435,291 435,301 411,301"/>
+  <polygon class="ink-fill" points="411,278 435,278 435,288 411,288"/>
+  <polygon class="reject" points="411,265 435,265 435,275 411,275"/>
+  <polygon class="reject" points="411,252 435,252 435,262 411,262"/>
+  <polygon class="reject" points="411,239 435,239 435,249 411,249"/>
+  <text x="423" y="228" class="note" text-anchor="middle">5·8·8</text>
+  <text x="423" y="358" class="note" text-anchor="middle">release</text>
+  <text x="423" y="392" class="note" text-anchor="middle">5.8</text>
+  <rect class="ink-fill" x="469" y="158" width="6" height="182"/>
+  <text x="472" y="358" class="note" text-anchor="middle">ship</text>
+  <polygon class="ink-fill" points="518,330 542,330 542,340 518,340"/>
+  <polygon class="ink-fill" points="518,317 542,317 542,327 518,327"/>
+  <polygon class="ink-fill" points="518,304 542,304 542,314 518,314"/>
+  <polygon class="ink-fill" points="518,291 542,291 542,301 518,301"/>
+  <polygon class="ink-fill" points="518,278 542,278 542,288 518,288"/>
+  <polygon class="ink-fill" points="518,265 542,265 542,275 518,275"/>
+  <polygon class="ink-fill" points="518,252 542,252 542,262 518,262"/>
+  <polygon class="ink-fill" points="518,239 542,239 542,249 518,249"/>
+  <polygon class="ink-fill" points="518,226 542,226 542,236 518,236"/>
+  <polygon class="ink-fill" points="518,213 542,213 542,223 518,223"/>
+  <text x="530" y="202" class="note" text-anchor="middle">10</text>
+  <text x="530" y="358" class="note" text-anchor="middle">mainte-</text>
+  <text x="530" y="374" class="note" text-anchor="middle">nance</text>
+  <text x="530" y="392" class="note" text-anchor="middle">6</text>
+  <polygon class="ink-fill" points="570,330 594,330 594,340 570,340"/>
+  <polygon class="reject" points="570,317 594,317 594,327 570,327"/>
+  <polygon class="reject" points="570,304 594,304 594,314 570,314"/>
+  <polygon class="reject" points="570,291 594,291 594,301 570,301"/>
+  <polygon class="reject" points="570,278 594,278 594,288 570,288"/>
+  <polygon class="reject" points="570,265 594,265 594,275 570,275"/>
+  <polygon class="reject" points="570,252 594,252 594,262 570,262"/>
+  <polygon class="reject" points="570,239 594,239 594,249 570,249"/>
+  <polygon class="reject" points="570,226 594,226 594,236 570,236"/>
+  <polygon class="reject" points="570,213 594,213 594,223 570,223"/>
+  <polygon class="reject" points="570,200 594,200 594,210 570,210"/>
+  <text x="582" y="189" class="note" text-anchor="middle">1·11·11</text>
+  <text x="582" y="358" class="note" text-anchor="middle">risk</text>
+  <text x="582" y="392" class="note" text-anchor="middle">7</text>
+  <polygon class="ink-fill" points="622,330 646,330 646,340 622,340"/>
+  <polygon class="ink-fill" points="622,317 646,317 646,327 622,327"/>
+  <polygon class="ink-fill" points="622,304 646,304 646,314 622,314"/>
+  <polygon class="ink-fill" points="622,291 646,291 646,301 622,301"/>
+  <polygon class="ink-fill" points="622,278 646,278 646,288 622,288"/>
+  <polygon class="ink-fill" points="622,265 646,265 646,275 622,275"/>
+  <polygon class="ink-fill" points="622,252 646,252 646,262 622,262"/>
+  <polygon class="ink-fill" points="622,239 646,239 646,249 622,249"/>
+  <text x="634" y="228" class="note" text-anchor="middle">8</text>
+  <text x="634" y="358" class="note" text-anchor="middle">config-</text>
+  <text x="634" y="374" class="note" text-anchor="middle">uration</text>
+  <text x="634" y="392" class="note" text-anchor="middle">8</text>
+  <polygon class="ink-fill" points="674,330 698,330 698,340 674,340"/>
+  <polygon class="ink-fill" points="674,317 698,317 698,327 674,327"/>
+  <polygon class="ink-fill" points="674,304 698,304 698,314 674,314"/>
+  <polygon class="ink-fill" points="674,291 698,291 698,301 674,301"/>
+  <polygon class="ink-fill" points="674,278 698,278 698,288 674,288"/>
+  <polygon class="ink-fill" points="674,265 698,265 698,275 674,275"/>
+  <polygon class="ink-fill" points="674,252 698,252 698,262 674,262"/>
+  <polygon class="ink-fill" points="674,239 698,239 698,249 674,249"/>
+  <text x="686" y="228" class="note" text-anchor="middle">8</text>
+  <text x="686" y="358" class="note" text-anchor="middle">problem</text>
+  <text x="686" y="374" class="note" text-anchor="middle">solving</text>
+  <text x="686" y="392" class="note" text-anchor="middle">9</text>
+  <path class="axis" d="M20 412L458 412"/>
+  <polygon class="axis-head" points="464,412 456.8,408.5 456.8,415.5"/>
+  <text x="464" y="429" class="note" text-anchor="end">order of the clauses</text>
+</svg>

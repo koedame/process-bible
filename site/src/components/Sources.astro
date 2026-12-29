@@ -1,0 +1,23 @@
+---
+import { asList, SOURCE_KIND_NAMES } from '../lib/catalog.js';
+
+const { cites, level = 2, id = 'sources', labelledby = id } = Astro.props;
+const Heading = `h${level}`;
+const sources = cites.ordered();
+const authors = (source) => asList(source.author).join(', ').replace(/\.$/, '');
+const day = (value) => String(value).slice(0, 10);
+---
+{sources.length > 0 && (
+  <section aria-labelledby={labelledby}>
+    <Heading id={id}>Sources</Heading>
+    <ol class="sources">
+      {sources.map(({ n, source, cited }) => (
+        <li id={`source-${cites.prefix}${source.key}`} value={n}>
+          {authors(source)} ({source.year}). <a href={source.url}>{source.title}</a>.
+          <span class="source-meta">{SOURCE_KIND_NAMES[source.kind] ?? source.kind}, accessed <time datetime={day(source.accessed)}>{day(source.accessed)}</time>.</span>
+          {cited && <a class="back" href={`#cite-${cites.prefix}${source.key}-1`} aria-label={`Back to the text that cites source ${n}`}>↑</a>}
+        </li>
+      ))}
+    </ol>
+  </section>
+)}

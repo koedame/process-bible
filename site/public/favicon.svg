@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>path, circle { fill: #8250df; } .arc { fill: none; stroke: #8250df; stroke-width: 3; stroke-linecap: round; } @media (prefers-color-scheme: dark) { path, circle { fill: #bc8cff; } .arc { fill: none; stroke: #bc8cff; } }</style>
+  <path class="arc" d="M5 23C8 4 22 4 26 19"/>
+  <circle cx="5" cy="23" r="3.5"/>
+  <path d="M27 17l4.5 5.5L27 28l-4.5-5.5z"/>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" data-pb-shows="time handoff wip-limit" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Mob programming: one keyboard passes round five people and one work item is in progress at a time</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="470"/>
+  <text x="20" y="24" class="strong">One keyboard and one work item: typing passes round the team on a timer.</text>
+  <text x="20" y="44" class="note">Schematic, five people. Thick line: who types. The rest navigate.</text>
+  <text x="20" y="96">person 1</text>
+  <path class="ghost" d="M130 92L700 92"/>
+  <text x="20" y="126">person 2</text>
+  <path class="ghost" d="M130 122L700 122"/>
+  <text x="20" y="156">person 3</text>
+  <path class="ghost" d="M130 152L700 152"/>
+  <text x="20" y="186">person 4</text>
+  <path class="ghost" d="M130 182L700 182"/>
+  <text x="20" y="216">person 5</text>
+  <path class="ghost" d="M130 212L700 212"/>
+  <path class="work" d="M130 92L225 92"/>
+  <path class="work" d="M225 122L320 122"/>
+  <path class="work" d="M320 152L415 152"/>
+  <path class="work" d="M415 182L510 182"/>
+  <path class="work" d="M510 212L605 212"/>
+  <path class="work" d="M605 92L700 92"/>
+  <path class="measure" d="M225 96L225 118"/>
+  <polygon class="ink-fill" points="225,118 228.5,110.8 221.5,110.8"/>
+  <path class="measure" d="M320 126L320 148"/>
+  <polygon class="ink-fill" points="320,148 323.5,140.8 316.5,140.8"/>
+  <path class="measure" d="M415 156L415 178"/>
+  <polygon class="ink-fill" points="415,178 418.5,170.8 411.5,170.8"/>
+  <path class="measure" d="M510 186L510 208"/>
+  <polygon class="ink-fill" points="510,208 513.5,200.8 506.5,200.8"/>
+  <path class="measure" d="M605 208L605 96"/>
+  <polygon class="ink-fill" points="605,96 601.5,103.2 608.5,103.2"/>
+  <text x="177.5" y="80" class="note" text-anchor="middle">one turn</text>
+  <text x="20" y="252" class="strong">Started and not finished (height = number of items)</text>
+  <text x="20" y="289">mob</text>
+  <rect class="wait-fill" x="132" y="278" width="186" height="14" rx="3"/>
+  <text x="225" y="308" class="on-done" text-anchor="middle">item 1, then done</text>
+  <rect class="wait-fill" x="322" y="278" width="186" height="14" rx="3"/>
+  <text x="415" y="308" class="on-done" text-anchor="middle">item 2, then done</text>
+  <rect class="wait-fill" x="512" y="278" width="186" height="14" rx="3"/>
+  <text x="605" y="308" class="on-done" text-anchor="middle">item 3, then done</text>
+  <text x="20" y="341">if five</text>
+  <text x="20" y="358">work apart</text>
+  <rect class="wait-fill" x="130" y="330" width="570" height="14" rx="3"/>
+  <rect class="wait-fill" x="130" y="347" width="570" height="14" rx="3"/>
+  <rect class="wait-fill" x="130" y="364" width="570" height="14" rx="3"/>
+  <rect class="wait-fill" x="130" y="381" width="570" height="14" rx="3"/>
+  <rect class="wait-fill" x="130" y="398" width="570" height="14" rx="3"/>
+  <text x="415" y="430" class="note" text-anchor="middle">five items open for the whole stretch (our comparison)</text>
+  <path class="axis" d="M130 446L698 446"/>
+  <polygon class="axis-head" points="704,446 696.8,442.5 696.8,449.5"/>
+  <text x="704" y="463" class="note" text-anchor="end">time</text>
+</svg>

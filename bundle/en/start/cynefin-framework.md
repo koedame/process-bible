@@ -1,0 +1,84 @@
+---
+type: Starter Kit
+title: Start using the Cynefin framework
+description: Take one decision the team disagrees on, sort its parts by how cause and effect can be known, and act accordingly.
+x-pb-id: cynefin-framework
+x-pb-process: cynefin-framework
+x-pb-reviewed: 2026-12-27
+---
+This kit uses the [Cynefin framework](../processes/cynefin-framework.md) on one real decision. The wiki calls it a decision support framework and not a method, so this kit does not tell you how to do the work that follows.
+
+## Before you start
+
+**Our reading:** have these first.
+
+- One open decision on which people disagree about how to proceed.
+- The people who disagree, and someone who knows the subject well enough to say what analysis could find out.
+- Room to act in more than one way, including a small experiment.
+
+## Smallest version
+
+Ask whether cause and effect are evident, can be found by analysis, or show only by interacting, and act in the way of that domain. The order of action for each domain on the sheet is the one a 2021 study paper summarises. The wiki keeps a central area, Confusion, for what cannot yet be placed.
+
+## First day
+
+**Our reading:** this order fits a one-hour session.
+
+1. Write the decision in one sentence on the [decision sheet](cynefin-framework/decision-sheet.md).
+2. Break it into parts that could be placed separately.
+3. Each person places each part alone, then all compare.
+4. Where placements differ, ask what each person knows about cause and effect. Leave a part in Confusion if you cannot agree, and split it again.
+5. For each part, choose the next step from the sheet's table and name who takes it.
+
+## First two weeks
+
+**Our reading:** work through these in order.
+
+1. Do the analysis for the Complicated parts.
+2. For each Complex part, run a probe small enough to stop, and write beforehand what would make you continue or stop it.
+3. Meet again and move any part whose placement new facts have changed. The wiki says the framework was always meant to look at how situations move.
+4. Use it on a second decision only if the first session changed what someone did.
+
+## Templates
+
+- [Decision sheet](cynefin-framework/decision-sheet.md): the domains, the parts of one decision and what was learned.
+
+## Signs it is working, signs it is not
+
+**Our reading:** check these after two weeks.
+
+| Working | Not working |
+|---|---|
+| People say what they know about cause and effect | People argue about which label is right |
+| Some parts get analysis and others get probes | Every part is called complex |
+| A probe was stopped or widened on its stated sign | Probes run on with no sign to stop them |
+| A part moved after new facts | The first placement is never revisited |
+
+## What to add next
+
+**Our reading:** add one when the sessions show the need.
+
+- **The question is where to act across many components:** draw a [Wardley map](../processes/wardley-mapping.md).
+- **A plan now exists and may fail:** run a [premortem](../processes/premortem.md).
+
+## Hand it to your agent
+
+Save the sheet into `docs/cynefin/` in your repository, then paste this to your coding agent with your decision in the first line.
+
+```text
+Decision: TODO write it in one sentence.
+
+Prepare a Cynefin sorting of this decision. The template is
+docs/cynefin/decision-sheet.md. If it is missing, create it with a table of
+parts: part, what we know about cause and effect, proposed domain (Clear,
+Complicated, Complex, Chaotic or Confusion), next step, owner.
+
+1. Read the README and the code, configuration and history that bear on the
+   decision.
+2. Copy the template to docs/cynefin/sorting-draft.md and split the decision
+   into parts. For each, write what the repository shows and what it does not.
+   Propose a domain and mark it "proposed".
+3. Do not choose for the team and do not fill in owners.
+4. Do not ask me questions. If the decision line still says TODO, say so and
+   stop. End with the questions the team should answer in the session.
+```

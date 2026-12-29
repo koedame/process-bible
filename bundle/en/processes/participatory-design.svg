@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 516" data-pb-shows="time branch-merge gate handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Participatory design: the people affected keep meeting the designers and share the decision, compared with being asked once</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="516"/>
+  <text x="20" y="24" class="strong">Look for where the two lines meet, and who is on the line at a decision.</text>
+  <text x="20" y="42" class="note">Schematic. The top row is consultation, drawn for contrast. Real projects meet at their own pace.</text>
+  <text x="20" y="78" class="strong">Asked once</text>
+  <text x="20" y="135">designers</text>
+  <text x="20" y="191">people affected</text>
+  <path class="work" d="M160 130L564 130"/>
+  <path class="work" d="M160 186L232 186"/>
+  <path class="ghost" d="M232 186L700 186"/>
+  <circle class="ink-fill" cx="232" cy="186" r="6"/>
+  <path class="measure" d="M238 180L292 136"/>
+  <polygon class="ink-fill" points="292,136 284.2,137.9 288.6,143.2"/>
+  <text x="232" y="212" text-anchor="middle">asked once</text>
+  <rect class="ink-fill" x="377" y="112" width="6" height="36"/>
+  <rect class="ink-fill" x="459" y="112" width="6" height="36"/>
+  <text x="421" y="102" text-anchor="middle">designers decide alone</text>
+  <path class="done" d="M564 130L564 108"/>
+  <polygon class="done-fill" points="564,108 578,113 564,118"/>
+  <text x="470" y="212" class="note" text-anchor="middle">no further say</text>
+  <text x="20" y="250" class="strong">Participatory design</text>
+  <text x="20" y="305">designers</text>
+  <text x="20" y="375">people affected</text>
+  <path class="work" d="M160 300L204 300"/>
+  <path class="work" d="M160 370L204 370"/>
+  <path class="work" d="M204 300C232 300 232 335 260 335"/>
+  <path class="work" d="M204 370C232 370 232 335 260 335"/>
+  <path class="work" d="M260 335C285 335 285 300 310 300"/>
+  <path class="work" d="M260 335C285 335 285 370 310 370"/>
+  <path class="work" d="M324 300C352 300 352 335 380 335"/>
+  <path class="work" d="M324 370C352 370 352 335 380 335"/>
+  <path class="work" d="M380 335C405 335 405 300 430 300"/>
+  <path class="work" d="M380 335C405 335 405 370 430 370"/>
+  <path class="work" d="M310 300L324 300"/>
+  <path class="work" d="M310 370L324 370"/>
+  <path class="work" d="M430 300L564 300"/>
+  <path class="work" d="M430 370L700 370"/>
+  <circle class="merge" cx="260" cy="335" r="6"/>
+  <circle class="merge" cx="380" cy="335" r="6"/>
+  <rect class="ink-fill" x="459" y="282" width="6" height="106"/>
+  <path class="done" d="M564 300L564 278"/>
+  <polygon class="done-fill" points="564,278 578,283 564,288"/>
+  <text x="246" y="398" text-anchor="middle">learn each other’s work</text>
+  <text x="388" y="398" text-anchor="middle">try mock-ups</text>
+  <text x="462" y="272" text-anchor="middle">both decide</text>
+  <text x="586" y="294" class="note">project ends</text>
+  <text x="636" y="398" text-anchor="middle">use goes on</text>
+  <path class="loop back optional" d="M462 416C429.6 455.9 332.4 455.9 300 416"/>
+  <polygon class="loop-head back" points="300,416 301.8,423.8 307.2,419.4"/>
+  <text x="381" y="474" class="on-loop" text-anchor="middle">again, as understanding changes</text>
+  <path class="axis" d="M20 494L698 494"/>
+  <polygon class="axis-head" points="704,494 696.8,490.5 696.8,497.5"/>
+  <text x="704" y="511" class="note" text-anchor="end">time</text>
+</svg>

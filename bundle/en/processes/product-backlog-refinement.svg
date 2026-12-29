@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 448" data-pb-shows="time abstraction-level gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Product Backlog Refinement: the nearest part of a large item is split again and again until it fits a Sprint</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="448"/>
+  <text x="20" y="24" class="strong">Only the part needed soon is cut small. The rest stays coarse.</text>
+  <text x="20" y="44" class="note">Schematic. The height of a card is the size of an item; higher cards are ordered first.</text>
+  <rect class="period" x="20" y="80" width="574" height="290" rx="4"/>
+  <rect class="period" x="598" y="80" width="106" height="290" rx="4"/>
+  <text x="28" y="98" class="note">Sprint</text>
+  <text x="618" y="98" class="note">next Sprint</text>
+  <rect class="card" x="36" y="120" width="56" height="180" rx="3"/>
+  <text x="36" y="320" class="note">one large,</text>
+  <text x="36" y="337" class="note">vague item</text>
+  <path class="work" d="M92 210C146 210 146 155 200 155"/>
+  <path class="work" d="M92 210C146 210 146 255 200 255"/>
+  <rect class="card" x="200" y="120" width="56" height="70" rx="3"/>
+  <rect class="card" x="200" y="210" width="56" height="90" rx="3"/>
+  <path class="work" d="M256 255L512 255"/>
+  <path class="work" d="M256 155C308 155 308 132 360 132"/>
+  <path class="work" d="M256 155C308 155 308 178 360 178"/>
+  <rect class="card" x="360" y="120" width="56" height="24" rx="3"/>
+  <rect class="card" x="360" y="152" width="56" height="52" rx="3"/>
+  <path class="work" d="M416 132L512 132"/>
+  <path class="work" d="M416 178C464 178 464 164 512 164"/>
+  <path class="work" d="M416 178C464 178 464 192 512 192"/>
+  <rect class="card" x="512" y="120" width="56" height="24" rx="3"/>
+  <rect class="card" x="512" y="152" width="56" height="24" rx="3"/>
+  <rect class="card" x="512" y="180" width="56" height="24" rx="3"/>
+  <rect class="card" x="512" y="210" width="56" height="90" rx="3"/>
+  <text x="512" y="320" class="note">still</text>
+  <text x="512" y="337" class="note">coarse</text>
+  <rect class="ink-fill" x="593" y="112" width="6" height="100"/>
+  <path class="work" d="M568 132L650 132"/>
+  <path class="work" d="M568 164L650 164"/>
+  <path class="work" d="M568 192L650 192"/>
+  <text x="602" y="232" class="note">small enough to</text>
+  <text x="602" y="249" class="note">finish in a Sprint</text>
+  <text x="596" y="320" class="note" text-anchor="middle">Sprint</text>
+  <text x="596" y="337" class="note" text-anchor="middle">Planning</text>
+  <circle class="ink-fill" cx="146" cy="362" r="6"/>
+  <text x="146" y="388" class="note" text-anchor="middle">refine</text>
+  <circle class="ink-fill" cx="308" cy="362" r="6"/>
+  <text x="308" y="388" class="note" text-anchor="middle">refine</text>
+  <circle class="ink-fill" cx="464" cy="362" r="6"/>
+  <text x="464" y="388" class="note" text-anchor="middle">refine</text>
+  <path class="axis" d="M20 420L698 420"/>
+  <polygon class="axis-head" points="704,420 696.8,416.5 696.8,423.5"/>
+  <text x="704" y="437" class="note" text-anchor="end">time</text>
+</svg>

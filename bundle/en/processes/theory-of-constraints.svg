@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" data-pb-shows="time wip-limit" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Theory of Constraints: work queues before the narrowest station, and five steps that loop back to finding the next constraint</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="372"/>
+  <text x="20" y="24" class="strong">The narrowest station sets the pace, and items wait in front of it.</text>
+  <text x="20" y="44" class="note">Schematic. The height of a station stands for its capacity.</text>
+  <polygon class="card" points="60,100 160,100 160,160 60,160"/>
+  <text x="110" y="182" class="note" text-anchor="middle">Station 1</text>
+  <polygon class="card" points="230,104 330,104 330,156 230,156"/>
+  <text x="280" y="182" class="note" text-anchor="middle">Station 2</text>
+  <polygon class="urgent-fill" points="400,121 500,121 500,139 400,139"/>
+  <text x="450" y="182" class="note" text-anchor="middle">Station 3</text>
+  <polygon class="card" points="570,106 670,106 670,154 570,154"/>
+  <text x="620" y="182" class="note" text-anchor="middle">Station 4</text>
+  <path class="measure" d="M164 130L226 130"/>
+  <polygon class="ink-fill" points="226,130 218.8,126.5 218.8,133.5"/>
+  <path class="measure" d="M334 130L396 130"/>
+  <polygon class="ink-fill" points="396,130 388.8,126.5 388.8,133.5"/>
+  <path class="measure" d="M504 130L566 130"/>
+  <polygon class="ink-fill" points="566,130 558.8,126.5 558.8,133.5"/>
+  <rect class="card" x="348" y="100" width="22" height="16" rx="3"/>
+  <rect class="card" x="351" y="95" width="22" height="16" rx="3"/>
+  <rect class="card" x="354" y="90" width="22" height="16" rx="3"/>
+  <rect class="card" x="357" y="85" width="22" height="16" rx="3"/>
+  <text x="450" y="82" class="note" text-anchor="middle">constraint</text>
+  <path class="loop back" d="M640 250C530 188.8 200 188.8 90 250"/>
+  <polygon class="loop-head back" points="90,250 98,249.5 94.6,243.5"/>
+  <path class="work" d="M90 268L624 268"/>
+  <polygon class="ink-fill" points="631,268 623.8,264.5 623.8,271.5"/>
+  <polygon class="ink-fill" points="90,261 97,268 90,275 83,268"/>
+  <text x="90" y="298" class="strong" text-anchor="middle">Identify</text>
+  <text x="90" y="316" class="note" text-anchor="middle">the constraint</text>
+  <polygon class="ink-fill" points="230,261 237,268 230,275 223,268"/>
+  <text x="230" y="298" class="strong" text-anchor="middle">Exploit</text>
+  <text x="230" y="316" class="note" text-anchor="middle">get the most</text>
+  <polygon class="ink-fill" points="370,261 377,268 370,275 363,268"/>
+  <text x="370" y="298" class="strong" text-anchor="middle">Subordinate</text>
+  <text x="370" y="316" class="note" text-anchor="middle">the rest follows</text>
+  <polygon class="ink-fill" points="510,261 517,268 510,275 503,268"/>
+  <text x="510" y="298" class="strong" text-anchor="middle">Elevate</text>
+  <text x="510" y="316" class="note" text-anchor="middle">add capacity</text>
+  <polygon class="ink-fill" points="640,261 647,268 640,275 633,268"/>
+  <text x="640" y="298" class="strong" text-anchor="middle">Repeat</text>
+  <text x="640" y="316" class="note" text-anchor="middle">from step one</text>
+  <path class="axis" d="M20 342L698 342"/>
+  <polygon class="axis-head" points="704,342 696.8,338.5 696.8,345.5"/>
+  <text x="704" y="359" class="note" text-anchor="end">time</text>
+</svg>

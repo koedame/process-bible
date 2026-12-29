@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 402" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Strangler fig: the new system takes over part by part while a rewrite waits for one switch</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="402"/>
+  <text x="20" y="24" class="strong">Each part goes live as it moves. The old system thins out.</text>
+  <text x="20" y="44" class="note">Schematic. Height: which system serves the functions.</text>
+  <path class="measure" d="M130 80L700 80"/>
+  <text x="130" y="72">router: sends each request to old or new</text>
+  <path class="measure" d="M500 80L500 134"/>
+  <polygon class="ink-fill" points="500,134 503.5,126.8 496.5,126.8"/>
+  <path class="measure" d="M524 80L524 212"/>
+  <polygon class="ink-fill" points="524,212 527.5,204.8 520.5,204.8"/>
+  <polygon class="period" points="130,236 250,236 250,212 350,212 350,182 450,182 450,152 550,152 550,116 550,116 130,116"/>
+  <polygon class="envelope" points="130,236 250,236 250,212 350,212 350,182 450,182 450,152 550,152 550,116 700,116 700,236"/>
+  <path class="work" d="M130 236L250 236L250 212L350 212L350 182L450 182L450 152L550 152L550 116H700"/>
+  <text x="20" y="132">old system</text>
+  <text x="20" y="232">new system</text>
+  <path class="axis" d="M250 236L250 262"/>
+  <path class="done" d="M250 272L250 250"/>
+  <polygon class="done-fill" points="250,250 264,255 250,260"/>
+  <path class="axis" d="M350 236L350 262"/>
+  <path class="done" d="M350 272L350 250"/>
+  <polygon class="done-fill" points="350,250 364,255 350,260"/>
+  <path class="axis" d="M450 236L450 262"/>
+  <path class="done" d="M450 272L450 250"/>
+  <polygon class="done-fill" points="450,250 464,255 450,260"/>
+  <path class="axis" d="M550 236L550 262"/>
+  <path class="done" d="M550 272L550 250"/>
+  <polygon class="done-fill" points="550,250 564,255 550,260"/>
+  <text x="130" y="266" class="on-done">goes live:</text>
+  <text x="564" y="106" class="note">old system deleted</text>
+  <text x="20" y="330">rewrite</text>
+  <path class="ghost" d="M130 326L550 326"/>
+  <path class="done" d="M550 326L550 304"/>
+  <polygon class="done-fill" points="550,304 564,309 550,314"/>
+  <text x="130" y="316" class="note">nothing reaches users until the switch</text>
+  <path class="axis" d="M130 366L698 366"/>
+  <polygon class="axis-head" points="704,366 696.8,362.5 696.8,369.5"/>
+  <text x="704" y="383" class="note" text-anchor="end">time</text>
+</svg>

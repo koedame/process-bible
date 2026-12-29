@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 382" data-pb-shows="time handoff feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Cleanroom: a development team verifies increments without running them, and a separate team certifies the accumulating system</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="382"/>
+  <text x="20" y="24" class="strong">Code is verified by people, then first run by a separate test team.</text>
+  <text x="20" y="42" class="note">Schematic. Three increments are an example.</text>
+  <text x="20" y="80" class="strong">Development team: design and verify, no execution</text>
+  <path class="work" d="M60 140L230 140"/>
+  <text x="145" y="130" text-anchor="middle">increment 1</text>
+  <path class="work" d="M230 140L400 140"/>
+  <text x="315" y="130" text-anchor="middle">increment 2</text>
+  <path class="work" d="M400 140L570 140"/>
+  <text x="485" y="130" text-anchor="middle">increment 3</text>
+  <circle class="ink-fill" cx="230" cy="140" r="6"/>
+  <circle class="ink-fill" cx="400" cy="140" r="6"/>
+  <circle class="ink-fill" cx="570" cy="140" r="6"/>
+  <path class="measure" d="M230 148L230 241"/>
+  <polygon class="ink-fill" points="230,241 233.5,233.8 226.5,233.8"/>
+  <path class="measure" d="M400 148L400 241"/>
+  <polygon class="ink-fill" points="400,241 403.5,233.8 396.5,233.8"/>
+  <path class="measure" d="M570 148L570 241"/>
+  <polygon class="ink-fill" points="570,241 573.5,233.8 566.5,233.8"/>
+  <path class="work" d="M230 250L350 250"/>
+  <circle class="ink-fill" cx="230" cy="250" r="6"/>
+  <text x="290" y="272" text-anchor="middle">test 1</text>
+  <path class="work" d="M400 250L520 250"/>
+  <circle class="ink-fill" cx="400" cy="250" r="6"/>
+  <text x="460" y="272" text-anchor="middle">test 1+2</text>
+  <path class="work" d="M570 250L690 250"/>
+  <circle class="ink-fill" cx="570" cy="250" r="6"/>
+  <text x="630" y="272" text-anchor="middle">test 1+2+3</text>
+  <path class="done" d="M690 250L690 220"/>
+  <polygon class="done-fill" points="690,220 704,225 690,230"/>
+  <text x="682" y="196" text-anchor="end">release, with</text>
+  <text x="682" y="213" text-anchor="end">certified MTTF</text>
+  <path class="loop" d="M350 244L374 147"/>
+  <polygon class="loop-head" points="374,147 368.9,153.2 375.6,154.8"/>
+  <path class="loop" d="M520 244L544 147"/>
+  <polygon class="loop-head" points="544,147 538.9,153.2 545.6,154.8"/>
+  <text x="20" y="186" class="on-loop">rising arrows: failure</text>
+  <text x="20" y="203" class="on-loop">data can change the process</text>
+  <text x="20" y="296" class="strong">Test team: usage tests that certify mean time to failure (MTTF)</text>
+  <path class="measure" d="M60 318H350M60 313V323M350 313V323"/>
+  <text x="205" y="337" class="note" text-anchor="middle">increment 1: work starts, then its reliability is measured</text>
+  <path class="axis" d="M20 356L698 356"/>
+  <polygon class="axis-head" points="704,356 696.8,352.5 696.8,359.5"/>
+  <text x="704" y="373" class="note" text-anchor="end">time</text>
+</svg>

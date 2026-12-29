@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 494" data-pb-shows="time feedback-delay gate abstraction-level" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>V-Modell XT: decision gates along a V, with each test specified on the way down and judged on the way up</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="494"/>
+  <text x="20" y="24" class="strong">The higher the arc, the longer a test waits for its verdict.</text>
+  <text x="20" y="44" class="note">Schematic client and contractor project. Each bar is a decision gate: go on, redo, restart or stop.</text>
+  <path class="work" d="M170 132L225 202"/>
+  <path class="work" d="M225 202L280 272"/>
+  <path class="work" d="M280 272L335 342"/>
+  <path class="work" d="M335 342L385 342"/>
+  <path class="work" d="M385 342L440 272"/>
+  <path class="work" d="M440 272L495 202"/>
+  <path class="work" d="M495 202L550 132"/>
+  <rect class="ink-fill" x="167" y="118" width="6" height="28"/>
+  <rect class="ink-fill" x="222" y="188" width="6" height="28"/>
+  <rect class="ink-fill" x="277" y="258" width="6" height="28"/>
+  <rect class="ink-fill" x="332" y="328" width="6" height="28"/>
+  <rect class="ink-fill" x="382" y="328" width="6" height="28"/>
+  <rect class="ink-fill" x="437" y="258" width="6" height="28"/>
+  <rect class="ink-fill" x="492" y="188" width="6" height="28"/>
+  <rect class="ink-fill" x="547" y="118" width="6" height="28"/>
+  <text x="159" y="137" text-anchor="end">contract awarded</text>
+  <text x="214" y="207" text-anchor="end">overall system designed</text>
+  <text x="269" y="277" text-anchor="end">system designed</text>
+  <text x="324" y="347" text-anchor="end">units designed</text>
+  <text x="396" y="347">units built</text>
+  <text x="451" y="277">system integrated</text>
+  <text x="506" y="207">delivery made</text>
+  <text x="561" y="137">acceptance declared</text>
+  <path class="loop" d="M170 115C246 75.1 474 75.1 550 115"/>
+  <polygon class="loop-head" points="550,115 545.2,108.6 542,114.7"/>
+  <text x="360" y="79" class="on-loop" text-anchor="middle">acceptance test</text>
+  <path class="loop" d="M225 185C279 150.4 441 150.4 495 185"/>
+  <polygon class="loop-head" points="495,185 490.8,178.2 487.1,184"/>
+  <text x="360" y="153" class="on-loop" text-anchor="middle">delivery checks</text>
+  <path class="loop" d="M280 255C312 225.7 408 225.7 440 255"/>
+  <polygon class="loop-head" points="440,255 437,247.6 432.3,252.7"/>
+  <text x="360" y="227" class="on-loop" text-anchor="middle">system test</text>
+  <path class="loop" d="M335 325C345 303.7 375 303.7 385 325"/>
+  <polygon class="loop-head" points="385,325 385.1,317 378.8,320"/>
+  <text x="360" y="303" class="on-loop" text-anchor="middle">unit test</text>
+  <path class="work" d="M40 92L170 118"/>
+  <path class="work" d="M550 118L690 92"/>
+  <rect class="ink-fill" x="37" y="78" width="6" height="28"/>
+  <rect class="ink-fill" x="687" y="78" width="6" height="28"/>
+  <text x="32" y="72" class="note">approved, initialised</text>
+  <text x="712" y="72" class="note" text-anchor="end">completed</text>
+  <text x="20" y="338" class="note">lower on the page:</text>
+  <text x="20" y="355" class="note">finer detail</text>
+  <path class="loop back" d="M550 388C479.4 433.2 267.6 433.2 197 388"/>
+  <polygon class="loop-head back" points="197,388 201.2,394.8 204.9,389"/>
+  <text x="360" y="437" class="on-loop" text-anchor="middle">usually several iterations: down the left side again</text>
+  <path class="axis" d="M20 466L698 466"/>
+  <polygon class="axis-head" points="704,466 696.8,462.5 696.8,469.5"/>
+  <text x="704" y="483" class="note" text-anchor="end">time</text>
+</svg>

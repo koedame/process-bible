@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" data-pb-shows="time branch-merge gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Experience-Based Co-Design: staff and patients apart, a joint event sets priorities, small co-design groups, then a joint review</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="430"/>
+  <text x="20" y="24" class="strong">Apart to tell what it is like, together to choose, in small groups to design.</text>
+  <text x="20" y="42" class="note">Schematic, not to scale. Six stages from a 2014 paper; the two feedback events from the toolkit.</text>
+  <text x="20" y="60" class="note">Four groups stand for typically four to six. Dashed: that side is not yet, or no longer, gathering.</text>
+  <circle class="ink-fill" cx="50" cy="236" r="6"/>
+  <path class="work" d="M50 236L76 236"/>
+  <text x="20" y="262">1  set up</text>
+  <path class="work" d="M76 236C103 236 103 176 130 176"/>
+  <path class="work" d="M130 176L220 176"/>
+  <path class="ghost" d="M220 176L330 176"/>
+  <circle class="ink-fill" cx="330" cy="176" r="6"/>
+  <text x="130" y="144">2  staff: observed, interviewed</text>
+  <text x="330" y="162" class="note" text-anchor="middle">staff feedback event</text>
+  <path class="work" d="M76 236C103 236 103 296 130 296"/>
+  <path class="ghost" d="M130 296L200 296"/>
+  <path class="work" d="M200 296L330 296"/>
+  <circle class="ink-fill" cx="330" cy="296" r="6"/>
+  <text x="200" y="336">3  patients and carers: observed, filmed</text>
+  <text x="330" y="318" class="note" text-anchor="middle">patient feedback event</text>
+  <path class="work" d="M330 176C375 176 375 236 420 236"/>
+  <path class="work" d="M330 296C375 296 375 236 420 236"/>
+  <rect class="ink-fill" x="417" y="212" width="6" height="48"/>
+  <text x="420" y="96" text-anchor="middle">4  joint event: trigger film, priorities</text>
+  <path class="ghost" d="M420 104L420 206"/>
+  <path class="work" d="M420 236C453 236 453 191 486 191"/>
+  <path class="work" d="M486 191L606 191"/>
+  <path class="work" d="M606 191C637 191 637 236 668 236"/>
+  <path class="work" d="M420 236C453 236 453 221 486 221"/>
+  <path class="work" d="M486 221L606 221"/>
+  <path class="work" d="M606 221C637 221 637 236 668 236"/>
+  <path class="work" d="M420 236C453 236 453 251 486 251"/>
+  <path class="work" d="M486 251L606 251"/>
+  <path class="work" d="M606 251C637 251 637 236 668 236"/>
+  <path class="work" d="M420 236C453 236 453 281 486 281"/>
+  <path class="work" d="M486 281L606 281"/>
+  <path class="work" d="M606 281C637 281 637 236 668 236"/>
+  <text x="532" y="310" text-anchor="middle">5  small co-design groups</text>
+  <path class="loop" d="M428 196C476 113.5 620 143.5 668 226"/>
+  <polygon class="loop-head" points="668,226 667.4,218 661.4,221.5"/>
+  <text x="565" y="112" class="on-loop" text-anchor="middle">what changed is reviewed</text>
+  <circle class="merge" cx="668" cy="236" r="6"/>
+  <text x="700" y="310" text-anchor="end">6  review</text>
+  <text x="700" y="328" class="note" text-anchor="end">and celebrate</text>
+  <path class="measure" d="M50 370H668M50 365V375M668 365V375"/>
+  <text x="357" y="390" class="note" text-anchor="middle">a full cycle typically takes 9 to 12 months</text>
+  <path class="axis" d="M20 408L698 408"/>
+  <polygon class="axis-head" points="704,408 696.8,404.5 696.8,411.5"/>
+  <text x="704" y="425" class="note" text-anchor="end">time</text>
+</svg>

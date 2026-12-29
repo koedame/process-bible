@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" data-pb-shows="time abstraction-level" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Japan’s 2010 guideline, which keeps GAMP 5 category numbers: the specifications and qualification steps asked of off-the-shelf, configured and custom software</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="560"/>
+  <text x="20" y="24" class="strong">The more the software is shaped to you, the more of the V is asked for.</text>
+  <text x="20" y="44" class="note">Schematic, after the category table of Japan’s 2010 guideline; not ISPE’s own figure.</text>
+  <text x="20" y="62" class="note">Dot: asked for. Cross: may be left out. “If assessed”: the system assessment decides.</text>
+  <text x="20" y="80" class="note">Each horizontal line joins a specification to the step that checks against it.</text>
+  <text x="246" y="108" class="note" text-anchor="end">specify</text>
+  <text x="524" y="108" class="note">qualify</text>
+  <text x="20" y="137" class="strong">Category 3</text>
+  <text x="20" y="156" class="note">off the shelf, stand-alone</text>
+  <path class="loop" d="M269 132L501 132"/>
+  <circle class="commit" cx="260" cy="132" r="4.5"/>
+  <circle class="commit" cx="510" cy="132" r="4.5"/>
+  <text x="246" y="137" text-anchor="end">requirements</text>
+  <text x="524" y="137">performance (PQ)</text>
+  <path class="ghost" d="M309 164L461 164"/>
+  <path class="reject" d="M295 159L305 169M295 169L305 159"/>
+  <path class="reject" d="M465 159L475 169M465 169L475 159"/>
+  <text x="286" y="169" class="note" text-anchor="end">functional spec</text>
+  <text x="484" y="169" class="note">operation (OQ)</text>
+  <path class="ghost" d="M349 196L421 196"/>
+  <path class="reject" d="M335 191L345 201M335 201L345 191"/>
+  <circle class="commit" cx="430" cy="196" r="4.5"/>
+  <text x="326" y="201" class="note" text-anchor="end">design spec</text>
+  <text x="444" y="201">installation (IQ)</text>
+  <path class="work" d="M340 203L377 220"/>
+  <path class="work" d="M393 220L430 203"/>
+  <text x="385" y="238" text-anchor="middle">use as sold</text>
+  <text x="20" y="269" class="strong">Category 4</text>
+  <text x="20" y="288" class="note">configured</text>
+  <path class="loop" d="M269 264L501 264"/>
+  <circle class="commit" cx="260" cy="264" r="4.5"/>
+  <circle class="commit" cx="510" cy="264" r="4.5"/>
+  <text x="246" y="269" text-anchor="end">requirements</text>
+  <text x="524" y="269">performance (PQ)</text>
+  <path class="loop optional" d="M309 296L461 296"/>
+  <circle class="commit" cx="300" cy="296" r="4.5"/>
+  <circle class="commit" cx="470" cy="296" r="4.5"/>
+  <text x="286" y="301" text-anchor="end">functional spec: if assessed</text>
+  <text x="484" y="301">operation (OQ): if assessed</text>
+  <path class="loop optional" d="M349 328L421 328"/>
+  <circle class="commit" cx="340" cy="328" r="4.5"/>
+  <circle class="commit" cx="430" cy="328" r="4.5"/>
+  <text x="326" y="333" text-anchor="end">design spec: if assessed</text>
+  <text x="444" y="333">installation (IQ)</text>
+  <path class="work" d="M340 335L377 352"/>
+  <path class="work" d="M393 352L430 335"/>
+  <text x="385" y="370" text-anchor="middle">configure</text>
+  <text x="20" y="401" class="strong">Category 5</text>
+  <text x="20" y="420" class="note">custom</text>
+  <text x="20" y="440" class="note">simple functions may</text>
+  <text x="20" y="457" class="note">skip FS and DS</text>
+  <path class="loop" d="M269 396L501 396"/>
+  <circle class="commit" cx="260" cy="396" r="4.5"/>
+  <circle class="commit" cx="510" cy="396" r="4.5"/>
+  <text x="246" y="401" text-anchor="end">requirements</text>
+  <text x="524" y="401">performance (PQ)</text>
+  <path class="loop" d="M309 428L461 428"/>
+  <circle class="commit" cx="300" cy="428" r="4.5"/>
+  <circle class="commit" cx="470" cy="428" r="4.5"/>
+  <text x="286" y="433" text-anchor="end">functional spec</text>
+  <text x="484" y="433">operation (OQ)</text>
+  <path class="loop" d="M349 460L421 460"/>
+  <circle class="commit" cx="340" cy="460" r="4.5"/>
+  <circle class="commit" cx="430" cy="460" r="4.5"/>
+  <text x="326" y="465" text-anchor="end">design spec</text>
+  <text x="444" y="465">installation (IQ)</text>
+  <path class="work" d="M340 467L377 484"/>
+  <path class="work" d="M393 484L430 467"/>
+  <text x="385" y="502" text-anchor="middle">design and program</text>
+  <path class="axis" d="M20 526L698 526"/>
+  <polygon class="axis-head" points="704,526 696.8,522.5 696.8,529.5"/>
+  <text x="704" y="543" class="note" text-anchor="end">time</text>
+</svg>

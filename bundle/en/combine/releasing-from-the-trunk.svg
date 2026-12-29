@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 544" data-pb-shows="time branch-merge gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>The same fix and the same big feature on one trunk, released without and with a feature toggle</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="544"/>
+  <text x="20" y="24" class="strong">A half-built feature holds back the fix, unless a switch keeps it off.</text>
+  <text x="20" y="44" class="note">Schematic, invented days. The business wants the fix released on day 5.</text>
+  <text x="20" y="86" class="strong">Trunk and delivery, no switch</text>
+  <text x="20" y="134">users</text>
+  <text x="20" y="176" class="note">a fix</text>
+  <text x="20" y="208">trunk</text>
+  <text x="20" y="240" class="note">a big feature,</text>
+  <text x="20" y="257" class="note">in three pieces</text>
+  <path class="axis" d="M150 130L670 130"/>
+  <path class="work" d="M150 204L670 204"/>
+  <path class="work" d="M285.2 204C295.2 204 295.2 172 305.2 172"/>
+  <path class="work" d="M305.2 172L338 172"/>
+  <path class="work" d="M338 172C348 172 348 204 358 204"/>
+  <circle class="commit" cx="321.6" cy="172" r="4.5"/>
+  <circle class="merge" cx="358" cy="204" r="6"/>
+  <path class="work" d="M165.6 204C175.6 204 175.6 236 185.6 236"/>
+  <path class="work" d="M185.6 236L234 236"/>
+  <path class="work" d="M234 236C244 236 244 204 254 204"/>
+  <circle class="commit" cx="209.8" cy="236" r="4.5"/>
+  <circle class="merge" cx="254" cy="204" r="6"/>
+  <path class="work" d="M274.8 204C284.8 204 284.8 236 294.8 236"/>
+  <path class="work" d="M294.8 236L338 236"/>
+  <path class="work" d="M338 236C348 236 348 204 358 204"/>
+  <circle class="commit" cx="316.4" cy="236" r="4.5"/>
+  <circle class="merge" cx="358" cy="204" r="6"/>
+  <path class="work" d="M425.6 204C435.6 204 435.6 236 445.6 236"/>
+  <path class="work" d="M445.6 236L494 236"/>
+  <path class="work" d="M494 236C504 236 504 204 514 204"/>
+  <circle class="commit" cx="469.8" cy="236" r="4.5"/>
+  <circle class="merge" cx="514" cy="204" r="6"/>
+  <path class="wait" d="M362 195H508"/>
+  <text x="462" y="188" class="on-wait" text-anchor="middle">the fix waits</text>
+  <path class="ghost" d="M410 130L410 164"/>
+  <path class="reject" d="M404 124L416 136M404 136L416 124"/>
+  <text x="400" y="122" class="note" text-anchor="end">day 5: no release</text>
+  <path class="done" d="M514 204L514 130"/>
+  <rect class="ink-fill" x="511" y="140" width="6" height="22"/>
+  <path class="done" d="M514 130L514 108"/>
+  <polygon class="done-fill" points="514,108 528,113 514,118"/>
+  <text x="532" y="122" class="on-done">day 7: fix and feature</text>
+  <text x="20" y="294" class="strong">With a feature toggle</text>
+  <text x="20" y="342">users</text>
+  <text x="20" y="384" class="note">a fix</text>
+  <text x="20" y="416">trunk</text>
+  <text x="20" y="448" class="note">a big feature,</text>
+  <text x="20" y="465" class="note">in three pieces</text>
+  <path class="axis" d="M150 338L670 338"/>
+  <path class="work" d="M150 412L670 412"/>
+  <path class="work" d="M285.2 412C295.2 412 295.2 380 305.2 380"/>
+  <path class="work" d="M305.2 380L338 380"/>
+  <path class="work" d="M338 380C348 380 348 412 358 412"/>
+  <circle class="commit" cx="321.6" cy="380" r="4.5"/>
+  <circle class="merge" cx="358" cy="412" r="6"/>
+  <path class="work" d="M165.6 412C175.6 412 175.6 444 185.6 444"/>
+  <path class="work" d="M185.6 444L234 444"/>
+  <path class="work" d="M234 444C244 444 244 412 254 412"/>
+  <circle class="commit" cx="209.8" cy="444" r="4.5"/>
+  <circle class="merge" cx="254" cy="412" r="6"/>
+  <path class="work" d="M274.8 412C284.8 412 284.8 444 294.8 444"/>
+  <path class="work" d="M294.8 444L338 444"/>
+  <path class="work" d="M338 444C348 444 348 412 358 412"/>
+  <circle class="commit" cx="316.4" cy="444" r="4.5"/>
+  <circle class="merge" cx="358" cy="412" r="6"/>
+  <path class="work" d="M425.6 412C435.6 412 435.6 444 445.6 444"/>
+  <path class="work" d="M445.6 444L494 444"/>
+  <path class="work" d="M494 444C504 444 504 412 514 412"/>
+  <circle class="commit" cx="469.8" cy="444" r="4.5"/>
+  <circle class="merge" cx="514" cy="412" r="6"/>
+  <path class="done" d="M410 412L410 338"/>
+  <rect class="ink-fill" x="407" y="348" width="6" height="22"/>
+  <path class="done" d="M410 338L410 316"/>
+  <polygon class="done-fill" points="410,316 424,321 410,326"/>
+  <text x="402" y="330" class="on-done" text-anchor="end">day 5: the fix</text>
+  <path class="ghost" d="M414 337L566 337"/>
+  <text x="422" y="356" class="note">deployed, off</text>
+  <path class="done" d="M566 338L566 316"/>
+  <polygon class="done-fill" points="566,316 580,321 566,326"/>
+  <text x="584" y="330" class="on-done">day 8: switched on</text>
+  <path class="measure" d="M176 468H649.2M176 463V473M649.2 463V473"/>
+  <path class="reject" d="M643.2 462L655.2 474M643.2 474L655.2 462"/>
+  <text x="412.6" y="488" class="note" text-anchor="middle">the switch exists: test the feature off and on, then delete it</text>
+  <path class="axis" d="M150 516L698 516"/>
+  <polygon class="axis-head" points="704,516 696.8,512.5 696.8,519.5"/>
+  <text x="704" y="533" class="note" text-anchor="end"></text>
+  <text x="202" y="534" class="note" text-anchor="middle">day 1</text>
+  <text x="254" y="534" class="note" text-anchor="middle">day 2</text>
+  <text x="306" y="534" class="note" text-anchor="middle">day 3</text>
+  <text x="358" y="534" class="note" text-anchor="middle">day 4</text>
+  <text x="410" y="534" class="note" text-anchor="middle">day 5</text>
+  <text x="462" y="534" class="note" text-anchor="middle">day 6</text>
+  <text x="514" y="534" class="note" text-anchor="middle">day 7</text>
+  <text x="566" y="534" class="note" text-anchor="middle">day 8</text>
+  <text x="618" y="534" class="note" text-anchor="middle">day 9</text>
+</svg>

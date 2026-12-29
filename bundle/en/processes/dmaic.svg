@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>DMAIC: the process is measured and causes are confirmed before it is changed, and performance is still checked after the change is written into procedures</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="400"/>
+  <text x="20" y="24" class="strong">Variation stays until causes are confirmed; then the gain has to be held.</text>
+  <text x="20" y="44" class="note">Schematic. Dots are invented defect measurements; lower and closer together is better.</text>
+  <text x="66" y="84" class="strong">Define</text>
+  <text x="136" y="84" class="strong">Measure</text>
+  <text x="276" y="84" class="strong">Analyze</text>
+  <text x="426" y="84" class="strong">Improve</text>
+  <text x="536" y="84" class="strong">Control</text>
+  <path class="axis" d="M130 92L130 262"/>
+  <path class="axis" d="M270 92L270 262"/>
+  <path class="axis" d="M420 92L420 262"/>
+  <path class="axis" d="M530 92L530 262"/>
+  <rect class="ink-fill" x="417" y="108" width="6" height="136"/>
+  <text x="66" y="180" class="note">problem</text>
+  <text x="66" y="197" class="note">stated</text>
+  <text x="536" y="128" class="note">in procedures</text>
+  <text x="420" y="280" class="note" text-anchor="middle">cause confirmed</text>
+  <circle class="commit" cx="138" cy="136" r="4.5"/>
+  <circle class="commit" cx="154" cy="196" r="4.5"/>
+  <circle class="commit" cx="170" cy="158" r="4.5"/>
+  <circle class="commit" cx="186" cy="208" r="4.5"/>
+  <circle class="commit" cx="202" cy="142" r="4.5"/>
+  <circle class="commit" cx="218" cy="178" r="4.5"/>
+  <circle class="commit" cx="234" cy="130" r="4.5"/>
+  <circle class="commit" cx="250" cy="200" r="4.5"/>
+  <circle class="commit" cx="278" cy="164" r="4.5"/>
+  <circle class="commit" cx="294" cy="192" r="4.5"/>
+  <circle class="commit" cx="310" cy="138" r="4.5"/>
+  <circle class="commit" cx="326" cy="184" r="4.5"/>
+  <circle class="commit" cx="342" cy="204" r="4.5"/>
+  <circle class="commit" cx="358" cy="150" r="4.5"/>
+  <circle class="commit" cx="374" cy="174" r="4.5"/>
+  <circle class="commit" cx="390" cy="134" r="4.5"/>
+  <circle class="commit" cx="406" cy="198" r="4.5"/>
+  <circle class="commit" cx="434" cy="205" r="4.5"/>
+  <circle class="commit" cx="460" cy="229" r="4.5"/>
+  <circle class="commit" cx="486" cy="207" r="4.5"/>
+  <circle class="commit" cx="512" cy="221" r="4.5"/>
+  <circle class="commit" cx="574" cy="208" r="4.5"/>
+  <circle class="commit" cx="618" cy="220" r="4.5"/>
+  <circle class="commit" cx="662" cy="208" r="4.5"/>
+  <path class="ghost" d="M530 197L690 197"/>
+  <path class="ghost" d="M530 233L690 233"/>
+  <text x="676" y="189" class="note" text-anchor="end">periodic checks</text>
+  <path class="measure" d="M60 308H690M60 303V313M690 303V313"/>
+  <text x="375" y="330" class="note" text-anchor="middle">the phases: several months to a year or more</text>
+  <path class="measure" d="M60 348H74M60 343V353M74 343V353"/>
+  <text x="84" y="353" class="note">a lean kaizen event, about a week, for comparison</text>
+  <path class="axis" d="M20 378L698 378"/>
+  <polygon class="axis-head" points="704,378 696.8,374.5 696.8,381.5"/>
+  <text x="704" y="395" class="note" text-anchor="end">time</text>
+</svg>

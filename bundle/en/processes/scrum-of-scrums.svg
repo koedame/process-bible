@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Scrum of Scrums: how long a dependency waits under a daily and a weekly meeting</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="420"/>
+  <text x="20" y="24" class="strong">The meeting frequency sets how long another team stays unaware.</text>
+  <text x="20" y="44" class="note">Schematic. An arc runs from noticing a dependency to the meeting that takes it up.</text>
+  <text x="180" y="86" class="note" text-anchor="middle">Mon</text>
+  <text x="276" y="86" class="note" text-anchor="middle">Tue</text>
+  <text x="372" y="86" class="note" text-anchor="middle">Wed</text>
+  <text x="468" y="86" class="note" text-anchor="middle">Thu</text>
+  <text x="564" y="86" class="note" text-anchor="middle">Fri</text>
+  <text x="660" y="86" class="note" text-anchor="middle">Mon</text>
+  <text x="20" y="195">meets daily</text>
+  <path class="work" d="M150 190L690 190"/>
+  <rect class="ink-fill" x="177" y="180" width="6" height="20"/>
+  <rect class="ink-fill" x="273" y="180" width="6" height="20"/>
+  <rect class="ink-fill" x="369" y="180" width="6" height="20"/>
+  <rect class="ink-fill" x="465" y="180" width="6" height="20"/>
+  <rect class="ink-fill" x="561" y="180" width="6" height="20"/>
+  <rect class="ink-fill" x="657" y="180" width="6" height="20"/>
+  <circle class="ink-fill" cx="296" cy="190" r="6"/>
+  <path class="loop" d="M296 176C311.2 128.1 356.8 128.1 372 176"/>
+  <polygon class="loop-head" points="372,176 373.1,168.1 366.5,170.2"/>
+  <text x="382" y="154" class="on-loop">taken up next morning</text>
+  <text x="20" y="315">meets weekly</text>
+  <path class="work" d="M150 310L690 310"/>
+  <rect class="ink-fill" x="177" y="300" width="6" height="20"/>
+  <rect class="ink-fill" x="657" y="300" width="6" height="20"/>
+  <circle class="ink-fill" cx="296" cy="310" r="6"/>
+  <path class="loop" d="M296 296C368.8 237.5 587.2 237.5 660 296"/>
+  <polygon class="loop-head" points="660,296 656.6,288.8 652.2,294.2"/>
+  <text x="390" y="240" class="on-loop strong" text-anchor="middle">waits until next Monday</text>
+  <text x="296" y="340" class="note" text-anchor="middle">dependency noticed</text>
+  <path class="axis" d="M20 380L698 380"/>
+  <polygon class="axis-head" points="704,380 696.8,376.5 696.8,383.5"/>
+  <text x="704" y="397" class="note" text-anchor="end">time</text>
+</svg>

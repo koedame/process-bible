@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Premortem: a plan judged after it has failed, and the same plan judged against an imagined failure before work starts</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">A premortem judges the plan early, before there is any outcome to see.</text>
+  <text x="20" y="42" class="note">Schematic. The number of causes and their places are invented.</text>
+  <text x="20" y="72" class="strong">Looking back after a failure</text>
+  <path class="work" d="M80 156L598 156"/>
+  <path class="loop" d="M80 148C184.4 92.1 497.6 92.1 602 148"/>
+  <polygon class="loop-head" points="602,148 597.3,141.5 594,147.7"/>
+  <text x="343" y="94" class="on-loop" text-anchor="middle">the plan is judged when it has already failed</text>
+  <circle class="ink-fill" cx="80" cy="156" r="6"/>
+  <path class="reject" d="M599 149L613 163M599 163L613 149"/>
+  <text x="80" y="180" text-anchor="middle">plan</text>
+  <text x="606" y="180" text-anchor="middle">failure</text>
+  <text x="20" y="222" class="strong">Premortem</text>
+  <path class="ghost" d="M606 340C566 246 310 246 270 338"/>
+  <path class="ghost" d="M606 340C566 246 420 246 380 338"/>
+  <path class="ghost" d="M606 340C566 246 530 246 490 338"/>
+  <text x="420" y="242" text-anchor="middle">imagined causes, traced back to decisions</text>
+  <path class="loop" d="M80 338C100 298.1 160 298.1 180 338"/>
+  <polygon class="loop-head" points="180,338 179.9,330 173.7,333.1"/>
+  <path class="work" d="M80 346L180 346"/>
+  <path class="ghost" d="M180 346H598"/>
+  <circle class="ink-fill" cx="80" cy="346" r="6"/>
+  <circle class="ink-fill" cx="180" cy="346" r="6"/>
+  <circle class="ink-fill" cx="270" cy="346" r="6"/>
+  <circle class="ink-fill" cx="380" cy="346" r="6"/>
+  <circle class="ink-fill" cx="490" cy="346" r="6"/>
+  <path class="reject" d="M599 339L613 353M599 353L613 339"/>
+  <text x="80" y="370" text-anchor="middle">plan</text>
+  <text x="180" y="370" text-anchor="middle">premortem</text>
+  <text x="380" y="370" text-anchor="middle">decisions that can still change</text>
+  <text x="626" y="370" text-anchor="middle">failure, imagined</text>
+  <path class="axis" d="M20 408L694 408"/>
+  <polygon class="axis-head" points="700,408 692.8,404.5 692.8,411.5"/>
+  <text x="700" y="425" class="note" text-anchor="end">time</text>
+</svg>

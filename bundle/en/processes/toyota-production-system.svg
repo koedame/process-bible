@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 374" data-pb-shows="time handoff wip-limit" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Toyota Production System: the next process picks up parts, the preceding one replaces them before the next pick-up, and work stops on an abnormality</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="374"/>
+  <text x="20" y="24" class="strong">Only what was taken is made again, and an abnormality stops the work.</text>
+  <text x="20" y="44" class="note">Schematic. Just-in-Time pull in two lanes, with a jidoka stop.</text>
+  <text x="20" y="90" class="strong">Next process</text>
+  <text x="20" y="296" class="strong">Preceding process</text>
+  <rect class="card" x="30" y="188" width="30" height="18" rx="3"/>
+  <rect class="card" x="33" y="183" width="30" height="18" rx="3"/>
+  <rect class="card" x="36" y="178" width="30" height="18" rx="3"/>
+  <path class="ghost" d="M80 184L560 184"/>
+  <text x="568" y="188" class="note">small store</text>
+  <path class="measure" d="M170 178L170 132"/>
+  <polygon class="ink-fill" points="170,132 166.5,139.2 173.5,139.2"/>
+  <circle class="ink-fill" cx="170" cy="120" r="6"/>
+  <text x="182" y="108" class="note">picks up</text>
+  <path class="measure" d="M260 238L260 190"/>
+  <polygon class="ink-fill" points="260,190 256.5,197.2 263.5,197.2"/>
+  <circle class="ink-fill" cx="260" cy="250" r="6"/>
+  <text x="260" y="274" class="note" text-anchor="middle">replaces it</text>
+  <path class="measure" d="M400 178L400 132"/>
+  <polygon class="ink-fill" points="400,132 396.5,139.2 403.5,139.2"/>
+  <circle class="ink-fill" cx="400" cy="120" r="6"/>
+  <text x="412" y="108" class="note">picks up</text>
+  <path class="measure" d="M490 238L490 190"/>
+  <polygon class="ink-fill" points="490,190 486.5,197.2 493.5,197.2"/>
+  <circle class="ink-fill" cx="490" cy="250" r="6"/>
+  <text x="490" y="274" class="note" text-anchor="middle">replaces it</text>
+  <polygon class="urgent-fill" points="600,241 609,250 600,259 591,250"/>
+  <text x="600" y="228" class="on-urgent" text-anchor="middle">abnormality: stop</text>
+  <text x="600" y="274" class="note" text-anchor="middle">andon lights,</text>
+  <text x="600" y="292" class="note" text-anchor="middle">people respond</text>
+  <path class="axis" d="M20 344L698 344"/>
+  <polygon class="axis-head" points="704,344 696.8,340.5 696.8,347.5"/>
+  <text x="704" y="361" class="note" text-anchor="end">time</text>
+</svg>

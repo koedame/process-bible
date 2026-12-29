@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import Sources from '../../components/Sources.astro';
+import { asList, catalog } from '../../lib/catalog.js';
+import { pageData } from '../../lib/jsonld.js';
+import { renderBody, renderInline, sourcesOf } from '../../lib/render.js';
+
+const data = catalog();
+const guide = data.find('guides', 'ai-era');
+const groups = [
+  ['new', 'New with AI'],
+  ['re-evaluated', 'Re-evaluated'],
+  ['changed', 'Changed by AI'],
+].map(([status, title]) => ({
+  status,
+  title,
+  rows: data.sections.processes
+    .filter((p) => p.data['x-pb-ai-era'].status === status)
+    .map((page) => {
+      const ai = page.data['x-pb-ai-era'];
+      return { page, summary: renderInline(ai.summary, page, data), source: sourcesOf(page).find((s) => s.key === ai.source) };
+    }),
+})).filter((g) => g.rows.length);
+const { html: intro, cites } = renderBody(guide, data);
+---
+<Base title={guide.title} description={guide.description} path="/ai/" jsonLd={pageData({ title: guide.title, description: guide.description, path: '/ai/', trail: [] })}>
+  <Breadcrumb trail={[['Home', '/']]} />
+  <h1>{guide.title}</h1>
+  <p class="lede">{guide.description}</p>
+  <div class="prose"><Fragment set:html={intro} /></div>
+  {groups.map((group) => (
+    <section aria-labelledby={group.status}>
+      <h2 id={group.status}>{group.title}</h2>
+      <ul class="rows">
+        {group.rows.map(({ page, summary, source }) => (
+          <li>
+            <a href={`/processes/${page.id}/`}>{page.title}</a>
+            <div>
+              <p set:html={summary} />
+              {source && <p class="meta">Source: <a href={source.url}>{source.title}</a> ({source.year}, {asList(source.author)[0]}{asList(source.author).length > 1 ? ' and others' : ''})</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <div class="prose"><Sources cites={cites} /></div>
+</Base>

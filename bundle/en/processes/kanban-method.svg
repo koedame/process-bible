@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" data-pb-shows="time wip-limit" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Cumulative flow without and with a limit on work in progress (schematic)</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="340"/>
+  <text x="40" y="28" class="strong">No limit on work in progress</text>
+  <polygon class="wait-fill" points="40,270 310,52 310,165 100,270"/>
+  <path class="axis" d="M40 44V270H330"/>
+  <path class="work" d="M40 270L310 52"/>
+  <path class="done" d="M100 270L310 165"/>
+  <path class="measure" d="M130 198V254M125 198H135M125 254H135"/>
+  <path class="measure" d="M290 69V174M285 69H295M285 174H295"/>
+  <path class="measure" d="M146 185H269M146 180V190M269 180V190"/>
+  <text x="136" y="232">WIP</text>
+  <text x="256" y="112">WIP</text>
+  <text x="208" y="179" text-anchor="middle">lead time</text>
+  <text x="266" y="50" class="on-work">started</text>
+  <text x="262" y="214" class="on-done">finished</text>
+  <text x="410" y="28" class="strong">With a limit</text>
+  <polygon class="wait-fill" points="410,270 440,240 680,120 680,165 470,270"/>
+  <path class="axis" d="M410 44V270H700"/>
+  <path class="work" d="M410 270L440 240L680 120"/>
+  <path class="done" d="M470 270L680 165"/>
+  <path class="measure" d="M500 211V254M495 211H505M495 254H505"/>
+  <path class="measure" d="M660 131V174M655 131H665M655 174H665"/>
+  <path class="measure" d="M551 185H639M551 180V190M639 180V190"/>
+  <text x="506" y="232">WIP</text>
+  <text x="626" y="164">WIP</text>
+  <text x="577" y="201" text-anchor="middle">lead time</text>
+  <text x="636" y="112" class="on-work">started</text>
+  <text x="632" y="214" class="on-done">finished</text>
+  <text x="40" y="296">Across: time. Up: items so far. Shaded: work started and not finished.</text>
+  <text x="40" y="320">Schematic, not measured data. Both panels finish work at the same rate.</text>
+</svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" data-pb-shows="time branch-merge gate handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>C4: correct patches are merged, and disagreement arrives as another patch through the same check</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="424"/>
+  <text x="20" y="24" class="strong">Every patch goes through the same check. Disagreement is another patch.</text>
+  <text x="20" y="44" class="note">Schematic. One problem, one fix, then a patch that disagrees with it.</text>
+  <text x="20" y="164">main</text>
+  <text x="20" y="256">fork A</text>
+  <text x="20" y="336">fork B</text>
+  <path class="work" d="M108 160L700 160"/>
+  <circle class="ink-fill" cx="130" cy="100" r="6"/>
+  <text x="146" y="104" class="note">a user logs a problem</text>
+  <path class="work" d="M148 160C168 160 168 252 188 252"/>
+  <path class="work" d="M188 252L284 252"/>
+  <circle class="commit" cx="218" cy="252" r="4.5"/>
+  <path class="work" d="M284 252C326 252 326 160 368 160"/>
+  <rect class="ink-fill" x="323" y="190" width="6" height="32"/>
+  <text x="336" y="222" class="note">check</text>
+  <circle class="merge" cx="368" cy="160" r="6"/>
+  <text x="188" y="276" class="note">fix for the problem</text>
+  <path class="work" d="M440 160C460 160 460 332 480 332"/>
+  <path class="work" d="M480 332L560 332"/>
+  <circle class="commit" cx="510" cy="332" r="4.5"/>
+  <path class="work" d="M560 332C602 332 602 160 644 160"/>
+  <rect class="ink-fill" x="599" y="230" width="6" height="32"/>
+  <text x="612" y="262" class="note">check</text>
+  <circle class="merge" cx="644" cy="160" r="6"/>
+  <text x="480" y="356" class="note">a patch that disagrees</text>
+  <text x="406" y="134" class="note" text-anchor="end">maintainer checks the rules, not the merit</text>
+  <path class="done" d="M420 156L420 134"/>
+  <polygon class="done-fill" points="420,134 434,139 420,144"/>
+  <text x="438" y="148" class="on-done">tag</text>
+  <path class="axis" d="M108 396L698 396"/>
+  <polygon class="axis-head" points="704,396 696.8,392.5 696.8,399.5"/>
+  <text x="704" y="413" class="note" text-anchor="end">time</text>
+</svg>

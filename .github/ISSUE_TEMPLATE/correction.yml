@@ -1,0 +1,26 @@
+name: Report an error
+description: A wrong or missing fact, a source that does not support a claim, or a broken link.
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Write in your own words and do not paste text from books or paid sources. Report a security problem through the private form in the security policy instead.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page.
+      placeholder: https://process-bible.koeda.me/processes/scrum/
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing
+      description: Quote the sentence and say what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source
+      description: A link we can open and read, if you have one.

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" data-pb-shows="time gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>AI-Driven Development Lifecycle: agents do each stage and from ideation on a person approves after it, so the wait for judgment is one stage long</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="410"/>
+  <text x="20" y="24" class="strong">A person judges after each stage, not once at the end.</text>
+  <text x="20" y="44" class="note">Schematic. The stages drawn and their lengths are invented. A thick bar is an approval.</text>
+  <text x="20" y="76" class="strong">Judged once at the end (for comparison)</text>
+  <path class="work" d="M40 124L692 124"/>
+  <path class="loop" d="M40 118C171.2 83.4 564.8 83.4 696 118"/>
+  <polygon class="loop-head" points="696,118 689.9,112.8 688.1,119.5"/>
+  <rect class="ink-fill" x="697" y="112" width="6" height="24"/>
+  <circle class="ink-fill" cx="40" cy="124" r="6"/>
+  <text x="20" y="170" class="strong">AI-DLC</text>
+  <path class="loop" d="M130 258C141.2 218.1 174.8 218.1 186 258"/>
+  <polygon class="loop-head" points="186,258 187.4,250.1 180.7,252"/>
+  <path class="loop" d="M190 258C201.2 218.1 234.8 218.1 246 258"/>
+  <polygon class="loop-head" points="246,258 247.4,250.1 240.7,252"/>
+  <path class="loop" d="M250 258C259.2 218.1 286.8 218.1 296 258"/>
+  <polygon class="loop-head" points="296,258 297.8,250.2 291,251.8"/>
+  <path class="loop" d="M300 258C309.2 218.1 336.8 218.1 346 258"/>
+  <polygon class="loop-head" points="346,258 347.8,250.2 341,251.8"/>
+  <path class="loop" d="M350 258C359.2 218.1 386.8 218.1 396 258"/>
+  <polygon class="loop-head" points="396,258 397.8,250.2 391,251.8"/>
+  <path class="loop" d="M400 258C411.2 218.1 444.8 218.1 456 258"/>
+  <polygon class="loop-head" points="456,258 457.4,250.1 450.7,252"/>
+  <path class="loop" d="M460 258C485.2 218.1 560.8 218.1 586 258"/>
+  <polygon class="loop-head" points="586,258 585.1,250.1 579.2,253.8"/>
+  <path class="loop" d="M590 258C600.2 218.1 630.8 218.1 641 258"/>
+  <polygon class="loop-head" points="641,258 642.6,250.2 635.8,251.9"/>
+  <path class="loop" d="M645 258C655.2 218.1 685.8 218.1 696 258"/>
+  <polygon class="loop-head" points="696,258 697.6,250.2 690.8,251.9"/>
+  <path class="work" d="M40 266L700 266"/>
+  <rect class="ink-fill" x="187" y="252" width="6" height="28"/>
+  <rect class="ink-fill" x="247" y="252" width="6" height="28"/>
+  <rect class="ink-fill" x="297" y="252" width="6" height="28"/>
+  <rect class="ink-fill" x="347" y="252" width="6" height="28"/>
+  <rect class="ink-fill" x="397" y="252" width="6" height="28"/>
+  <rect class="ink-fill" x="457" y="252" width="6" height="28"/>
+  <rect class="ink-fill" x="587" y="252" width="6" height="28"/>
+  <rect class="ink-fill" x="642" y="252" width="6" height="28"/>
+  <rect class="ink-fill" x="697" y="252" width="6" height="28"/>
+  <path class="ghost" d="M525 252L525 280"/>
+  <circle class="ink-fill" cx="40" cy="266" r="6"/>
+  <text x="525" y="300" class="note" text-anchor="middle">may pass unstopped</text>
+  <path class="measure" d="M43 334H127M43 329V339M127 329V339"/>
+  <text x="85" y="358" class="note" text-anchor="middle">Initialization</text>
+  <path class="measure" d="M133 334H247M133 329V339M247 329V339"/>
+  <text x="190" y="358" class="note" text-anchor="middle">Ideation</text>
+  <path class="measure" d="M253 334H397M253 329V339M397 329V339"/>
+  <text x="325" y="358" class="note" text-anchor="middle">Inception</text>
+  <path class="measure" d="M403 334H587M403 329V339M587 329V339"/>
+  <text x="495" y="358" class="note" text-anchor="middle">Construction</text>
+  <path class="measure" d="M593 334H697M593 329V339M697 329V339"/>
+  <text x="645" y="358" class="note" text-anchor="middle">Operation</text>
+  <path class="axis" d="M20 386L698 386"/>
+  <polygon class="axis-head" points="704,386 696.8,382.5 696.8,389.5"/>
+  <text x="704" y="403" class="note" text-anchor="end">time</text>
+</svg>

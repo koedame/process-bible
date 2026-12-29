@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" data-pb-shows="time handoff feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>A request that waits in another team's backlog, compared with the same need met by self-service from a platform that learns from its users</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="484"/>
+  <text x="20" y="22" class="strong">A platform turns a request that waits on another team</text>
+  <text x="20" y="40" class="strong">into something a team does itself.</text>
+  <text x="20" y="57" class="note">Schematic, not to scale. The bars show order and waiting, not measured durations.</text>
+  <text x="20" y="78" class="strong">Request to another team</text>
+  <text x="20" y="112">Product team</text>
+  <path class="ghost" d="M128 108L696 108"/>
+  <text x="20" y="180">Infrastructure</text>
+  <path class="ghost" d="M128 176L696 176"/>
+  <path class="work" d="M128 108L240 108"/>
+  <path class="measure" d="M240 108L280 171"/>
+  <polygon class="ink-fill" points="280,171 279.1,163.1 273.2,166.8"/>
+  <rect class="card" x="288" y="160" width="30" height="18" rx="3"/>
+  <rect class="card" x="291" y="155" width="30" height="18" rx="3"/>
+  <rect class="card" x="294" y="150" width="30" height="18" rx="3"/>
+  <text x="264" y="133" class="note">ticket</text>
+  <path class="wait" d="M240 108L540 108"/>
+  <text x="400" y="98" class="on-wait" text-anchor="middle">waits in another backlog</text>
+  <path class="work" d="M470 176L530 176"/>
+  <path class="measure" d="M530 176L540 113"/>
+  <polygon class="ink-fill" points="540,113 535.4,119.6 542.3,120.7"/>
+  <path class="work" d="M540 108L620 108"/>
+  <path class="done" d="M620 108L620 86"/>
+  <polygon class="done-fill" points="620,86 634,91 620,96"/>
+  <text x="20" y="224" class="strong">Self-service from a platform</text>
+  <text x="20" y="268">Product team</text>
+  <path class="ghost" d="M128 264L696 264"/>
+  <text x="20" y="378">Platform team</text>
+  <path class="ghost" d="M128 374L696 374"/>
+  <path class="work" d="M128 264L620 264"/>
+  <path class="done" d="M300 264L300 242"/>
+  <polygon class="done-fill" points="300,242 314,247 300,252"/>
+  <path class="done" d="M430 264L430 242"/>
+  <polygon class="done-fill" points="430,242 444,247 430,252"/>
+  <path class="done" d="M620 264L620 242"/>
+  <polygon class="done-fill" points="620,242 634,247 620,252"/>
+  <path class="measure" d="M196 369L240 269"/>
+  <polygon class="ink-fill" points="240,269 233.9,274.2 240.3,277"/>
+  <text x="236" y="300" class="on-done">self-service: no ticket</text>
+  <path class="done" d="M128 374L690 374"/>
+  <text x="220" y="397" class="note" text-anchor="middle">builds and runs shared capabilities</text>
+  <path class="measure" d="M400 264L450 369"/>
+  <polygon class="ink-fill" points="450,369 450,361 443.8,364"/>
+  <text x="366" y="342" class="note">feedback</text>
+  <path class="measure" d="M540 374L570 269"/>
+  <polygon class="ink-fill" points="570,269 564.7,275 571.4,276.9"/>
+  <text x="566" y="322" class="note">improvement</text>
+  <path class="measure" d="M400 412H540M400 407V417M540 407V417"/>
+  <text x="470" y="432" class="note" text-anchor="middle">time to act on feedback</text>
+  <path class="axis" d="M128 456L690 456"/>
+  <polygon class="axis-head" points="696,456 688.8,452.5 688.8,459.5"/>
+  <text x="696" y="473" class="note" text-anchor="end">time</text>
+</svg>

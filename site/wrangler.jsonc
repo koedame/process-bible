@@ -1,0 +1,44 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "process-bible",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "process-bible.koeda.me/*",
+      "zone_name": "koeda.me"
+    }
+  ],
+  "main": "./worker/index.js",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/mcp"
+    ]
+  },
+  "observability": {
+    "enabled": false
+  },
+  "env": {
+    "local": {
+      "vars": {
+        "MCP_MAX_BODY_BYTES": "32000",
+        "MCP_MAX_RESPONSE_BYTES": "200000"
+      },
+      "ratelimits": [
+        {
+          "name": "MCP_RATE_LIMITER",
+          "namespace_id": "1",
+          "simple": {
+            "limit": 100,
+            "period": 60
+          }
+        }
+      ]
+    }
+  }
+}

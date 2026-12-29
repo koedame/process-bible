@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Critical Path Method: the longer path decides the end date and the shorter path has float</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="340"/>
+  <text x="20" y="24" class="strong">The longest path of dependent tasks sets the earliest finish.</text>
+  <text x="20" y="44" class="note">Schematic. Dots are events; a segment is one activity, as long as its duration.</text>
+  <path class="urgent" d="M60 170C95 170 95 120 130 120"/>
+  <path class="urgent" d="M130 120L570 120"/>
+  <path class="urgent" d="M570 120C605 120 605 170 640 170"/>
+  <circle class="ink-fill" cx="130" cy="120" r="6"/>
+  <circle class="ink-fill" cx="300" cy="120" r="6"/>
+  <circle class="ink-fill" cx="450" cy="120" r="6"/>
+  <circle class="ink-fill" cx="570" cy="120" r="6"/>
+  <text x="350" y="102" class="on-urgent" text-anchor="middle">critical path: no float</text>
+  <path class="work" d="M60 170C95 170 95 220 130 220"/>
+  <path class="work" d="M130 220L420 220"/>
+  <path class="ghost" d="M420 220L570 220"/>
+  <path class="work" d="M570 220C605 220 605 170 640 170"/>
+  <circle class="ink-fill" cx="130" cy="220" r="6"/>
+  <circle class="ink-fill" cx="280" cy="220" r="6"/>
+  <circle class="ink-fill" cx="420" cy="220" r="6"/>
+  <path class="measure" d="M420 242H570M420 237V247M570 237V247"/>
+  <text x="495" y="266" text-anchor="middle">float</text>
+  <text x="260" y="266" class="note" text-anchor="middle">shorter path</text>
+  <circle class="ink-fill" cx="60" cy="170" r="6"/>
+  <circle class="ink-fill" cx="640" cy="170" r="6"/>
+  <text x="60" y="204" class="note" text-anchor="middle">start</text>
+  <text x="660" y="204" class="note" text-anchor="middle">finish</text>
+  <path class="axis" d="M20 302L698 302"/>
+  <polygon class="axis-head" points="704,302 696.8,298.5 696.8,305.5"/>
+  <text x="704" y="319" class="note" text-anchor="end">time</text>
+</svg>

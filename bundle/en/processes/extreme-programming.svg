@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 456" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Extreme Programming: feedback loops of four lengths on one time axis, from a unit test to a release</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="456"/>
+  <text x="20" y="24" class="strong">Code is checked within hours; what to build is judged over weeks and months.</text>
+  <text x="20" y="44" class="note">Schematic, not to scale. An arc runs from where work starts to where it is checked.</text>
+  <rect class="period" x="61" y="62" width="158" height="290" rx="4"/>
+  <rect class="period" x="221" y="62" width="158" height="290" rx="4"/>
+  <rect class="period" x="381" y="62" width="158" height="290" rx="4"/>
+  <rect class="period" x="541" y="62" width="158" height="290" rx="4"/>
+  <text x="140" y="222" class="note" text-anchor="middle">iteration 1</text>
+  <text x="300" y="222" class="note" text-anchor="middle">iteration 2</text>
+  <text x="460" y="222" class="note" text-anchor="middle">iteration 3</text>
+  <text x="620" y="222" class="note" text-anchor="middle">iteration 4</text>
+  <path class="work" d="M60 250L700 250"/>
+  <path class="loop" d="M60 242C188 42.5 572 42.5 700 242"/>
+  <polygon class="loop-head" points="700,242 699,234.1 693.2,237.8"/>
+  <text x="380" y="80" class="on-loop strong" text-anchor="middle">release: the plan meets real use (our reading)</text>
+  <path class="loop" d="M60 242C92 167.5 188 167.5 220 242"/>
+  <polygon class="loop-head" points="220,242 220.4,234 214,236.8"/>
+  <path class="loop" d="M220 242C252 167.5 348 167.5 380 242"/>
+  <polygon class="loop-head" points="380,242 380.4,234 374,236.8"/>
+  <path class="loop" d="M380 242C412 167.5 508 167.5 540 242"/>
+  <polygon class="loop-head" points="540,242 540.4,234 534,236.8"/>
+  <path class="loop" d="M540 242C572 167.5 668 167.5 700 242"/>
+  <polygon class="loop-head" points="700,242 700.4,234 694,236.8"/>
+  <text x="380" y="162" class="on-loop strong" text-anchor="middle">iteration: the customer’s tests judge the stories</text>
+  <circle class="ink-fill" cx="60" cy="250" r="6"/>
+  <circle class="ink-fill" cx="220" cy="250" r="6"/>
+  <circle class="ink-fill" cx="380" cy="250" r="6"/>
+  <circle class="ink-fill" cx="540" cy="250" r="6"/>
+  <path class="done" d="M700 250L700 210"/>
+  <polygon class="done-fill" points="700,210 714,215 700,220"/>
+  <path class="loop" d="M60 258C63.2 270 72.8 270 76 258"/>
+  <polygon class="loop-head" points="76,258 70.8,264.1 77.5,265.9"/>
+  <path class="loop" d="M76 258C79.2 270 88.8 270 92 258"/>
+  <polygon class="loop-head" points="92,258 86.8,264.1 93.5,265.9"/>
+  <path class="loop" d="M92 258C95.2 270 104.8 270 108 258"/>
+  <polygon class="loop-head" points="108,258 102.8,264.1 109.5,265.9"/>
+  <path class="loop" d="M108 258C111.2 270 120.8 270 124 258"/>
+  <polygon class="loop-head" points="124,258 118.8,264.1 125.5,265.9"/>
+  <path class="loop" d="M124 258C127.2 270 136.8 270 140 258"/>
+  <polygon class="loop-head" points="140,258 134.8,264.1 141.5,265.9"/>
+  <path class="loop" d="M140 258C143.2 270 152.8 270 156 258"/>
+  <polygon class="loop-head" points="156,258 150.8,264.1 157.5,265.9"/>
+  <path class="loop" d="M156 258C159.2 270 168.8 270 172 258"/>
+  <polygon class="loop-head" points="172,258 166.8,264.1 173.5,265.9"/>
+  <path class="loop" d="M172 258C175.2 270 184.8 270 188 258"/>
+  <polygon class="loop-head" points="188,258 182.8,264.1 189.5,265.9"/>
+  <path class="loop" d="M188 258C191.2 270 200.8 270 204 258"/>
+  <polygon class="loop-head" points="204,258 198.8,264.1 205.5,265.9"/>
+  <path class="loop" d="M204 258C207.2 270 216.8 270 220 258"/>
+  <polygon class="loop-head" points="220,258 214.8,264.1 221.5,265.9"/>
+  <path class="loop" d="M220 258C223.2 270 232.8 270 236 258"/>
+  <polygon class="loop-head" points="236,258 230.8,264.1 237.5,265.9"/>
+  <path class="loop" d="M236 258C239.2 270 248.8 270 252 258"/>
+  <polygon class="loop-head" points="252,258 246.8,264.1 253.5,265.9"/>
+  <path class="loop" d="M252 258C255.2 270 264.8 270 268 258"/>
+  <polygon class="loop-head" points="268,258 262.8,264.1 269.5,265.9"/>
+  <path class="loop" d="M268 258C271.2 270 280.8 270 284 258"/>
+  <polygon class="loop-head" points="284,258 278.8,264.1 285.5,265.9"/>
+  <path class="loop" d="M284 258C287.2 270 296.8 270 300 258"/>
+  <polygon class="loop-head" points="300,258 294.8,264.1 301.5,265.9"/>
+  <path class="loop" d="M300 258C303.2 270 312.8 270 316 258"/>
+  <polygon class="loop-head" points="316,258 310.8,264.1 317.5,265.9"/>
+  <path class="loop" d="M316 258C319.2 270 328.8 270 332 258"/>
+  <polygon class="loop-head" points="332,258 326.8,264.1 333.5,265.9"/>
+  <path class="loop" d="M332 258C335.2 270 344.8 270 348 258"/>
+  <polygon class="loop-head" points="348,258 342.8,264.1 349.5,265.9"/>
+  <path class="loop" d="M348 258C351.2 270 360.8 270 364 258"/>
+  <polygon class="loop-head" points="364,258 358.8,264.1 365.5,265.9"/>
+  <path class="loop" d="M364 258C367.2 270 376.8 270 380 258"/>
+  <polygon class="loop-head" points="380,258 374.8,264.1 381.5,265.9"/>
+  <path class="loop" d="M380 258C383.2 270 392.8 270 396 258"/>
+  <polygon class="loop-head" points="396,258 390.8,264.1 397.5,265.9"/>
+  <path class="loop" d="M396 258C399.2 270 408.8 270 412 258"/>
+  <polygon class="loop-head" points="412,258 406.8,264.1 413.5,265.9"/>
+  <path class="loop" d="M412 258C415.2 270 424.8 270 428 258"/>
+  <polygon class="loop-head" points="428,258 422.8,264.1 429.5,265.9"/>
+  <path class="loop" d="M428 258C431.2 270 440.8 270 444 258"/>
+  <polygon class="loop-head" points="444,258 438.8,264.1 445.5,265.9"/>
+  <path class="loop" d="M444 258C447.2 270 456.8 270 460 258"/>
+  <polygon class="loop-head" points="460,258 454.8,264.1 461.5,265.9"/>
+  <path class="loop" d="M460 258C463.2 270 472.8 270 476 258"/>
+  <polygon class="loop-head" points="476,258 470.8,264.1 477.5,265.9"/>
+  <path class="loop" d="M476 258C479.2 270 488.8 270 492 258"/>
+  <polygon class="loop-head" points="492,258 486.8,264.1 493.5,265.9"/>
+  <path class="loop" d="M492 258C495.2 270 504.8 270 508 258"/>
+  <polygon class="loop-head" points="508,258 502.8,264.1 509.5,265.9"/>
+  <path class="loop" d="M508 258C511.2 270 520.8 270 524 258"/>
+  <polygon class="loop-head" points="524,258 518.8,264.1 525.5,265.9"/>
+  <path class="loop" d="M524 258C527.2 270 536.8 270 540 258"/>
+  <polygon class="loop-head" points="540,258 534.8,264.1 541.5,265.9"/>
+  <path class="loop" d="M540 258C543.2 270 552.8 270 556 258"/>
+  <polygon class="loop-head" points="556,258 550.8,264.1 557.5,265.9"/>
+  <path class="loop" d="M556 258C559.2 270 568.8 270 572 258"/>
+  <polygon class="loop-head" points="572,258 566.8,264.1 573.5,265.9"/>
+  <path class="loop" d="M572 258C575.2 270 584.8 270 588 258"/>
+  <polygon class="loop-head" points="588,258 582.8,264.1 589.5,265.9"/>
+  <path class="loop" d="M588 258C591.2 270 600.8 270 604 258"/>
+  <polygon class="loop-head" points="604,258 598.8,264.1 605.5,265.9"/>
+  <path class="loop" d="M604 258C607.2 270 616.8 270 620 258"/>
+  <polygon class="loop-head" points="620,258 614.8,264.1 621.5,265.9"/>
+  <path class="loop" d="M620 258C623.2 270 632.8 270 636 258"/>
+  <polygon class="loop-head" points="636,258 630.8,264.1 637.5,265.9"/>
+  <path class="loop" d="M636 258C639.2 270 648.8 270 652 258"/>
+  <polygon class="loop-head" points="652,258 646.8,264.1 653.5,265.9"/>
+  <path class="loop" d="M652 258C655.2 270 664.8 270 668 258"/>
+  <polygon class="loop-head" points="668,258 662.8,264.1 669.5,265.9"/>
+  <path class="loop" d="M668 258C671.2 270 680.8 270 684 258"/>
+  <polygon class="loop-head" points="684,258 678.8,264.1 685.5,265.9"/>
+  <path class="loop" d="M684 258C687.2 270 696.8 270 700 258"/>
+  <polygon class="loop-head" points="700,258 694.8,264.1 701.5,265.9"/>
+  <path class="loop" d="M60 258C76 327.2 124 329.2 140 260"/>
+  <polygon class="loop-head" points="140,260 135,266.2 141.8,267.8"/>
+  <path class="loop" d="M140 258C156 327.2 204 329.2 220 260"/>
+  <polygon class="loop-head" points="220,260 215,266.2 221.8,267.8"/>
+  <path class="loop" d="M220 258C236 327.2 284 329.2 300 260"/>
+  <polygon class="loop-head" points="300,260 295,266.2 301.8,267.8"/>
+  <path class="loop" d="M300 258C316 327.2 364 329.2 380 260"/>
+  <polygon class="loop-head" points="380,260 375,266.2 381.8,267.8"/>
+  <path class="loop" d="M380 258C396 327.2 444 329.2 460 260"/>
+  <polygon class="loop-head" points="460,260 455,266.2 461.8,267.8"/>
+  <path class="loop" d="M460 258C476 327.2 524 329.2 540 260"/>
+  <polygon class="loop-head" points="540,260 535,266.2 541.8,267.8"/>
+  <path class="loop" d="M540 258C556 327.2 604 329.2 620 260"/>
+  <polygon class="loop-head" points="620,260 615,266.2 621.8,267.8"/>
+  <path class="loop" d="M620 258C636 327.2 684 329.2 700 260"/>
+  <polygon class="loop-head" points="700,260 695,266.2 701.8,267.8"/>
+  <text x="380" y="330" class="on-loop" text-anchor="middle">integration: the whole system is built and tested, every few hours at most</text>
+  <text x="380" y="347" class="on-loop" text-anchor="middle">small arcs: a unit test, written first, in very short cycles</text>
+  <path class="measure" d="M60 378H220M60 373V383M220 373V383"/>
+  <text x="230" y="382" class="note">one to a few weeks</text>
+  <path class="measure" d="M60 404H700M60 399V409M700 399V409"/>
+  <text x="380" y="422" class="note" text-anchor="middle">one release: two to three months at most, then daily to monthly</text>
+  <path class="axis" d="M20 432L698 432"/>
+  <polygon class="axis-head" points="704,432 696.8,428.5 696.8,435.5"/>
+  <text x="704" y="449" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" data-pb-shows="time abstraction-level branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Comprehensive QFD: a customer’s words are carried step by step down to work controls, with the House of Quality as one step and other deployments running alongside</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="540"/>
+  <text x="20" y="24" class="strong">Height is distance from the customer’s own words: each step down is more concrete.</text>
+  <text x="20" y="42" class="note">Schematic. Real projects choose their own steps, loop back and need not use all of them.</text>
+  <path class="work" d="M70 96C127 96 127 146 184 146"/>
+  <path class="work" d="M184 146C246 146 246 196 308 196"/>
+  <path class="work" d="M308 196C365 196 365 246 422 246"/>
+  <path class="work" d="M422 246C477 246 477 296 532 296"/>
+  <path class="work" d="M532 296C586 296 586 346 640 346"/>
+  <circle class="ink-fill" cx="70" cy="96" r="6"/>
+  <text x="74" y="84">what the customer does and says</text>
+  <circle class="commit" cx="184" cy="146" r="4.5"/>
+  <text x="188" y="134">customer needs</text>
+  <circle class="commit" cx="308" cy="196" r="4.5"/>
+  <text x="312" y="184">design quality targets</text>
+  <circle class="commit" cx="422" cy="246" r="4.5"/>
+  <text x="426" y="234">functions and parts</text>
+  <circle class="commit" cx="532" cy="296" r="4.5"/>
+  <text x="536" y="284">process settings</text>
+  <circle class="commit" cx="640" cy="346" r="4.5"/>
+  <text x="700" y="328" text-anchor="end">work controls</text>
+  <path class="measure" d="M184 228H308M184 223V233M308 223V233"/>
+  <text x="246" y="250" class="strong" text-anchor="middle">House of Quality</text>
+  <text x="246" y="267" class="note" text-anchor="middle">one step of the descent</text>
+  <path class="measure" d="M184 376H640M184 371V381M640 371V381"/>
+  <text x="190" y="330">four-phase model</text>
+  <text x="190" y="348" class="note">skips function, cost and</text>
+  <text x="190" y="366" class="note">other deployments</text>
+  <path class="ghost" d="M422 254L422 478"/>
+  <path class="ghost" d="M532 304L532 478"/>
+  <text x="20" y="394" class="note">Alongside, from their own starts (height means nothing).</text>
+  <text x="20" y="411" class="note">Dashed lines mark some links:</text>
+  <text x="20" y="430" class="note">technology</text>
+  <circle class="commit" cx="150" cy="426" r="4.5"/>
+  <path class="work" d="M150 426L690 426"/>
+  <text x="20" y="456" class="note">cost</text>
+  <circle class="commit" cx="236" cy="452" r="4.5"/>
+  <path class="work" d="M236 452L690 452"/>
+  <text x="20" y="482" class="note">reliability</text>
+  <circle class="commit" cx="198" cy="478" r="4.5"/>
+  <path class="work" d="M198 478L690 478"/>
+  <path class="axis" d="M20 514L698 514"/>
+  <polygon class="axis-head" points="704,514 696.8,510.5 696.8,517.5"/>
+  <text x="704" y="531" class="note" text-anchor="end">time</text>
+</svg>

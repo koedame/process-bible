@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 448" data-pb-shows="time handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>DesignOps: one function hears the pains of several design teams, fixes a chosen one once and hands the fix to all of them</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="448"/>
+  <text x="20" y="24" class="strong">A problem shared by several design teams is solved once, outside them.</text>
+  <text x="20" y="43" class="note">Schematic. Three teams stand for any number. Only the order of events carries meaning.</text>
+  <text x="20" y="121">Team A</text>
+  <path class="work" d="M90 116L690 116"/>
+  <text x="20" y="165">Team B</text>
+  <path class="work" d="M90 160L690 160"/>
+  <text x="20" y="209">Team C</text>
+  <path class="work" d="M90 204L690 204"/>
+  <rect class="card" x="100" y="107" width="26" height="16" rx="3"/>
+  <rect class="card" x="103" y="102" width="26" height="16" rx="3"/>
+  <rect class="card" x="114" y="151" width="26" height="16" rx="3"/>
+  <rect class="card" x="117" y="146" width="26" height="16" rx="3"/>
+  <rect class="card" x="128" y="195" width="26" height="16" rx="3"/>
+  <rect class="card" x="131" y="190" width="26" height="16" rx="3"/>
+  <text x="176" y="88" class="on-wait">each team works around the same problems</text>
+  <text x="20" y="315">DesignOps</text>
+  <path class="done" d="M150 310L690 310"/>
+  <path class="measure" d="M181 124L181 300"/>
+  <polygon class="ink-fill" points="181,300 184.5,292.8 177.5,292.8"/>
+  <path class="measure" d="M198 168L198 300"/>
+  <polygon class="ink-fill" points="198,300 201.5,292.8 194.5,292.8"/>
+  <path class="measure" d="M215 212L215 300"/>
+  <polygon class="ink-fill" points="215,300 218.5,292.8 211.5,292.8"/>
+  <circle class="ink-fill" cx="198" cy="310" r="6"/>
+  <text x="198" y="336" text-anchor="middle">listen</text>
+  <text x="198" y="353" class="note" text-anchor="middle">tour, interviews, survey</text>
+  <circle class="ink-fill" cx="325" cy="310" r="6"/>
+  <text x="325" y="336" text-anchor="middle">pick</text>
+  <text x="325" y="353" class="note" text-anchor="middle">biggest pain</text>
+  <circle class="ink-fill" cx="440" cy="310" r="6"/>
+  <text x="440" y="336" text-anchor="middle">build once</text>
+  <text x="440" y="353" class="note" text-anchor="middle">template, tool, rule</text>
+  <path class="measure" d="M454 302L470 123"/>
+  <polygon class="ink-fill" points="470,123 465.9,129.9 472.8,130.5"/>
+  <circle class="ink-fill" cx="470" cy="116" r="6"/>
+  <path class="measure" d="M454 302L500 167"/>
+  <polygon class="ink-fill" points="500,167 494.4,172.7 501,174.9"/>
+  <circle class="ink-fill" cx="500" cy="160" r="6"/>
+  <path class="measure" d="M454 302L530 211"/>
+  <polygon class="ink-fill" points="530,211 522.7,214.3 528.1,218.8"/>
+  <circle class="ink-fill" cx="530" cy="204" r="6"/>
+  <text x="548" y="186" class="on-done">all three use it</text>
+  <circle class="ink-fill" cx="610" cy="310" r="6"/>
+  <text x="610" y="336" text-anchor="middle">listen again</text>
+  <text x="610" y="353" class="note" text-anchor="middle">needs shift</text>
+  <path class="measure" d="M90 385H232M90 380V390M232 380V390"/>
+  <text x="161" y="405" class="note" text-anchor="middle">duplicated effort</text>
+  <path class="measure" d="M470 385H690M470 380V390M690 380V390"/>
+  <text x="580" y="405" class="note" text-anchor="middle">one shared answer in use</text>
+  <path class="axis" d="M20 420L698 420"/>
+  <polygon class="axis-head" points="704,420 696.8,416.5 696.8,423.5"/>
+  <text x="704" y="437" class="note" text-anchor="end">time</text>
+</svg>

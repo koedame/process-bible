@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" data-pb-shows="time divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Planning Poker: estimates shown together spread widely, the extremes explain, and a second round may come out closer</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="430"/>
+  <text x="20" y="24" class="strong">Cards are shown together, so the spread is visible, and it may close after talk.</text>
+  <text x="20" y="44" class="note">Schematic. One square is one person’s card; higher means a larger estimate.</text>
+  <text x="40" y="80" class="note">estimate</text>
+  <path class="axis" d="M52 350L52 98"/>
+  <text x="216" y="80" class="note" text-anchor="middle">first round</text>
+  <rect class="card" x="124" y="275" width="32" height="26" rx="4"/>
+  <text x="140" y="293" text-anchor="middle">2</text>
+  <rect class="card" x="162" y="233" width="32" height="26" rx="4"/>
+  <text x="178" y="251" text-anchor="middle">3</text>
+  <rect class="card" x="200" y="107" width="32" height="26" rx="4"/>
+  <text x="216" y="125" text-anchor="middle">10</text>
+  <rect class="card" x="238" y="233" width="32" height="26" rx="4"/>
+  <text x="254" y="251" text-anchor="middle">3</text>
+  <rect class="card" x="276" y="191" width="32" height="26" rx="4"/>
+  <text x="292" y="209" text-anchor="middle">5</text>
+  <rect class="period" x="340" y="96" width="120" height="260" rx="4"/>
+  <text x="400" y="180" text-anchor="middle">highest and</text>
+  <text x="400" y="198" text-anchor="middle">lowest explain</text>
+  <text x="240" y="125" class="on-urgent">highest</text>
+  <text x="140" y="320" class="on-urgent" text-anchor="middle">lowest</text>
+  <text x="576" y="80" class="note" text-anchor="middle">second round</text>
+  <rect class="card" x="484" y="233" width="32" height="26" rx="4"/>
+  <text x="500" y="251" text-anchor="middle">3</text>
+  <rect class="card" x="522" y="233" width="32" height="26" rx="4"/>
+  <text x="538" y="251" text-anchor="middle">3</text>
+  <rect class="card" x="560" y="233" width="32" height="26" rx="4"/>
+  <text x="576" y="251" text-anchor="middle">3</text>
+  <rect class="card" x="598" y="233" width="32" height="26" rx="4"/>
+  <text x="614" y="251" text-anchor="middle">3</text>
+  <rect class="card" x="636" y="233" width="32" height="26" rx="4"/>
+  <text x="652" y="251" text-anchor="middle">3</text>
+  <text x="576" y="288" class="on-done" text-anchor="middle">agreed: record it</text>
+  <path class="axis" d="M64 388L698 388"/>
+  <polygon class="axis-head" points="704,388 696.8,384.5 696.8,391.5"/>
+  <text x="704" y="405" class="note" text-anchor="end">time</text>
+</svg>

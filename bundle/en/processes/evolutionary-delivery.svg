@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 498" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Evolutionary Delivery: small delivered steps, each measured against a goal, on one time axis</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="498"/>
+  <text x="20" y="24" class="strong">Each small delivery is measured, and the measurement picks the next step.</text>
+  <text x="20" y="44" class="note">Schematic. Step count and levels are invented. An arc runs from a plan to its judgement.</text>
+  <text x="20" y="74" class="strong">One delivery at the end, for comparison</text>
+  <path class="work" d="M120 138L660 138"/>
+  <path class="loop" d="M120 130C228 82.1 552 82.1 660 130"/>
+  <polygon class="loop-head" points="660,130 654.8,123.9 652,130.3"/>
+  <circle class="ink-fill" cx="120" cy="138" r="6"/>
+  <path class="done" d="M660 138L660 104"/>
+  <polygon class="done-fill" points="660,104 674,109 660,114"/>
+  <text x="470" y="80" class="on-loop" text-anchor="middle">stakeholders judge it once</text>
+  <text x="20" y="178" class="strong">Evo: something delivered to stakeholders at the end of every step</text>
+  <path class="work" d="M120 238L660 238"/>
+  <path class="loop" d="M120 230C130.8 198.1 163.2 198.1 174 230"/>
+  <polygon class="loop-head" points="174,230 175,222.1 168.4,224.3"/>
+  <path class="loop" d="M174 230C184.8 198.1 217.2 198.1 228 230"/>
+  <polygon class="loop-head" points="228,230 229,222.1 222.4,224.3"/>
+  <path class="loop" d="M228 230C238.8 198.1 271.2 198.1 282 230"/>
+  <polygon class="loop-head" points="282,230 283,222.1 276.4,224.3"/>
+  <path class="loop" d="M282 230C292.8 198.1 325.2 198.1 336 230"/>
+  <polygon class="loop-head" points="336,230 337,222.1 330.4,224.3"/>
+  <path class="loop" d="M336 230C346.8 198.1 379.2 198.1 390 230"/>
+  <polygon class="loop-head" points="390,230 391,222.1 384.4,224.3"/>
+  <path class="loop" d="M390 230C400.8 198.1 433.2 198.1 444 230"/>
+  <polygon class="loop-head" points="444,230 445,222.1 438.4,224.3"/>
+  <path class="loop" d="M444 230C454.8 198.1 487.2 198.1 498 230"/>
+  <polygon class="loop-head" points="498,230 499,222.1 492.4,224.3"/>
+  <path class="loop" d="M498 230C508.8 198.1 541.2 198.1 552 230"/>
+  <polygon class="loop-head" points="552,230 553,222.1 546.4,224.3"/>
+  <path class="loop" d="M552 230C562.8 198.1 595.2 198.1 606 230"/>
+  <polygon class="loop-head" points="606,230 607,222.1 600.4,224.3"/>
+  <path class="loop" d="M606 230C616.8 198.1 649.2 198.1 660 230"/>
+  <polygon class="loop-head" points="660,230 661,222.1 654.4,224.3"/>
+  <circle class="ink-fill" cx="120" cy="238" r="6"/>
+  <circle class="ink-fill" cx="174" cy="238" r="6"/>
+  <circle class="ink-fill" cx="228" cy="238" r="6"/>
+  <circle class="ink-fill" cx="282" cy="238" r="6"/>
+  <circle class="ink-fill" cx="336" cy="238" r="6"/>
+  <circle class="ink-fill" cx="390" cy="238" r="6"/>
+  <circle class="ink-fill" cx="444" cy="238" r="6"/>
+  <circle class="ink-fill" cx="498" cy="238" r="6"/>
+  <circle class="ink-fill" cx="552" cy="238" r="6"/>
+  <circle class="ink-fill" cx="606" cy="238" r="6"/>
+  <circle class="ink-fill" cx="660" cy="238" r="6"/>
+  <text x="120" y="262" class="note">plan one step</text>
+  <text x="174" y="280" class="note">deliver, measure, plan the next</text>
+  <text x="20" y="342" class="note">Height:</text>
+  <text x="20" y="359" class="note">measured</text>
+  <text x="20" y="376" class="note">level of</text>
+  <text x="20" y="393" class="note">a goal</text>
+  <path class="axis optional" d="M120 320L696 320"/>
+  <text x="120" y="312" class="note">goal level, set as a number before building</text>
+  <path class="axis" d="M120 440L660 440"/>
+  <path class="done" d="M174 440L174 418"/>
+  <polygon class="done-fill" points="174,418 188,423 174,428"/>
+  <path class="done" d="M228 440L228 404"/>
+  <polygon class="done-fill" points="228,404 242,409 228,414"/>
+  <path class="done" d="M282 440L282 388"/>
+  <polygon class="done-fill" points="282,388 296,393 282,398"/>
+  <path class="done" d="M390 440L390 374"/>
+  <polygon class="done-fill" points="390,374 404,379 390,384"/>
+  <path class="done" d="M444 440L444 362"/>
+  <polygon class="done-fill" points="444,362 458,367 444,372"/>
+  <path class="done" d="M498 440L498 350"/>
+  <polygon class="done-fill" points="498,350 512,355 498,360"/>
+  <path class="done" d="M552 440L552 340"/>
+  <polygon class="done-fill" points="552,340 566,345 552,350"/>
+  <path class="done" d="M606 440L606 330"/>
+  <polygon class="done-fill" points="606,330 620,335 606,340"/>
+  <path class="done" d="M660 440L660 320"/>
+  <polygon class="done-fill" points="660,320 674,325 660,330"/>
+  <path class="ghost" d="M336 440L336 416"/>
+  <path class="reject" d="M331.5 405.5L340.5 414.5M331.5 414.5L340.5 405.5"/>
+  <text x="336" y="458" class="note" text-anchor="middle">a failed step can be abandoned</text>
+  <path class="axis" d="M20 470L698 470"/>
+  <polygon class="axis-head" points="704,470 696.8,466.5 696.8,473.5"/>
+  <text x="704" y="487" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,26 @@
+---
+import Inline from './Inline.astro';
+
+const { section } = Astro.props;
+---
+<section aria-labelledby={section.id}>
+  <h2 id={section.id}>{section.title}</h2>
+  <p class="prose">{section.look}</p>
+  {section.figures.map((figure) => (
+    <figure class="diagram">
+      <a href={figure.src}><img src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} loading="lazy" decoding="async" /></a>
+    </figure>
+  ))}
+  {section.note && <p class="meta"><Inline value={section.note} /></p>}
+  {section.tables.map((table) => (
+    <details class="as-table">
+      <summary>{table.summary}</summary>
+      <div class="table-wrap" tabindex="0" role="region" aria-label={table.summary}>
+        <table>
+          <thead><tr>{table.head.map((cell) => <th scope="col">{cell}</th>)}</tr></thead>
+          <tbody>{table.rows.map((row) => <tr>{row.map((cell) => <td><Inline value={cell} /></td>)}</tr>)}</tbody>
+        </table>
+      </div>
+    </details>
+  ))}
+</section>

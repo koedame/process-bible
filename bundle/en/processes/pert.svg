@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" data-pb-shows="time divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>PERT: three time estimates give an expected time, and an event waits for the later of two paths</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="390"/>
+  <text x="20" y="24" class="strong">Activity times are uncertain, and an event waits for the slowest path into it.</text>
+  <text x="20" y="44" class="note">Schematic. The curve shows one activity time; its shape is invented.</text>
+  <path class="work" d="M80 160C140 160 180 80 240 80C320 80 420 160 640 160"/>
+  <path class="measure" d="M80 160L640 160"/>
+  <path class="measure" d="M80 160L80 168"/>
+  <path class="measure" d="M240 160L240 168"/>
+  <path class="measure" d="M640 160L640 168"/>
+  <path class="measure" d="M280 160L280 168"/>
+  <text x="80" y="184" class="note" text-anchor="middle">a: optimistic</text>
+  <text x="226" y="184" class="note" text-anchor="middle">m: likely</text>
+  <text x="326" y="184" class="note" text-anchor="middle">expected</text>
+  <text x="640" y="184" class="note" text-anchor="middle">b: pessimistic</text>
+  <path class="work" d="M60 274C95 274 95 244 130 244"/>
+  <path class="work" d="M130 244L340 244"/>
+  <path class="ghost" d="M340 244L420 244"/>
+  <path class="ghost" d="M420 244C460 244 460 274 500 274"/>
+  <path class="work" d="M60 274C95 274 95 304 130 304"/>
+  <path class="work" d="M130 304L420 304"/>
+  <path class="work" d="M420 304C460 304 460 274 500 274"/>
+  <circle class="ink-fill" cx="60" cy="274" r="6"/>
+  <circle class="ink-fill" cx="500" cy="274" r="6"/>
+  <text x="250" y="236" class="note" text-anchor="middle">path A</text>
+  <text x="250" y="324" class="note" text-anchor="middle">path B</text>
+  <text x="514" y="279" class="note">event: set by path B</text>
+  <path class="measure" d="M340 224H420M340 219V229M420 219V229"/>
+  <text x="380" y="214" class="note" text-anchor="middle">slack</text>
+  <path class="axis" d="M20 358L698 358"/>
+  <polygon class="axis-head" points="704,358 696.8,354.5 696.8,361.5"/>
+  <text x="704" y="375" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,39 @@
+#!/usr/bin/env node
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { SKILL_NAME, skillFiles } from './lib/skill.js';
+
+const USAGE = `Usage: build-skill [--catalog <file>] <output dir> [<repository dir>]
+
+Writes the agent skill, as the site serves it, to <output dir>/process-bible/, to try it on your machine. It takes the
+hand-written files from skills/process-bible/ and makes the catalog from the pages in bundle/. It does not write over
+a folder that exists. Inside the repository, use a directory that git ignores, such as ../dist.
+
+  --catalog <file>  list of the processes the site will cover (default: ./catalog.json)
+
+Exit status: 0 written, 1 the folder exists, 2 usage error.`;
+
+const here = (path) => fileURLToPath(new URL(path, import.meta.url));
+const args = process.argv.slice(2);
+if (args.includes('--help')) {
+  console.log(USAGE);
+  process.exit(0);
+}
+let catalogFile = here('./catalog.json');
+if (args[0] === '--catalog' && args[1]) catalogFile = args.splice(0, 2)[1];
+if (args.length < 1 || args.length > 2 || args[0].startsWith('-')) {
+  console.error(USAGE);
+  process.exit(2);
+}
+const target = resolve(args[0], SKILL_NAME);
+if (existsSync(target)) {
+  console.error(`${target} exists; delete it or choose another directory.`);
+  process.exit(1);
+}
+const files = skillFiles(resolve(args[1] ?? here('..')), JSON.parse(readFileSync(catalogFile, 'utf8')));
+for (const [rel, data] of files) {
+  mkdirSync(dirname(join(target, rel)), { recursive: true });
+  writeFileSync(join(target, rel), data);
+}
+console.log(`${files.size} skill files written to ${target}`);

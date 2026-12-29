@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 456" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>GitLab Flow: environment branches and release branches against time</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="456"/>
+  <text x="20" y="24" class="strong">Changes start on main. Other long-lived branches take them later.</text>
+  <text x="20" y="44" class="note">Schematic of the 2014 text, where main is master. Two variants. Not to scale.</text>
+  <text x="20" y="72" class="strong">Environment branches: commits flow downstream</text>
+  <text x="20" y="112">main</text>
+  <text x="20" y="129" class="note">(staging)</text>
+  <text x="20" y="162">pre-production</text>
+  <text x="20" y="212">production</text>
+  <path class="work" d="M140 108L700 108"/>
+  <path class="work" d="M140 158L700 158"/>
+  <path class="work" d="M140 208L700 208"/>
+  <circle class="commit" cx="180" cy="108" r="4.5"/>
+  <circle class="commit" cx="220" cy="108" r="4.5"/>
+  <circle class="commit" cx="260" cy="108" r="4.5"/>
+  <circle class="commit" cx="400" cy="108" r="4.5"/>
+  <circle class="commit" cx="450" cy="108" r="4.5"/>
+  <circle class="commit" cx="500" cy="108" r="4.5"/>
+  <path class="work" d="M280 108C305 108 305 158 330 158"/>
+  <circle class="merge" cx="330" cy="158" r="6"/>
+  <text x="346" y="148" class="note">merge request</text>
+  <path class="work" d="M390 158C415 158 415 208 440 208"/>
+  <circle class="merge" cx="440" cy="208" r="6"/>
+  <path class="done" d="M466 202L466 180"/>
+  <polygon class="done-fill" points="466,180 480,185 466,190"/>
+  <text x="488" y="198" class="on-done">deploy</text>
+  <path class="measure" d="M400 94H690M400 89V99M690 89V99"/>
+  <text x="545" y="84" class="note" text-anchor="middle">merged later: waits for the next merge down</text>
+  <text x="20" y="260" class="strong">Release branches: fix on main first if possible, then cherry-pick</text>
+  <text x="20" y="300">main</text>
+  <text x="20" y="350">2-3-stable</text>
+  <text x="20" y="400">2-4-stable</text>
+  <path class="work" d="M140 296L700 296"/>
+  <path class="work" d="M170 296C195 296 195 346 220 346"/>
+  <path class="work" d="M220 346L700 346"/>
+  <path class="work" d="M310 296C335 296 335 396 360 396"/>
+  <path class="work" d="M360 396L700 396"/>
+  <circle class="commit" cx="150" cy="296" r="4.5"/>
+  <circle class="commit" cx="270" cy="296" r="4.5"/>
+  <circle class="commit" cx="450" cy="296" r="4.5"/>
+  <path class="done" d="M236 340L236 318"/>
+  <polygon class="done-fill" points="236,318 250,323 236,328"/>
+  <text x="256" y="334" class="on-done">2.3.0</text>
+  <path class="done" d="M384 390L384 368"/>
+  <polygon class="done-fill" points="384,368 398,373 384,378"/>
+  <text x="404" y="384" class="on-done">2.4.0</text>
+  <text x="450" y="284" class="on-urgent" text-anchor="middle">bug fix</text>
+  <path class="measure" d="M454 301L500 341"/>
+  <polygon class="ink-fill" points="500,341 496.8,333.6 492.3,338.9"/>
+  <text x="448" y="326" class="note" text-anchor="end">cherry-pick</text>
+  <circle class="commit" cx="502" cy="346" r="4.5"/>
+  <path class="done" d="M540 340L540 318"/>
+  <polygon class="done-fill" points="540,318 554,323 540,328"/>
+  <text x="560" y="334" class="on-done">2.3.1</text>
+  <path class="axis" d="M140 424L698 424"/>
+  <polygon class="axis-head" points="704,424 696.8,420.5 696.8,427.5"/>
+  <text x="704" y="441" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 514" data-pb-shows="time branch-merge gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Merge queue: changes are tested with those ahead of them before they reach the main branch</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="514"/>
+  <text x="20" y="24" class="strong">The queue tests the combination before the main branch gets it.</text>
+  <text x="20" y="44" class="note">Schematic. Three approved changes, A, B and C. B does not work with A.</text>
+  <text x="20" y="72" class="strong">Without a queue</text>
+  <text x="20" y="112">main</text>
+  <text x="20" y="152">A alone</text>
+  <text x="20" y="192">B alone</text>
+  <path class="work" d="M120 108L436 108"/>
+  <path class="urgent" d="M436 108L700 108"/>
+  <path class="work" d="M128 108C148 108 148 148 168 148"/>
+  <path class="work" d="M168 148L340 148"/>
+  <path class="work" d="M340 148C360 148 360 108 380 108"/>
+  <path class="work" d="M144 108C164 108 164 188 184 188"/>
+  <path class="work" d="M184 188L396 188"/>
+  <path class="work" d="M396 188C416 188 416 108 436 108"/>
+  <circle class="merge" cx="380" cy="108" r="6"/>
+  <circle class="merge" cx="436" cy="108" r="6"/>
+  <text x="260" y="140" class="on-done" text-anchor="middle">passes</text>
+  <text x="260" y="180" class="on-done" text-anchor="middle">passes</text>
+  <text x="456" y="98" class="on-urgent">broken: A and B together fail</text>
+  <text x="20" y="242" class="strong">With a queue</text>
+  <text x="20" y="284">main</text>
+  <text x="20" y="340">main + A</text>
+  <text x="20" y="388">main + A + B</text>
+  <text x="20" y="436">main + A + C</text>
+  <path class="work" d="M120 280L700 280"/>
+  <path class="work" d="M128 280C148 280 148 336 168 336"/>
+  <path class="work" d="M168 336L360 336"/>
+  <path class="work" d="M360 336C384 336 384 280 408 280"/>
+  <circle class="merge" cx="408" cy="280" r="6"/>
+  <rect class="ink-fill" x="375" y="266" width="6" height="28"/>
+  <text x="378" y="256" class="note" text-anchor="middle">checks pass</text>
+  <path class="urgent" d="M168 384L320 384"/>
+  <path class="ghost" d="M168 336L168 384"/>
+  <path class="reject" d="M326 378L338 390M326 390L338 378"/>
+  <text x="346" y="388" class="on-urgent">fails: B leaves the queue</text>
+  <path class="ghost" d="M168 384L168 432"/>
+  <path class="ghost" d="M168 432L320 432"/>
+  <text x="244" y="424" class="note" text-anchor="middle">main + A + B + C</text>
+  <text x="244" y="452" class="note" text-anchor="middle">cancelled</text>
+  <path class="work" d="M332 432L560 432"/>
+  <path class="work" d="M560 432C584 432 584 280 608 280"/>
+  <circle class="merge" cx="608" cy="280" r="6"/>
+  <rect class="ink-fill" x="575" y="266" width="6" height="28"/>
+  <text x="446" y="422" class="note" text-anchor="middle">C tested again without B</text>
+  <path class="axis" d="M120 476L698 476"/>
+  <polygon class="axis-head" points="704,476 696.8,472.5 696.8,479.5"/>
+  <text x="704" y="493" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 378" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Kaizen: small changes that each become the new standard, and a kaizen event of a few days sometimes followed by checks at 30 and 90 days</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="378"/>
+  <text x="20" y="24" class="strong">Improve a little, make it the standard, and check that it holds.</text>
+  <text x="20" y="44" class="note">Schematic. In the upper track, higher means better performance.</text>
+  <text x="20" y="80" class="strong">Daily improvement</text>
+  <path class="work" d="M40 175L150 175"/>
+  <path class="work" d="M150 160L260 160"/>
+  <path class="work" d="M150 175L150 160"/>
+  <circle class="commit" cx="150" cy="160" r="4.5"/>
+  <path class="work" d="M260 145L370 145"/>
+  <path class="work" d="M260 160L260 145"/>
+  <circle class="commit" cx="260" cy="145" r="4.5"/>
+  <path class="work" d="M370 130L480 130"/>
+  <path class="work" d="M370 145L370 130"/>
+  <circle class="commit" cx="370" cy="130" r="4.5"/>
+  <path class="work" d="M480 115L590 115"/>
+  <path class="work" d="M480 130L480 115"/>
+  <circle class="commit" cx="480" cy="115" r="4.5"/>
+  <text x="205" y="200" class="note" text-anchor="middle">standardized</text>
+  <text x="155" y="138" class="note" text-anchor="middle">small change</text>
+  <text x="20" y="238" class="strong">Kaizen event</text>
+  <rect class="period" x="60" y="262" width="30" height="28" rx="4"/>
+  <path class="axis" d="M90 276L495 276"/>
+  <text x="75" y="312" class="note" text-anchor="middle">1 to 7 days</text>
+  <circle class="ink-fill" cx="225" cy="276" r="6"/>
+  <text x="225" y="312" class="note" text-anchor="middle">day 30, sometimes</text>
+  <circle class="ink-fill" cx="495" cy="276" r="6"/>
+  <text x="495" y="312" class="note" text-anchor="middle">day 90, sometimes</text>
+  <path class="axis" d="M20 348L698 348"/>
+  <polygon class="axis-head" points="704,348 696.8,344.5 696.8,351.5"/>
+  <text x="704" y="365" class="note" text-anchor="end">time</text>
+</svg>

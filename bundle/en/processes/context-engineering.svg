@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" data-pb-shows="time handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Context engineering: instructions load first, reads add up, a subagent returns a summary, and compaction shrinks the history</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="420"/>
+  <text x="20" y="24" class="strong">Watch what is added to the window, and what stays out.</text>
+  <text x="20" y="44" class="note">Schematic. Height is how much is in the context window; sizes are not measured.</text>
+  <path class="axis" d="M70 270L700 270"/>
+  <path class="work" d="M80 230H150V200H220V170H290V140H360V126H520V210H660V180H700"/>
+  <text x="80" y="250" class="note">instructions</text>
+  <text x="150" y="192" class="note">file read</text>
+  <text x="220" y="162" class="note">file read</text>
+  <text x="290" y="118" class="note">command output</text>
+  <text x="410" y="118" class="note">summary only</text>
+  <text x="528" y="202" class="note">compacted</text>
+  <path class="work" d="M300 278C325 278 325 340 350 340"/>
+  <path class="work" d="M350 340L390 340"/>
+  <circle class="commit" cx="350" cy="340" r="4.5"/>
+  <circle class="commit" cx="390" cy="340" r="4.5"/>
+  <path class="work" d="M390 340C415 340 415 278 440 278"/>
+  <text x="370" y="364" class="note" text-anchor="middle">subagent reads in its own window</text>
+  <path class="axis" d="M20 390L698 390"/>
+  <polygon class="axis-head" points="704,390 696.8,386.5 696.8,393.5"/>
+  <text x="704" y="407" class="note" text-anchor="end">time in one session</text>
+</svg>

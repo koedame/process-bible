@@ -1,0 +1,63 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { AI_NAMES, catalog, KIND_NAMES, layerGroups } from '../../lib/catalog.js';
+import { pageData } from '../../lib/jsonld.js';
+import { TYPES } from '../../../../tools/lib/schema.js';
+
+const data = catalog();
+const all = data.sections.processes;
+const groups = layerGroups(data).filter((g) => g.pages.length);
+const used = (key, names) => Object.entries(names).filter(([value]) => all.some((p) => key(p) === value));
+const kinds = used((p) => p.data['x-pb-kind'], KIND_NAMES);
+const statuses = used((p) => p.data['x-pb-ai-era'].status, AI_NAMES);
+const description = TYPES.processes.description;
+---
+<Base title="Processes" description={description} path="/processes/" jsonLd={pageData({ title: 'Processes', description, path: '/processes/', trail: [] })}>
+  <link slot="head" rel="expect" href="#filtered" blocking="render" />
+  <Breadcrumb trail={[['Home', '/']]} />
+  <h1>Processes</h1>
+  <p class="lede">{description}</p>
+  <p><a href="/guides/layers/">What each layer holds</a> · <a href="/guides/names/">Names that mean more than one thing</a></p>
+  <form class="filters" data-filters>
+    <label>Layer
+      <select name="layer">
+        <option value="">All layers</option>
+        {groups.map((g) => <option value={g.key}>{g.title}</option>)}
+      </select>
+    </label>
+    <label>Kind
+      <select name="kind">
+        <option value="">All kinds</option>
+        {kinds.map(([value, name]) => <option value={value}>{name}</option>)}
+      </select>
+    </label>
+    <label>AI era
+      <select name="ai">
+        <option value="">Any status</option>
+        {statuses.map(([value, name]) => <option value={value}>{name}</option>)}
+      </select>
+    </label>
+    <button type="reset">Clear filters</button>
+  </form>
+  <p class="count" role="status" data-count>{all.length} processes</p>
+  <p class="empty" data-empty hidden>No process matches these filters.</p>
+  {groups.map((group) => (
+    <section class="layer" aria-labelledby={`layer-${group.key}`} data-group>
+      <h2 id={`layer-${group.key}`}>{group.title}</h2>
+      <ul class="rows">
+        {group.pages.map((page) => (
+          <li data-item data-layer={group.key} data-kind={page.data['x-pb-kind']} data-ai={page.data['x-pb-ai-era'].status}>
+            <a href={`/processes/${page.id}/`}>{page.title}</a>
+            <div>
+              <p>{page.description}</p>
+              <p class="meta">{KIND_NAMES[page.data['x-pb-kind']]}, {page.data['x-pb-origin'].year}. AI era: {AI_NAMES[page.data['x-pb-ai-era'].status].toLowerCase()}.</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <script is:inline src="/filter.js"></script>
+  <span id="filtered"></span>
+</Base>

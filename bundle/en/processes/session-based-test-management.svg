@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" data-pb-shows="time feedback-delay wip-limit" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Session-Based Test Management: chartered sessions of about ninety minutes, each debriefed, feeding the next charters</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="420"/>
+  <text x="20" y="24" class="strong">A charter goes in; a sheet comes out and is talked through in a debriefing.</text>
+  <text x="20" y="44" class="note">Schematic. A box is a session of about 90 minutes; an arc runs from charter to debriefing.</text>
+  <text x="20" y="84">waiting</text>
+  <text x="20" y="102">charters</text>
+  <rect class="card" x="110" y="92" width="40" height="18" rx="3"/>
+  <rect class="card" x="113" y="87" width="40" height="18" rx="3"/>
+  <rect class="card" x="116" y="82" width="40" height="18" rx="3"/>
+  <rect class="card" x="119" y="77" width="40" height="18" rx="3"/>
+  <text x="196" y="90" class="note">the "hopper": charters on blank session sheets</text>
+  <path class="measure" d="M130 116L130 180"/>
+  <text x="20" y="214">tester</text>
+  <rect class="period" x="130" y="184" width="130" height="52" rx="4"/>
+  <path class="work" d="M130 210L210 210"/>
+  <path class="urgent" d="M214 210L238 210"/>
+  <path class="wait" d="M242 210L260 210"/>
+  <path class="loop" d="M130 180C159.2 134.8 246.8 134.8 276 180"/>
+  <polygon class="loop-head" points="276,180 275,172.1 269.2,175.8"/>
+  <circle class="ink-fill" cx="276" cy="210" r="6"/>
+  <rect class="period" x="320" y="184" width="130" height="52" rx="4"/>
+  <path class="work" d="M320 210L400 210"/>
+  <path class="urgent" d="M404 210L428 210"/>
+  <path class="wait" d="M432 210L450 210"/>
+  <path class="loop" d="M320 180C349.2 134.8 436.8 134.8 466 180"/>
+  <polygon class="loop-head" points="466,180 465,172.1 459.2,175.8"/>
+  <circle class="ink-fill" cx="466" cy="210" r="6"/>
+  <rect class="period" x="510" y="184" width="130" height="52" rx="4"/>
+  <path class="work" d="M510 210L590 210"/>
+  <path class="urgent" d="M594 210L618 210"/>
+  <path class="wait" d="M622 210L640 210"/>
+  <path class="loop" d="M510 180C539.2 134.8 626.8 134.8 656 180"/>
+  <polygon class="loop-head" points="656,180 655,172.1 649.2,175.8"/>
+  <circle class="ink-fill" cx="656" cy="210" r="6"/>
+  <text x="195" y="256" text-anchor="middle">session 1</text>
+  <text x="385" y="256" text-anchor="middle">session 2</text>
+  <text x="575" y="256" text-anchor="middle">session 3</text>
+  <text x="656" y="256" text-anchor="middle">debriefing</text>
+  <path class="loop" d="M276 203V182M276 182H340V197"/>
+  <polygon class="loop-head" points="340,203 343.5,195.8 336.5,195.8"/>
+  <text x="360" y="126" class="on-loop" text-anchor="middle">what a debriefing turns up can change the next charter</text>
+  <path class="work" d="M30 344L60 344"/>
+  <text x="68" y="349">test design and execution</text>
+  <path class="urgent" d="M274 344L304 344"/>
+  <text x="312" y="349">bug investigation and reporting</text>
+  <path class="wait" d="M550 344L580 344"/>
+  <text x="588" y="349">setup</text>
+  <text x="30" y="370" class="note">Schematic: the order and length of the three parts inside a box are not from the source.</text>
+  <path class="axis" d="M110 390L684 390"/>
+  <polygon class="axis-head" points="690,390 682.8,386.5 682.8,393.5"/>
+  <text x="690" y="407" class="note" text-anchor="end">one working day</text>
+</svg>

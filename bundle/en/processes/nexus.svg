@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" data-pb-shows="time feedback-delay divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Nexus: teams frequently integrate their work during the Sprint, and a daily check feeds back to them</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="480"/>
+  <text x="20" y="24" class="strong">Integration trouble goes back to the teams the same day.</text>
+  <text x="20" y="44" class="note">Schematic of one Sprint; how often and when teams integrate is illustrative.</text>
+  <rect class="period" x="170" y="128" width="470" height="252" rx="4"/>
+  <text x="20" y="115">Nexus Daily Scrum</text>
+  <circle class="ink-fill" cx="284" cy="110" r="6"/>
+  <path class="loop back" d="M284 116C290.4 108 309.6 182 316 190"/>
+  <polygon class="loop-head back" points="316,190 314.2,182.2 308.8,186.6"/>
+  <circle class="ink-fill" cx="404" cy="110" r="6"/>
+  <path class="loop back" d="M404 116C410.4 108 429.6 182 436 190"/>
+  <polygon class="loop-head back" points="436,190 434.2,182.2 428.8,186.6"/>
+  <circle class="ink-fill" cx="524" cy="110" r="6"/>
+  <path class="loop back" d="M524 116C530.4 108 549.6 182 556 190"/>
+  <polygon class="loop-head back" points="556,190 554.2,182.2 548.8,186.6"/>
+  <path class="done" d="M170 360C405 360 405 360 640 360"/>
+  <text x="20" y="205">Scrum Team 1</text>
+  <path class="work" d="M170 200C405 200 405 200 640 200"/>
+  <circle class="commit" cx="200" cy="200" r="4.5"/>
+  <path class="work" d="M200 200C218 200 218 360 236 360"/>
+  <circle class="merge" cx="236" cy="360" r="6"/>
+  <circle class="commit" cx="320" cy="200" r="4.5"/>
+  <path class="work" d="M320 200C338 200 338 360 356 360"/>
+  <circle class="merge" cx="356" cy="360" r="6"/>
+  <circle class="commit" cx="440" cy="200" r="4.5"/>
+  <path class="work" d="M440 200C458 200 458 360 476 360"/>
+  <circle class="merge" cx="476" cy="360" r="6"/>
+  <circle class="commit" cx="560" cy="200" r="4.5"/>
+  <path class="work" d="M560 200C578 200 578 360 596 360"/>
+  <circle class="merge" cx="596" cy="360" r="6"/>
+  <text x="20" y="255">Scrum Team 2</text>
+  <path class="work" d="M170 250C405 250 405 250 640 250"/>
+  <circle class="commit" cx="218" cy="250" r="4.5"/>
+  <path class="work" d="M218 250C236 250 236 360 254 360"/>
+  <circle class="merge" cx="254" cy="360" r="6"/>
+  <circle class="commit" cx="338" cy="250" r="4.5"/>
+  <path class="work" d="M338 250C356 250 356 360 374 360"/>
+  <circle class="merge" cx="374" cy="360" r="6"/>
+  <circle class="commit" cx="458" cy="250" r="4.5"/>
+  <path class="work" d="M458 250C476 250 476 360 494 360"/>
+  <circle class="merge" cx="494" cy="360" r="6"/>
+  <circle class="commit" cx="578" cy="250" r="4.5"/>
+  <path class="work" d="M578 250C596 250 596 360 614 360"/>
+  <circle class="merge" cx="614" cy="360" r="6"/>
+  <text x="20" y="305">Scrum Team 3</text>
+  <path class="work" d="M170 300C405 300 405 300 640 300"/>
+  <circle class="commit" cx="236" cy="300" r="4.5"/>
+  <path class="work" d="M236 300C254 300 254 360 272 360"/>
+  <circle class="merge" cx="272" cy="360" r="6"/>
+  <circle class="commit" cx="356" cy="300" r="4.5"/>
+  <path class="work" d="M356 300C374 300 374 360 392 360"/>
+  <circle class="merge" cx="392" cy="360" r="6"/>
+  <circle class="commit" cx="476" cy="300" r="4.5"/>
+  <path class="work" d="M476 300C494 300 494 360 512 360"/>
+  <circle class="merge" cx="512" cy="360" r="6"/>
+  <circle class="commit" cx="596" cy="300" r="4.5"/>
+  <path class="work" d="M596 300C614 300 614 360 632 360"/>
+  <circle class="merge" cx="632" cy="360" r="6"/>
+  <text x="20" y="365">Integrated Increment</text>
+  <circle class="ink-fill" cx="170" cy="360" r="6"/>
+  <rect class="ink-fill" x="637" y="346" width="6" height="28"/>
+  <text x="650" y="394" class="note" text-anchor="end">Nexus Sprint Review</text>
+  <text x="170" y="394" class="note" text-anchor="middle">Nexus Sprint Planning</text>
+  <text x="405" y="416" class="on-done" text-anchor="middle">teams frequently integrate into a common environment</text>
+  <path class="axis" d="M20 448L698 448"/>
+  <polygon class="axis-head" points="704,448 696.8,444.5 696.8,451.5"/>
+  <text x="704" y="465" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Critical Chain: safety time moves out of each task into a project buffer and a feeding buffer</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="372"/>
+  <text x="20" y="24" class="strong">Safety time leaves the tasks and is kept where it protects the end date.</text>
+  <text x="20" y="44" class="note">Schematic. Lengths are invented; green is work, the paler part is safety time.</text>
+  <text x="40" y="76" class="strong">Each task carries its own safety</text>
+  <polygon class="done-fill" points="40,89 150,89 150,111 40,111"/>
+  <polygon class="wait-fill" points="151,89 241,89 241,111 151,111"/>
+  <polygon class="done-fill" points="244,89 354,89 354,111 244,111"/>
+  <polygon class="wait-fill" points="355,89 445,89 445,111 355,111"/>
+  <polygon class="done-fill" points="448,89 558,89 558,111 448,111"/>
+  <polygon class="wait-fill" points="559,89 649,89 649,111 559,111"/>
+  <text x="40" y="150" class="strong">Critical chain with shared buffers</text>
+  <polygon class="done-fill" points="40,259 150,259 150,281 40,281"/>
+  <polygon class="done-fill" points="152,259 262,259 262,281 152,281"/>
+  <polygon class="done-fill" points="264,259 374,259 374,281 264,281"/>
+  <polygon class="wait-fill" points="376,259 512,259 512,281 376,281"/>
+  <text x="444" y="302" class="note" text-anchor="middle">project buffer</text>
+  <text x="96" y="302" class="note" text-anchor="middle">task</text>
+  <polygon class="done-fill" points="68,199 178,199 178,221 68,221"/>
+  <polygon class="wait-fill" points="179,199 249,199 249,221 179,221"/>
+  <text x="123" y="190" class="note" text-anchor="middle">side chain</text>
+  <text x="214" y="190" class="note" text-anchor="middle">feeding buffer</text>
+  <path class="work" d="M250 210C266 210 250 257 264 257"/>
+  <polygon class="ink-fill" points="264,258 258.1,252.5 256.1,259.2"/>
+  <path class="measure" d="M512 244L512 286"/>
+  <text x="520" y="254" class="note">end date</text>
+  <path class="axis" d="M20 334L698 334"/>
+  <polygon class="axis-head" points="704,334 696.8,330.5 696.8,337.5"/>
+  <text x="704" y="351" class="note" text-anchor="end">time</text>
+</svg>

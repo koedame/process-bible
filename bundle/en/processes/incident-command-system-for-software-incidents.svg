@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" data-pb-shows="time handoff branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Incident command: one person holds every role, delegates as the incident grows, and hands command over explicitly</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="360"/>
+  <text x="20" y="24" class="strong">Roles split off from the commander as the response grows.</text>
+  <text x="20" y="42" class="note">Schematic. The number of roles filled depends on the incident.</text>
+  <path class="work" d="M90 100L480 100"/>
+  <circle class="ink-fill" cx="90" cy="100" r="6"/>
+  <text x="90" y="78" text-anchor="middle">declared</text>
+  <text x="200" y="88" class="note" text-anchor="middle">commander holds all</text>
+  <path class="work" d="M220 100C250 100 250 160 280 160"/>
+  <path class="work" d="M220 100C250 100 250 210 280 210"/>
+  <path class="work" d="M220 100C250 100 250 260 280 260"/>
+  <path class="work" d="M280 160L660 160"/>
+  <path class="work" d="M280 210L660 210"/>
+  <path class="work" d="M280 260L660 260"/>
+  <text x="290" y="152">operations: changes the system</text>
+  <text x="290" y="202">communication: updates, incident document</text>
+  <text x="290" y="252">planning: bugs, handoffs</text>
+  <text x="380" y="90" text-anchor="middle">commander</text>
+  <path class="measure" d="M480 100L540 72"/>
+  <polygon class="ink-fill" points="540,72 532,71.9 534.9,78.2"/>
+  <path class="work" d="M540 72L660 72"/>
+  <text x="600" y="60" text-anchor="middle">next commander</text>
+  <text x="556" y="98" class="on-loop">acknowledged handoff</text>
+  <path class="axis" d="M20 326L694 326"/>
+  <polygon class="axis-head" points="700,326 692.8,322.5 692.8,329.5"/>
+  <text x="700" y="343" class="note" text-anchor="end">time</text>
+</svg>

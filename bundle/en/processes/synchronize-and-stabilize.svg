@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Synchronize-and-stabilize: developers' work joins a shared build often, and each milestone ends with debugging</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="360"/>
+  <text x="20" y="24" class="strong">Work is brought together often, and debugged at the end of each milestone.</text>
+  <text x="20" y="44" class="note">Schematic. Counts of milestones, builds and developers, and all lengths, are not from the sources.</text>
+  <text x="20" y="120">developer</text>
+  <text x="20" y="182">shared</text>
+  <text x="20" y="199">build</text>
+  <text x="20" y="256">developer</text>
+  <path class="work" d="M96 184L700 184"/>
+  <text x="203" y="72" class="note" text-anchor="middle">milestone 1</text>
+  <path class="axis" d="M244 122L244 282"/>
+  <path class="axis" d="M302 122L302 282"/>
+  <text x="273" y="300" text-anchor="middle">stabilize</text>
+  <path class="work" d="M104 184C112 184 112 116 120 116"/>
+  <path class="work" d="M120 116L150 116"/>
+  <path class="work" d="M150 116C158 116 158 184 166 184"/>
+  <circle class="commit" cx="135" cy="116" r="4.5"/>
+  <path class="work" d="M166 184C174 184 174 116 182 116"/>
+  <path class="work" d="M182 116L228 116"/>
+  <path class="work" d="M228 116C236 116 236 184 244 184"/>
+  <circle class="commit" cx="205" cy="116" r="4.5"/>
+  <path class="work" d="M104 184C112 184 112 252 120 252"/>
+  <path class="work" d="M120 252L188 252"/>
+  <path class="work" d="M188 252C196 252 196 184 204 184"/>
+  <circle class="commit" cx="154" cy="252" r="4.5"/>
+  <path class="work" d="M204 184C212 184 212 252 220 252"/>
+  <path class="work" d="M220 252L228 252"/>
+  <path class="work" d="M228 252C236 252 236 184 244 184"/>
+  <circle class="commit" cx="224" cy="252" r="4.5"/>
+  <circle class="merge" cx="166" cy="184" r="6"/>
+  <circle class="merge" cx="204" cy="184" r="6"/>
+  <circle class="merge" cx="244" cy="184" r="6"/>
+  <text x="403" y="72" class="note" text-anchor="middle">milestone 2</text>
+  <path class="axis" d="M444 122L444 282"/>
+  <path class="axis" d="M502 122L502 282"/>
+  <text x="473" y="300" text-anchor="middle">stabilize</text>
+  <path class="work" d="M304 184C312 184 312 116 320 116"/>
+  <path class="work" d="M320 116L350 116"/>
+  <path class="work" d="M350 116C358 116 358 184 366 184"/>
+  <circle class="commit" cx="335" cy="116" r="4.5"/>
+  <path class="work" d="M366 184C374 184 374 116 382 116"/>
+  <path class="work" d="M382 116L428 116"/>
+  <path class="work" d="M428 116C436 116 436 184 444 184"/>
+  <circle class="commit" cx="405" cy="116" r="4.5"/>
+  <path class="work" d="M304 184C312 184 312 252 320 252"/>
+  <path class="work" d="M320 252L388 252"/>
+  <path class="work" d="M388 252C396 252 396 184 404 184"/>
+  <circle class="commit" cx="354" cy="252" r="4.5"/>
+  <path class="work" d="M404 184C412 184 412 252 420 252"/>
+  <path class="work" d="M420 252L428 252"/>
+  <path class="work" d="M428 252C436 252 436 184 444 184"/>
+  <circle class="commit" cx="424" cy="252" r="4.5"/>
+  <circle class="merge" cx="366" cy="184" r="6"/>
+  <circle class="merge" cx="404" cy="184" r="6"/>
+  <circle class="merge" cx="444" cy="184" r="6"/>
+  <text x="603" y="72" class="note" text-anchor="middle">milestone 3</text>
+  <path class="axis" d="M644 122L644 282"/>
+  <path class="axis" d="M702 122L702 282"/>
+  <text x="673" y="300" text-anchor="middle">stabilize</text>
+  <path class="work" d="M504 184C512 184 512 116 520 116"/>
+  <path class="work" d="M520 116L550 116"/>
+  <path class="work" d="M550 116C558 116 558 184 566 184"/>
+  <circle class="commit" cx="535" cy="116" r="4.5"/>
+  <path class="work" d="M566 184C574 184 574 116 582 116"/>
+  <path class="work" d="M582 116L628 116"/>
+  <path class="work" d="M628 116C636 116 636 184 644 184"/>
+  <circle class="commit" cx="605" cy="116" r="4.5"/>
+  <path class="work" d="M504 184C512 184 512 252 520 252"/>
+  <path class="work" d="M520 252L588 252"/>
+  <path class="work" d="M588 252C596 252 596 184 604 184"/>
+  <circle class="commit" cx="554" cy="252" r="4.5"/>
+  <path class="work" d="M604 184C612 184 612 252 620 252"/>
+  <path class="work" d="M620 252L628 252"/>
+  <path class="work" d="M628 252C636 252 636 184 644 184"/>
+  <circle class="commit" cx="624" cy="252" r="4.5"/>
+  <circle class="merge" cx="566" cy="184" r="6"/>
+  <circle class="merge" cx="604" cy="184" r="6"/>
+  <circle class="merge" cx="644" cy="184" r="6"/>
+  <path class="done" d="M284 184L284 118"/>
+  <polygon class="done-fill" points="284,118 298,123 284,128"/>
+  <path class="done" d="M484 184L484 118"/>
+  <polygon class="done-fill" points="484,118 498,123 484,128"/>
+  <text x="306" y="108" class="on-done">early beta, sometimes</text>
+  <path class="axis" d="M20 336L698 336"/>
+  <polygon class="axis-head" points="704,336 696.8,332.5 696.8,339.5"/>
+  <text x="704" y="353" class="note" text-anchor="end">time</text>
+</svg>

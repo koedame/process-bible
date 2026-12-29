@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 476" data-pb-shows="time gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Spec-driven development, TDD and code review on one feature: what each checks, and where two of them check at once</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="476"/>
+  <text x="20" y="24" class="strong">Each looks at something else, until a change is finished. Then two look at once.</text>
+  <text x="20" y="44" class="note">Schematic. One feature, three tasks as an example. Diamond: test fails. Square: passes.</text>
+  <rect class="period" x="406" y="100" width="28" height="296" rx="4"/>
+  <text x="370" y="90" class="note" text-anchor="middle">task 1</text>
+  <rect class="period" x="534" y="100" width="28" height="296" rx="4"/>
+  <text x="498" y="90" class="note" text-anchor="middle">task 2</text>
+  <rect class="period" x="662" y="100" width="28" height="296" rx="4"/>
+  <text x="626" y="90" class="note" text-anchor="middle">task 3</text>
+  <text x="16" y="138" class="strong">Spec-driven</text>
+  <text x="16" y="156" class="strong">development</text>
+  <path class="ghost" d="M150 140L690 140"/>
+  <rect class="ink-fill" x="167" y="123" width="6" height="34"/>
+  <text x="170" y="176" class="note" text-anchor="middle">spec</text>
+  <rect class="ink-fill" x="219" y="123" width="6" height="34"/>
+  <text x="222" y="176" class="note" text-anchor="middle">plan</text>
+  <rect class="ink-fill" x="271" y="123" width="6" height="34"/>
+  <text x="274" y="176" class="note" text-anchor="middle">tasks</text>
+  <rect class="ink-fill" x="417" y="123" width="6" height="34"/>
+  <text x="420" y="176" class="note" text-anchor="middle">change</text>
+  <rect class="ink-fill" x="545" y="123" width="6" height="34"/>
+  <text x="548" y="176" class="note" text-anchor="middle">change</text>
+  <rect class="ink-fill" x="673" y="123" width="6" height="34"/>
+  <text x="676" y="176" class="note" text-anchor="middle">change</text>
+  <text x="16" y="260" class="strong">TDD</text>
+  <path class="ghost" d="M150 262L690 262"/>
+  <path class="work" d="M320 262L412 262"/>
+  <path class="loop" d="M328 252C334 217.4 352 217.4 358 252"/>
+  <polygon class="loop-head" points="358,252 360.2,244.3 353.3,245.5"/>
+  <polygon class="urgent-fill" points="328,255 335,262 328,269 321,262"/>
+  <polygon class="done-fill" points="352,256 364,256 364,268 352,268"/>
+  <path class="loop" d="M372 252C378 217.4 396 217.4 402 252"/>
+  <polygon class="loop-head" points="402,252 404.2,244.3 397.3,245.5"/>
+  <polygon class="urgent-fill" points="372,255 379,262 372,269 365,262"/>
+  <polygon class="done-fill" points="396,256 408,256 408,268 396,268"/>
+  <path class="work" d="M448 262L540 262"/>
+  <path class="loop" d="M456 252C462 217.4 480 217.4 486 252"/>
+  <polygon class="loop-head" points="486,252 488.2,244.3 481.3,245.5"/>
+  <polygon class="urgent-fill" points="456,255 463,262 456,269 449,262"/>
+  <polygon class="done-fill" points="480,256 492,256 492,268 480,268"/>
+  <path class="loop" d="M500 252C506 217.4 524 217.4 530 252"/>
+  <polygon class="loop-head" points="530,252 532.2,244.3 525.3,245.5"/>
+  <polygon class="urgent-fill" points="500,255 507,262 500,269 493,262"/>
+  <polygon class="done-fill" points="524,256 536,256 536,268 524,268"/>
+  <path class="work" d="M576 262L668 262"/>
+  <path class="loop" d="M584 252C590 217.4 608 217.4 614 252"/>
+  <polygon class="loop-head" points="614,252 616.2,244.3 609.3,245.5"/>
+  <polygon class="urgent-fill" points="584,255 591,262 584,269 577,262"/>
+  <polygon class="done-fill" points="608,256 620,256 620,268 608,268"/>
+  <path class="loop" d="M628 252C634 217.4 652 217.4 658 252"/>
+  <polygon class="loop-head" points="658,252 660.2,244.3 653.3,245.5"/>
+  <polygon class="urgent-fill" points="628,255 635,262 628,269 621,262"/>
+  <polygon class="done-fill" points="652,256 664,256 664,268 652,268"/>
+  <text x="16" y="360" class="strong">Code review</text>
+  <path class="ghost" d="M150 362L690 362"/>
+  <rect class="ink-fill" x="417" y="345" width="6" height="34"/>
+  <text x="420" y="398" class="note" text-anchor="middle">diff</text>
+  <rect class="ink-fill" x="545" y="345" width="6" height="34"/>
+  <text x="548" y="398" class="note" text-anchor="middle">diff</text>
+  <rect class="ink-fill" x="673" y="345" width="6" height="34"/>
+  <text x="676" y="398" class="note" text-anchor="middle">diff</text>
+  <text x="20" y="418" class="note">Bar: a person reads. Shaded column: two reviews of one change. Make them one.</text>
+  <path class="axis" d="M150 448L698 448"/>
+  <polygon class="axis-head" points="704,448 696.8,444.5 696.8,451.5"/>
+  <text x="704" y="465" class="note" text-anchor="end">one feature</text>
+</svg>

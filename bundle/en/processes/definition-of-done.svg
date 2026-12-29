@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 396" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Definition of Done: items that meet every criterion join the Increment, and one that misses a criterion goes back to the backlog</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="396"/>
+  <text x="20" y="24" class="strong">Work crosses the line only when it meets every criterion.</text>
+  <text x="20" y="44" class="note">Schematic. Three criteria stand in for a team's own list; dots are criteria met.</text>
+  <rect class="period" x="30" y="84" width="476" height="210" rx="4"/>
+  <rect class="period" x="526" y="214" width="164" height="80" rx="4"/>
+  <text x="40" y="100" class="note">a Sprint</text>
+  <text x="534" y="230" class="note">a later Sprint</text>
+  <text x="150" y="100" class="note" text-anchor="middle">reviewed</text>
+  <text x="240" y="100" class="note" text-anchor="middle">tested</text>
+  <text x="330" y="100" class="note" text-anchor="middle">documented</text>
+  <rect class="ink-fill" x="427" y="80" width="6" height="214"/>
+  <text x="430" y="72" text-anchor="middle">Definition of Done</text>
+  <path class="work" d="M30 130L430 130"/>
+  <circle class="commit" cx="150" cy="130" r="4.5"/>
+  <circle class="commit" cx="240" cy="130" r="4.5"/>
+  <circle class="commit" cx="330" cy="130" r="4.5"/>
+  <path class="done" d="M430 130L704 130"/>
+  <path class="done" d="M444 130L444 108"/>
+  <polygon class="done-fill" points="444,108 458,113 444,118"/>
+  <path class="work" d="M30 180L430 180"/>
+  <circle class="commit" cx="150" cy="180" r="4.5"/>
+  <circle class="commit" cx="240" cy="180" r="4.5"/>
+  <circle class="commit" cx="330" cy="180" r="4.5"/>
+  <path class="done" d="M430 180L704 180"/>
+  <path class="done" d="M444 180L444 158"/>
+  <polygon class="done-fill" points="444,158 458,163 444,168"/>
+  <text x="700" y="112" class="on-done" text-anchor="end">Increment</text>
+  <path class="work" d="M30 250L430 250"/>
+  <circle class="commit" cx="150" cy="250" r="4.5"/>
+  <circle class="commit" cx="240" cy="250" r="4.5"/>
+  <path class="reject" d="M323 243L337 257M323 257L337 243"/>
+  <text x="330" y="277" class="note" text-anchor="middle">one criterion missed</text>
+  <path class="wait" d="M430 250C441 250 441 322 452 322"/>
+  <rect class="card" x="456" y="314" width="30" height="18" rx="3"/>
+  <rect class="card" x="459" y="309" width="30" height="18" rx="3"/>
+  <rect class="card" x="462" y="304" width="30" height="18" rx="3"/>
+  <text x="456" y="356" class="on-wait">back in the Product Backlog</text>
+  <path class="work" d="M492 312C511 312 511 250 530 250"/>
+  <path class="work" d="M530 250L660 250"/>
+  <circle class="commit" cx="580" cy="250" r="4.5"/>
+  <rect class="ink-fill" x="657" y="214" width="6" height="80"/>
+  <path class="done" d="M663 250L704 250"/>
+  <path class="done" d="M677 250L677 228"/>
+  <polygon class="done-fill" points="677,228 691,233 677,238"/>
+  <path class="axis" d="M20 370L698 370"/>
+  <polygon class="axis-head" points="704,370 696.8,366.5 696.8,373.5"/>
+  <text x="704" y="387" class="note" text-anchor="end">time</text>
+</svg>

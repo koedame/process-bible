@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" data-pb-shows="time handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Team Topologies: team interactions change over time, from collaboration to a platform used as a service</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="420"/>
+  <text x="20" y="24" class="strong">Teams that deliver keep their own flow; help comes to them and then steps back.</text>
+  <text x="20" y="42" class="note">Schematic of one period. A dot is a change shipped; the teams and counts are examples.</text>
+  <rect class="period" x="290" y="68" width="160" height="44" rx="4"/>
+  <text x="370" y="87" text-anchor="middle">enabling team</text>
+  <text x="370" y="104" class="note" text-anchor="middle">facilitation, for a while</text>
+  <path class="measure" d="M370 112L370 144"/>
+  <polygon class="ink-fill" points="370,144 373.5,136.8 366.5,136.8"/>
+  <text x="20" y="136" class="strong">stream-aligned team A</text>
+  <path class="work" d="M20 150L690 150"/>
+  <circle class="commit" cx="90" cy="150" r="4.5"/>
+  <circle class="commit" cx="160" cy="150" r="4.5"/>
+  <circle class="commit" cx="230" cy="150" r="4.5"/>
+  <circle class="commit" cx="300" cy="150" r="4.5"/>
+  <circle class="commit" cx="420" cy="150" r="4.5"/>
+  <circle class="commit" cx="520" cy="150" r="4.5"/>
+  <circle class="commit" cx="600" cy="150" r="4.5"/>
+  <path class="done" d="M690 150L690 128"/>
+  <polygon class="done-fill" points="690,128 704,133 690,138"/>
+  <rect class="period" x="20" y="196" width="680" height="44" rx="4"/>
+  <text x="360" y="223" class="strong" text-anchor="middle">platform</text>
+  <rect class="period" x="40" y="250" width="220" height="52" rx="4"/>
+  <text x="150" y="272" text-anchor="middle">collaboration with the platform</text>
+  <text x="150" y="291" class="note" text-anchor="middle">to discover, for a set period</text>
+  <path class="measure" d="M470 196L470 158"/>
+  <polygon class="ink-fill" points="470,158 466.5,165.2 473.5,165.2"/>
+  <path class="measure" d="M650 196L650 158"/>
+  <polygon class="ink-fill" points="650,158 646.5,165.2 653.5,165.2"/>
+  <text x="560" y="179" text-anchor="middle">used as a service</text>
+  <path class="measure" d="M470 240L470 302"/>
+  <polygon class="ink-fill" points="470,302 473.5,294.8 466.5,294.8"/>
+  <path class="measure" d="M650 240L650 302"/>
+  <polygon class="ink-fill" points="650,302 653.5,294.8 646.5,294.8"/>
+  <text x="560" y="278" text-anchor="middle">used as a service</text>
+  <path class="work" d="M20 310L690 310"/>
+  <circle class="commit" cx="90" cy="310" r="4.5"/>
+  <circle class="commit" cx="160" cy="310" r="4.5"/>
+  <circle class="commit" cx="230" cy="310" r="4.5"/>
+  <circle class="commit" cx="300" cy="310" r="4.5"/>
+  <circle class="commit" cx="420" cy="310" r="4.5"/>
+  <circle class="commit" cx="520" cy="310" r="4.5"/>
+  <circle class="commit" cx="600" cy="310" r="4.5"/>
+  <path class="done" d="M690 310L690 288"/>
+  <polygon class="done-fill" points="690,288 704,293 690,298"/>
+  <text x="20" y="336" class="strong">stream-aligned team B</text>
+  <path class="axis" d="M20 372L698 372"/>
+  <polygon class="axis-head" points="704,372 696.8,368.5 696.8,375.5"/>
+  <text x="704" y="389" class="note" text-anchor="end">time</text>
+</svg>

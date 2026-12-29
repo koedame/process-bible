@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Evolutionary prototyping keeps and grows the prototype; throwaway prototyping drops it and builds again</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="450"/>
+  <text x="20" y="24" class="strong">Users judge each version soon, and the next one is built on top of it.</text>
+  <text x="20" y="44" class="note">Schematic. In the upper row, box height is how much of the final system exists.</text>
+  <rect class="period" x="40" y="216" width="90" height="34" rx="4"/>
+  <rect class="period" x="180" y="192" width="90" height="58" rx="4"/>
+  <rect class="period" x="320" y="168" width="90" height="82" rx="4"/>
+  <rect class="period" x="460" y="144" width="90" height="106" rx="4"/>
+  <path class="work" d="M40 250L640 250"/>
+  <path class="loop" d="M40 208C63.2 173.4 132.8 173.4 156 208"/>
+  <polygon class="loop-head" points="156,208 154.9,200.1 149.1,204"/>
+  <path class="loop" d="M180 184C203.2 149.4 272.8 149.4 296 184"/>
+  <polygon class="loop-head" points="296,184 294.9,176.1 289.1,180"/>
+  <path class="loop" d="M320 160C343.2 125.4 412.8 125.4 436 160"/>
+  <polygon class="loop-head" points="436,160 434.9,152.1 429.1,156"/>
+  <path class="loop" d="M460 136C483.2 101.4 552.8 101.4 576 136"/>
+  <polygon class="loop-head" points="576,136 574.9,128.1 569.1,132"/>
+  <text x="85" y="240" text-anchor="middle">first</text>
+  <text x="225" y="240" text-anchor="middle">second</text>
+  <text x="365" y="240" text-anchor="middle">third</text>
+  <text x="505" y="240" text-anchor="middle">fourth</text>
+  <circle class="ink-fill" cx="156" cy="250" r="6"/>
+  <circle class="ink-fill" cx="296" cy="250" r="6"/>
+  <circle class="ink-fill" cx="436" cy="250" r="6"/>
+  <circle class="ink-fill" cx="576" cy="250" r="6"/>
+  <path class="loop" d="M156 258L156 278"/>
+  <path class="loop" d="M156 278L196 278"/>
+  <path class="loop" d="M196 278L196 260"/>
+  <polygon class="loop-head" points="196,254 192.5,261.2 199.5,261.2"/>
+  <path class="loop" d="M296 258L296 278"/>
+  <path class="loop" d="M296 278L336 278"/>
+  <path class="loop" d="M336 278L336 260"/>
+  <polygon class="loop-head" points="336,254 332.5,261.2 339.5,261.2"/>
+  <path class="loop" d="M436 258L436 278"/>
+  <path class="loop" d="M436 278L476 278"/>
+  <path class="loop" d="M476 278L476 260"/>
+  <polygon class="loop-head" points="476,254 472.5,261.2 479.5,261.2"/>
+  <text x="40" y="302" class="on-loop">each trial by users changes the next version</text>
+  <path class="done" d="M640 250L640 180"/>
+  <polygon class="done-fill" points="640,180 654,185 640,190"/>
+  <text x="640" y="170" class="on-done" text-anchor="middle">delivered</text>
+  <text x="40" y="330" class="strong">For contrast, a throwaway prototype</text>
+  <rect class="period" x="40" y="346" width="90" height="24" rx="4"/>
+  <path class="work" d="M40 370L156 370"/>
+  <text x="85" y="363" class="note" text-anchor="middle">prototype</text>
+  <circle class="ink-fill" cx="156" cy="370" r="6"/>
+  <path class="ghost" d="M162 370L196 370"/>
+  <path class="reject" d="M199.5 365.5L208.5 374.5M199.5 374.5L208.5 365.5"/>
+  <text x="204" y="394" class="note" text-anchor="middle">code dropped</text>
+  <path class="work" d="M270 370L640 370"/>
+  <text x="280" y="360" class="note">the product is built afresh from what was learned</text>
+  <path class="done" d="M640 370L640 340"/>
+  <polygon class="done-fill" points="640,340 654,345 640,350"/>
+  <path class="axis" d="M20 420L698 420"/>
+  <polygon class="axis-head" points="704,420 696.8,416.5 696.8,423.5"/>
+  <text x="704" y="437" class="note" text-anchor="end">time</text>
+</svg>

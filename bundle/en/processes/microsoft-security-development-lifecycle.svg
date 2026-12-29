@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 334" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Microsoft SDL as published in 2005: security work in each phase and a review gate before release</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="334"/>
+  <text x="20" y="24" class="strong">Security work is added to each phase, and a separate team reviews before release.</text>
+  <text x="20" y="44" class="note">Schematic of the 2005 description. Microsoft’s current SDL page lists ten practices instead.</text>
+  <path class="work" d="M20 160L500 160"/>
+  <path class="ghost" d="M503 160L700 160"/>
+  <path class="measure" d="M20 152L20 168"/>
+  <text x="24" y="144">Requirements</text>
+  <text x="24" y="186" class="note">security</text>
+  <text x="24" y="203" class="note">advisor named</text>
+  <path class="measure" d="M128 152L128 168"/>
+  <text x="132" y="144">Design</text>
+  <text x="132" y="186" class="note">threat</text>
+  <text x="132" y="203" class="note">models</text>
+  <path class="measure" d="M224 152L224 168"/>
+  <text x="228" y="144">Implementation</text>
+  <text x="228" y="186" class="note">static</text>
+  <text x="228" y="203" class="note">analysis</text>
+  <path class="measure" d="M344 152L344 168"/>
+  <text x="348" y="144">Verification</text>
+  <text x="348" y="186" class="note">security</text>
+  <text x="348" y="203" class="note">push</text>
+  <rect class="ink-fill" x="475" y="120" width="6" height="56"/>
+  <text x="478" y="94" text-anchor="middle">Final Security Review</text>
+  <text x="478" y="111" class="note" text-anchor="middle">by an independent team</text>
+  <text x="506" y="144">Release</text>
+  <text x="600" y="144">Support</text>
+  <text x="600" y="186" class="note">response to</text>
+  <text x="600" y="203" class="note">reported flaws</text>
+  <path class="measure" d="M478 228H556M478 223V233M556 223V233"/>
+  <text x="517" y="248" class="note" text-anchor="middle">2 to 6 months before completion</text>
+  <path class="measure" d="M556 152L556 168"/>
+  <path class="loop back" d="M468 268C404.4 284 213.6 284 150 268"/>
+  <polygon class="loop-head back" points="150,268 156.1,273.1 157.8,266.4"/>
+  <text x="300" y="264" class="on-loop" text-anchor="middle">root causes send work back</text>
+  <path class="axis" d="M20 304L698 304"/>
+  <polygon class="axis-head" points="704,304 696.8,300.5 696.8,307.5"/>
+  <text x="704" y="321" class="note" text-anchor="end">time</text>
+</svg>

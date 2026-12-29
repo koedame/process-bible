@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time feedback-delay branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Large-Scale Scrum: several teams share one Sprint and integrate into one trunk all the way through</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">One Sprint for all teams; breakage shows long before the Review.</text>
+  <text x="20" y="44" class="note">Schematic of one Sprint. A small dot is a change; a ring is where it joins the trunk.</text>
+  <rect class="period" x="160" y="100" width="400" height="250" rx="4"/>
+  <text x="168" y="118" class="note">one Sprint, one Product Backlog</text>
+  <text x="20" y="145">feature team 1</text>
+  <path class="work" d="M200 140C220 140 220 330 240 330"/>
+  <circle class="commit" cx="200" cy="140" r="4.5"/>
+  <circle class="merge" cx="240" cy="330" r="6"/>
+  <path class="work" d="M350 140C370 140 370 330 390 330"/>
+  <circle class="commit" cx="350" cy="140" r="4.5"/>
+  <circle class="merge" cx="390" cy="330" r="6"/>
+  <path class="work" d="M490 140C510 140 510 330 530 330"/>
+  <circle class="commit" cx="490" cy="140" r="4.5"/>
+  <circle class="merge" cx="530" cy="330" r="6"/>
+  <text x="20" y="195">feature team 2</text>
+  <path class="work" d="M230 190C250 190 250 330 270 330"/>
+  <circle class="commit" cx="230" cy="190" r="4.5"/>
+  <circle class="merge" cx="270" cy="330" r="6"/>
+  <path class="work" d="M380 190C400 190 400 330 420 330"/>
+  <circle class="commit" cx="380" cy="190" r="4.5"/>
+  <circle class="merge" cx="420" cy="330" r="6"/>
+  <text x="20" y="245">feature team 3</text>
+  <path class="work" d="M270 240C290 240 290 330 310 330"/>
+  <circle class="commit" cx="270" cy="240" r="4.5"/>
+  <circle class="merge" cx="310" cy="330" r="6"/>
+  <path class="work" d="M420 240C440 240 440 330 460 330"/>
+  <circle class="commit" cx="420" cy="240" r="4.5"/>
+  <circle class="merge" cx="460" cy="330" r="6"/>
+  <text x="20" y="335">shared trunk</text>
+  <path class="done" d="M160 330C425 330 425 330 690 330"/>
+  <path class="loop" d="M160 92C240 65.4 480 65.4 560 92"/>
+  <polygon class="loop-head" points="560,92 554.3,86.4 552.1,93"/>
+  <text x="360" y="62" class="on-loop strong" text-anchor="middle">the whole product is judged at the Review</text>
+  <circle class="ink-fill" cx="160" cy="330" r="6"/>
+  <circle class="ink-fill" cx="560" cy="330" r="6"/>
+  <circle class="ink-fill" cx="650" cy="330" r="6"/>
+  <text x="160" y="366" class="note" text-anchor="middle">Sprint Planning</text>
+  <text x="560" y="366" class="note" text-anchor="middle">common Review</text>
+  <text x="704" y="386" class="note" text-anchor="end">Overall Retrospective</text>
+  <path class="axis" d="M20 408L698 408"/>
+  <polygon class="axis-head" points="704,408 696.8,404.5 696.8,411.5"/>
+  <text x="704" y="425" class="note" text-anchor="end">time</text>
+</svg>

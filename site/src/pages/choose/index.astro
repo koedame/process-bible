@@ -1,0 +1,72 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { catalog, problemGroups } from '../../lib/catalog.js';
+import { QUESTIONS } from '../../lib/choose-labels.js';
+import { pageData } from '../../lib/jsonld.js';
+import { CHOOSE } from '../../lib/routes.js';
+
+const data = catalog();
+const groups = problemGroups(data).filter((g) => g.pages.length);
+---
+<Base title={CHOOSE.title} description={CHOOSE.description} path="/choose/" jsonLd={pageData({ title: CHOOSE.title, description: CHOOSE.description, path: '/choose/', trail: [] })}>
+  <Breadcrumb trail={[['Home', '/']]} />
+  <h1>{CHOOSE.title}</h1>
+  <p class="lede">{CHOOSE.description}</p>
+
+  <div class="choose" data-choose>
+    <form class="choose-form" data-choose-form>
+      <section aria-labelledby="going-wrong">
+        <h2 id="going-wrong">What is going wrong?</h2>
+        {groups.map((group) => (
+          <details data-group>
+            <summary><span>{group.title}</span><span class="meta" data-chosen></span></summary>
+            <fieldset>
+              <legend class="visually-hidden">{group.title}</legend>
+              {group.pages.map((page) => (
+                <label class="option"><input type="checkbox" name="problem" value={page.id} /> <span>{page.title}</span></label>
+              ))}
+            </fieldset>
+          </details>
+        ))}
+      </section>
+      <section aria-labelledby="your-work">
+        <h2 id="your-work">What is your work like?</h2>
+        {Object.entries(QUESTIONS).map(([axis, question]) => (
+          <label class="question">
+            <span>{question.label}</span>
+            <select name={axis}>
+              <option value="">Not answered</option>
+              {Object.entries(question.values).map(([value, text]) => <option value={value}>{text}</option>)}
+            </select>
+          </label>
+        ))}
+      </section>
+      <div class="choose-bar">
+        <p role="status" data-status></p>
+        <a href="#results" data-jump hidden>See the list</a>
+        <button type="reset" data-clear hidden>Clear all</button>
+      </div>
+    </form>
+    <section class="results" id="results" aria-labelledby="results-title" tabindex="-1">
+      <h2 id="results-title">Processes</h2>
+      <div data-results>
+        <p>Loading the list.</p>
+      </div>
+    </section>
+  </div>
+
+  <noscript>
+    <p>Choosing by your situation needs JavaScript. Without it, start from a problem: each page lists the processes that answer it.</p>
+    {groups.map((group) => (
+      <section aria-labelledby={`plain-${group.key}`}>
+        <h2 id={`plain-${group.key}`}>{group.title}</h2>
+        <ul class="index-list">{group.pages.map((page) => <li><a href={`/problems/${page.id}/`}>{page.title}</a></li>)}</ul>
+      </section>
+    ))}
+  </noscript>
+
+  <script>
+    import '../../scripts/choose.js';
+  </script>
+</Base>

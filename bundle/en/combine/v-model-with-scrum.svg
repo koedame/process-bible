@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>V-model with Scrum: checks planned for the whole release run over four Sprints, and a change waits for the next Sprint or the next release</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="484"/>
+  <text x="20" y="24" class="strong">The V holds the checks of the whole release. Scrum works at its base.</text>
+  <text x="20" y="44" class="note">Schematic: one release, drawn as four Sprints. An arc runs from planning a check to its result.</text>
+  <path class="loop" d="M40 300C168 60.6 552 60.6 680 300"/>
+  <polygon class="loop-head" points="680,300 679.7,292 673.5,295.3"/>
+  <text x="360" y="110" class="on-loop" text-anchor="middle">user needs: validation planned first, run last</text>
+  <path class="loop" d="M90 300C200 160.4 530 160.4 640 300"/>
+  <polygon class="loop-head" points="640,300 638.3,292.2 632.8,296.5"/>
+  <text x="365" y="185" class="on-loop" text-anchor="middle">system specification: system verification</text>
+  <rect class="period" x="142" y="260" width="116" height="64" rx="4"/>
+  <path class="loop" d="M148 300C168.8 262.8 231.2 262.8 252 300"/>
+  <polygon class="loop-head" points="252,300 251.5,292 245.4,295.4"/>
+  <text x="200" y="317" class="note" text-anchor="middle">Sprint 1</text>
+  <rect class="period" x="262" y="260" width="116" height="64" rx="4"/>
+  <path class="loop" d="M268 300C288.8 262.8 351.2 262.8 372 300"/>
+  <polygon class="loop-head" points="372,300 371.5,292 365.4,295.4"/>
+  <text x="320" y="317" class="note" text-anchor="middle">Sprint 2</text>
+  <rect class="period" x="382" y="260" width="116" height="64" rx="4"/>
+  <path class="loop" d="M388 300C408.8 262.8 471.2 262.8 492 300"/>
+  <polygon class="loop-head" points="492,300 491.5,292 485.4,295.4"/>
+  <text x="440" y="317" class="note" text-anchor="middle">Sprint 3</text>
+  <rect class="period" x="502" y="260" width="116" height="64" rx="4"/>
+  <path class="loop" d="M508 300C528.8 262.8 591.2 262.8 612 300"/>
+  <polygon class="loop-head" points="612,300 611.5,292 605.4,295.4"/>
+  <text x="560" y="317" class="note" text-anchor="middle">Sprint 4</text>
+  <text x="380" y="345" class="note" text-anchor="middle">in each: item design, code, tests, trace links, Review</text>
+  <text x="20" y="376" class="on-wait">a change to an item</text>
+  <circle class="ink-fill" cx="300" cy="372" r="6"/>
+  <path class="wait" d="M300 372L380 372"/>
+  <path class="wait" d="M380 365L380 379"/>
+  <text x="392" y="376" class="on-wait">next Sprint</text>
+  <text x="20" y="414" class="on-wait">a change to a user need</text>
+  <circle class="ink-fill" cx="320" cy="410" r="6"/>
+  <path class="wait" d="M320 410L690 410"/>
+  <path class="wait" d="M690 403L690 417"/>
+  <text x="690" y="432" class="on-wait" text-anchor="end">held for the next release</text>
+  <path class="axis" d="M20 452L698 452"/>
+  <polygon class="axis-head" points="704,452 696.8,448.5 696.8,455.5"/>
+  <text x="704" y="469" class="note" text-anchor="end">time</text>
+</svg>

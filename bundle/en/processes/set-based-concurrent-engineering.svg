@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" data-pb-shows="time divergence-convergence gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Set-based concurrent engineering: one design chosen early, compared with several kept open and removed at integration events</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="490"/>
+  <text x="20" y="24" class="strong">Height shows how many designs are still open.</text>
+  <text x="20" y="42" class="note">Schematic. The numbers of designs and events are invented.</text>
+  <text x="20" y="74" class="strong">One early choice</text>
+  <path class="work" d="M60 150L660 150"/>
+  <path class="ghost" d="M60 150C100 150 100 120 140 120"/>
+  <path class="reject" d="M140.5 115.5L149.5 124.5M140.5 124.5L149.5 115.5"/>
+  <path class="ghost" d="M60 150C100 150 100 180 140 180"/>
+  <path class="reject" d="M140.5 175.5L149.5 184.5M140.5 184.5L149.5 175.5"/>
+  <path class="loop back" d="M490 142C430 88.8 250 88.8 190 142"/>
+  <polygon class="loop-head back" points="190,142 197.7,139.8 193.1,134.6"/>
+  <text x="340" y="84" class="on-loop" text-anchor="middle">if the choice fails, work starts over (our reading)</text>
+  <circle class="ink-fill" cx="60" cy="150" r="6"/>
+  <circle class="ink-fill" cx="490" cy="150" r="6"/>
+  <text x="490" y="172" text-anchor="middle">problem found</text>
+  <text x="20" y="222" class="strong">Set-based</text>
+  <path class="work" d="M60 340C100 340 100 270 140 270"/>
+  <path class="work" d="M140 270L290 270"/>
+  <path class="reject" d="M296 264L308 276M296 276L308 264"/>
+  <path class="work" d="M60 340C100 340 100 305 140 305"/>
+  <path class="work" d="M140 305L450 305"/>
+  <path class="reject" d="M456 299L468 311M456 311L468 299"/>
+  <path class="work" d="M60 340C100 340 100 340 140 340"/>
+  <path class="work" d="M140 340L660 340"/>
+  <path class="work" d="M60 340C100 340 100 375 140 375"/>
+  <path class="work" d="M140 375L590 375"/>
+  <path class="reject" d="M596 369L608 381M596 381L608 369"/>
+  <path class="work" d="M60 340C100 340 100 410 140 410"/>
+  <path class="work" d="M140 410L290 410"/>
+  <path class="reject" d="M296 404L308 416M296 416L308 404"/>
+  <rect class="ink-fill" x="287" y="256" width="6" height="168"/>
+  <rect class="ink-fill" x="447" y="256" width="6" height="168"/>
+  <rect class="ink-fill" x="587" y="256" width="6" height="168"/>
+  <text x="290" y="244" text-anchor="middle">integration event</text>
+  <text x="450" y="244" text-anchor="middle">integration event</text>
+  <text x="590" y="244" text-anchor="middle">integration event</text>
+  <circle class="ink-fill" cx="60" cy="340" r="6"/>
+  <text x="682" y="328" text-anchor="end">one design</text>
+  <path class="axis" d="M20 456L694 456"/>
+  <polygon class="axis-head" points="700,456 692.8,452.5 692.8,459.5"/>
+  <text x="700" y="473" class="note" text-anchor="end">time</text>
+</svg>

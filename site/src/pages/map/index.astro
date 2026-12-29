@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import MapSection from '../../components/MapSection.astro';
+import { catalog } from '../../lib/catalog.js';
+import { pageData } from '../../lib/jsonld.js';
+import { MAP_DESCRIPTION, MAP_PATH, MAP_TITLE, mapContent } from '../../lib/map/content.js';
+import { figures } from '../../lib/map/index.js';
+
+const { before, around, after } = mapContent(figures(), catalog());
+const sections = [...before, around, ...after];
+---
+<Base title={MAP_TITLE} description={MAP_DESCRIPTION} path={MAP_PATH} jsonLd={pageData({ title: MAP_TITLE, description: MAP_DESCRIPTION, path: MAP_PATH, trail: [] })}>
+  <Breadcrumb trail={[['Home', '/']]} />
+  <h1>{MAP_TITLE}</h1>
+  <p class="lede">{MAP_DESCRIPTION}</p>
+  <ul class="jump">{sections.map((s) => <li><a href={`#${s.id}`}>{s.title}</a></li>)}</ul>
+  <div class="map">
+    {before.map((section) => <MapSection section={section} />)}
+    <section aria-labelledby={around.id}>
+      <h2 id={around.id}>{around.title}</h2>
+      <p class="prose">{around.look}</p>
+      {around.layers.map((layer) => (
+        <details class="as-table">
+          <summary>{layer.title}</summary>
+          <ul class="jump">{layer.entries.map((e) => <li><a href={`#around-${e.id}`}>{e.process.title}</a></li>)}</ul>
+        </details>
+      ))}
+      <div class="around-set">
+        {around.entries.map((e) => (
+          <div class="around" id={`around-${e.id}`}>
+            <h3>{e.process.title}</h3>
+            <figure class="diagram">
+              <a href={e.image.src}><img src={e.image.src} alt={e.image.alt} width={e.image.width} height={e.image.height} loading="lazy" decoding="async" /></a>
+            </figure>
+            <p><a href={`/processes/${e.id}/#how-it-relates`}>What each tie means, on the page for {e.process.title}</a></p>
+          </div>
+        ))}
+      </div>
+    </section>
+    {after.map((section) => <MapSection section={section} />)}
+  </div>
+</Base>

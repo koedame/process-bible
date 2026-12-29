@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 494" data-pb-shows="time divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Continuous Discovery: one outcome widens into many opportunities, narrows to one, widens into three solutions and narrows by testing, while interviews continue every week</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="494"/>
+  <text x="20" y="24" class="strong">Height is the range of options open. It widens twice under one outcome.</text>
+  <text x="20" y="42" class="note">Schematic. A first pass through the levels of the tree; line counts are examples.</text>
+  <text x="72" y="70" class="strong" text-anchor="middle">Outcome</text>
+  <text x="72" y="87" class="note" text-anchor="middle">one</text>
+  <text x="212" y="70" class="strong" text-anchor="middle">Opportunities</text>
+  <text x="212" y="87" class="note" text-anchor="middle">many heard</text>
+  <text x="382" y="70" class="strong" text-anchor="middle">Solutions</text>
+  <text x="382" y="87" class="note" text-anchor="middle">three for one</text>
+  <text x="532" y="70" class="strong" text-anchor="middle">Assumption tests</text>
+  <text x="532" y="87" class="note" text-anchor="middle">drop or keep</text>
+  <path class="work" d="M40 214C120 214 120 112 200 112"/>
+  <path class="work" d="M200 112L300 112"/>
+  <path class="work" d="M40 214C120 214 120 144 200 144"/>
+  <path class="work" d="M200 144L300 144"/>
+  <path class="work" d="M40 214C120 214 120 176 200 176"/>
+  <path class="work" d="M200 176L300 176"/>
+  <path class="work" d="M40 214C120 214 120 208 200 208"/>
+  <path class="work" d="M200 208L300 208"/>
+  <path class="work" d="M40 214C120 214 120 270 200 270"/>
+  <path class="work" d="M200 270L300 270"/>
+  <text x="312" y="124" class="note">no solutions for these yet</text>
+  <path class="work" d="M300 270C360 270 360 238 420 238"/>
+  <path class="work" d="M300 270C360 270 360 270 420 270"/>
+  <path class="work" d="M300 270C360 270 360 302 420 302"/>
+  <path class="work" d="M420 238L500 238"/>
+  <path class="ghost" d="M508 238L556 238"/>
+  <path class="reject" d="M557.5 233.5L566.5 242.5M557.5 242.5L566.5 233.5"/>
+  <path class="work" d="M420 302L500 302"/>
+  <path class="ghost" d="M508 302L556 302"/>
+  <path class="reject" d="M557.5 297.5L566.5 306.5M557.5 306.5L566.5 297.5"/>
+  <path class="work" d="M420 270L686 270"/>
+  <polygon class="ink-fill" points="692,270 684.8,266.5 684.8,273.5"/>
+  <circle class="ink-fill" cx="450" cy="238" r="6"/>
+  <circle class="ink-fill" cx="450" cy="270" r="6"/>
+  <circle class="ink-fill" cx="450" cy="302" r="6"/>
+  <circle class="ink-fill" cx="500" cy="238" r="6"/>
+  <circle class="ink-fill" cx="500" cy="270" r="6"/>
+  <circle class="ink-fill" cx="500" cy="302" r="6"/>
+  <circle class="ink-fill" cx="40" cy="214" r="6"/>
+  <circle class="ink-fill" cx="300" cy="270" r="6"/>
+  <text x="292" y="296" text-anchor="end">target</text>
+  <text x="700" y="252" text-anchor="end">refine for delivery</text>
+  <path class="loop back optional" d="M562 314C509.2 385.8 350.8 381.8 298 310"/>
+  <polygon class="loop-head back" points="298,310 299.5,317.9 305.1,313.7"/>
+  <text x="470" y="386" class="on-loop" text-anchor="middle">if the team cannot deliver on it, choose another opportunity</text>
+  <text x="20" y="416" class="note">Customer interviews, at least one a week, all the way through</text>
+  <circle class="ink-fill" cx="52" cy="432" r="6"/>
+  <circle class="ink-fill" cx="99" cy="432" r="6"/>
+  <circle class="ink-fill" cx="146" cy="432" r="6"/>
+  <circle class="ink-fill" cx="193" cy="432" r="6"/>
+  <circle class="ink-fill" cx="240" cy="432" r="6"/>
+  <circle class="ink-fill" cx="287" cy="432" r="6"/>
+  <circle class="ink-fill" cx="334" cy="432" r="6"/>
+  <circle class="ink-fill" cx="381" cy="432" r="6"/>
+  <circle class="ink-fill" cx="428" cy="432" r="6"/>
+  <circle class="ink-fill" cx="475" cy="432" r="6"/>
+  <circle class="ink-fill" cx="522" cy="432" r="6"/>
+  <circle class="ink-fill" cx="569" cy="432" r="6"/>
+  <circle class="ink-fill" cx="616" cy="432" r="6"/>
+  <circle class="ink-fill" cx="663" cy="432" r="6"/>
+  <path class="axis" d="M20 462L698 462"/>
+  <polygon class="axis-head" points="704,462 696.8,458.5 696.8,465.5"/>
+  <text x="704" y="479" class="note" text-anchor="end">time</text>
+</svg>

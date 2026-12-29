@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 492" data-pb-shows="time handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Service Design: one customer task across front stage and back stage, and four core activities of a project with ways back</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="492"/>
+  <text x="20" y="24" class="strong">What is designed reaches below the line the customer cannot see past.</text>
+  <text x="20" y="42" class="note">Schematic. The permit example and its steps are invented.</text>
+  <text x="20" y="100" class="note">customer</text>
+  <text x="20" y="158" class="note">front stage</text>
+  <text x="20" y="240" class="note">back stage</text>
+  <path class="ghost" d="M20 196L700 196"/>
+  <text x="20" y="213" class="note">line of visibility</text>
+  <text x="190" y="82" text-anchor="middle">looks it up</text>
+  <circle class="ink-fill" cx="190" cy="96" r="6"/>
+  <path class="measure" d="M190 104L190 142"/>
+  <polygon class="ink-fill" points="190,142 193.5,134.8 186.5,134.8"/>
+  <text x="190" y="158" class="on-work" text-anchor="middle">web page</text>
+  <text x="325" y="82" text-anchor="middle">applies</text>
+  <circle class="ink-fill" cx="325" cy="96" r="6"/>
+  <path class="measure" d="M325 104L325 142"/>
+  <polygon class="ink-fill" points="325,142 328.5,134.8 321.5,134.8"/>
+  <text x="325" y="158" class="on-work" text-anchor="middle">online form</text>
+  <path class="measure" d="M325 166L325 222"/>
+  <polygon class="ink-fill" points="325,222 328.5,214.8 321.5,214.8"/>
+  <text x="325" y="240" text-anchor="middle">records check</text>
+  <text x="460" y="82" text-anchor="middle">asks why</text>
+  <circle class="ink-fill" cx="460" cy="96" r="6"/>
+  <path class="measure" d="M460 104L460 142"/>
+  <polygon class="ink-fill" points="460,142 463.5,134.8 456.5,134.8"/>
+  <text x="460" y="158" class="on-work" text-anchor="middle">phone line</text>
+  <path class="measure" d="M460 166L460 222"/>
+  <polygon class="ink-fill" points="460,222 463.5,214.8 456.5,214.8"/>
+  <text x="460" y="240" text-anchor="middle">case officer</text>
+  <text x="595" y="82" text-anchor="middle">gets answer</text>
+  <circle class="ink-fill" cx="595" cy="96" r="6"/>
+  <path class="measure" d="M595 104L595 142"/>
+  <polygon class="ink-fill" points="595,142 598.5,134.8 591.5,134.8"/>
+  <text x="595" y="158" class="on-work" text-anchor="middle">letter</text>
+  <path class="measure" d="M595 166L595 222"/>
+  <polygon class="ink-fill" points="595,222 598.5,214.8 591.5,214.8"/>
+  <text x="595" y="240" text-anchor="middle">print and post</text>
+  <text x="20" y="292" class="strong">The project: four core activities, not one straight pass</text>
+  <path class="work" d="M30 342L160 342"/>
+  <circle class="ink-fill" cx="30" cy="342" r="6"/>
+  <text x="95" y="328" text-anchor="middle">research</text>
+  <path class="work" d="M178 342L308 342"/>
+  <circle class="ink-fill" cx="178" cy="342" r="6"/>
+  <text x="243" y="328" text-anchor="middle">ideation</text>
+  <path class="work" d="M326 342L456 342"/>
+  <circle class="ink-fill" cx="326" cy="342" r="6"/>
+  <text x="391" y="328" text-anchor="middle">prototyping</text>
+  <path class="work" d="M560 342L690 342"/>
+  <circle class="ink-fill" cx="560" cy="342" r="6"/>
+  <text x="625" y="328" text-anchor="middle">implementation</text>
+  <path class="measure" d="M466 342L548 342"/>
+  <polygon class="ink-fill" points="548,342 540.8,338.5 540.8,345.5"/>
+  <text x="508" y="368" text-anchor="middle">hand-over</text>
+  <text x="508" y="385" class="note" text-anchor="middle">if designers are outside</text>
+  <path class="loop back optional" d="M225 346C206 377.9 149 377.9 130 346"/>
+  <polygon class="loop-head back" points="130,346 130.7,354 136.7,350.4"/>
+  <path class="loop back optional" d="M375 346C356 377.9 299 377.9 280 346"/>
+  <polygon class="loop-head back" points="280,346 280.7,354 286.7,350.4"/>
+  <path class="loop back optional" d="M430 346C356 419.2 134 419.2 60 346"/>
+  <polygon class="loop-head back" points="60,346 62.7,353.5 67.6,348.6"/>
+  <text x="245" y="428" class="note" text-anchor="middle">dashed: going back to earlier work (possible returns)</text>
+  <path class="axis" d="M20 460L698 460"/>
+  <polygon class="axis-head" points="704,460 696.8,456.5 696.8,463.5"/>
+  <text x="704" y="477" class="note" text-anchor="end">time</text>
+</svg>

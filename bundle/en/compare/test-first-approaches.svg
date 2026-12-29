@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" data-pb-shows="time feedback-delay gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>TDD, BDD and ATDD on the same story: who writes a test, and how long the code goes on before it answers</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="540"/>
+  <text x="20" y="24" class="strong">A wider arc means the code runs longer before that test answers.</text>
+  <text x="20" y="44" class="note">Schematic. One story, coded in equal time. Diamond: test fails. Square: test passes.</text>
+  <path class="measure" d="M80 84H312M80 79V89M312 79V89"/>
+  <text x="200" y="74" class="note" text-anchor="middle">before coding</text>
+  <path class="measure" d="M320 84H608M320 79V89M608 79V89"/>
+  <text x="464" y="74" class="note" text-anchor="middle">coding the story</text>
+  <text x="16" y="173" class="strong">TDD</text>
+  <path class="work" d="M320 168L608 168"/>
+  <path class="loop" d="M328 157C334.4 127.7 353.6 127.7 360 157"/>
+  <polygon class="loop-head" points="360,157 361.9,149.2 355.1,150.7"/>
+  <polygon class="urgent-fill" points="328,160 336,168 328,176 320,168"/>
+  <polygon class="done-fill" points="353,161 367,161 367,175 353,175"/>
+  <path class="loop" d="M376 157C382.4 127.7 401.6 127.7 408 157"/>
+  <polygon class="loop-head" points="408,157 409.9,149.2 403.1,150.7"/>
+  <polygon class="urgent-fill" points="376,160 384,168 376,176 368,168"/>
+  <polygon class="done-fill" points="401,161 415,161 415,175 401,175"/>
+  <path class="loop" d="M424 157C430.4 127.7 449.6 127.7 456 157"/>
+  <polygon class="loop-head" points="456,157 457.9,149.2 451.1,150.7"/>
+  <polygon class="urgent-fill" points="424,160 432,168 424,176 416,168"/>
+  <polygon class="done-fill" points="449,161 463,161 463,175 449,175"/>
+  <path class="loop" d="M472 157C478.4 127.7 497.6 127.7 504 157"/>
+  <polygon class="loop-head" points="504,157 505.9,149.2 499.1,150.7"/>
+  <polygon class="urgent-fill" points="472,160 480,168 472,176 464,168"/>
+  <polygon class="done-fill" points="497,161 511,161 511,175 497,175"/>
+  <path class="loop" d="M520 157C526.4 127.7 545.6 127.7 552 157"/>
+  <polygon class="loop-head" points="552,157 553.9,149.2 547.1,150.7"/>
+  <polygon class="urgent-fill" points="520,160 528,168 520,176 512,168"/>
+  <polygon class="done-fill" points="545,161 559,161 559,175 545,175"/>
+  <path class="loop" d="M568 157C574.4 127.7 593.6 127.7 600 157"/>
+  <polygon class="loop-head" points="600,157 601.9,149.2 595.1,150.7"/>
+  <polygon class="urgent-fill" points="568,160 576,168 568,176 560,168"/>
+  <polygon class="done-fill" points="593,161 607,161 607,175 593,175"/>
+  <text x="320" y="202" class="note">the programmer writes each test in code</text>
+  <text x="16" y="313" class="strong">BDD</text>
+  <path class="work" d="M320 308L608 308"/>
+  <circle class="ink-fill" cx="150" cy="308" r="6"/>
+  <text x="150" y="290" text-anchor="middle">talk</text>
+  <path class="loop" d="M328 297C353.6 235.8 430.4 235.8 456 297"/>
+  <polygon class="loop-head" points="456,297 456.4,289 450,291.7"/>
+  <polygon class="urgent-fill" points="328,300 336,308 328,316 320,308"/>
+  <polygon class="done-fill" points="449,301 463,301 463,315 449,315"/>
+  <path class="loop" d="M472 297C497.6 235.8 574.4 235.8 600 297"/>
+  <polygon class="loop-head" points="600,297 600.4,289 594,291.7"/>
+  <polygon class="urgent-fill" points="472,300 480,308 472,316 464,308"/>
+  <polygon class="done-fill" points="593,301 607,301 607,315 593,315"/>
+  <text x="392" y="248" class="on-loop" text-anchor="middle">example 1</text>
+  <text x="536" y="248" class="on-loop" text-anchor="middle">example 2</text>
+  <text x="90" y="342" class="note">product owner, developer, tester</text>
+  <text x="320" y="342" class="note">one Given-When-Then example at a time</text>
+  <text x="16" y="453" class="strong">ATDD</text>
+  <rect class="card" x="180" y="438" width="30" height="20" rx="3"/>
+  <rect class="card" x="183" y="433" width="30" height="20" rx="3"/>
+  <rect class="card" x="186" y="428" width="30" height="20" rx="3"/>
+  <path class="loop" d="M226 434C306.8 359.5 549.2 359.5 630 434"/>
+  <polygon class="loop-head" points="630,434 627.1,426.6 622.3,431.7"/>
+  <text x="428" y="368" class="on-loop" text-anchor="middle">the same tests, agreed first and judged last</text>
+  <path class="work" d="M320 448L608 448"/>
+  <rect class="ink-fill" x="629" y="430" width="6" height="36"/>
+  <text x="632" y="482" class="note" text-anchor="middle">all pass: done</text>
+  <text x="90" y="482" class="note">customer, development, testing</text>
+  <path class="axis" d="M20 512L698 512"/>
+  <polygon class="axis-head" points="704,512 696.8,508.5 696.8,515.5"/>
+  <text x="704" y="529" class="note" text-anchor="end">one story</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Error budget policy: the budget falls with each incident, releases stop when it is spent and resume when the service is back within its target</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="356"/>
+  <text x="20" y="24" class="strong">When the budget reaches zero, releases wait until the service recovers.</text>
+  <text x="20" y="42" class="note">Schematic. The sizes and dates of the incidents are invented.</text>
+  <text x="20" y="76" class="note">budget left</text>
+  <path class="work" d="M90 90H170V130H250V160H330V210H380V268H500V256H540V200H690"/>
+  <path class="measure" d="M20 240h2M26 240h2M32 240h2M38 240h2M44 240h2M50 240h2M56 240h2M62 240h2M68 240h2M74 240h2M80 240h2M86 240h2M92 240h2M98 240h2M104 240h2M110 240h2M116 240h2M122 240h2M128 240h2M134 240h2M140 240h2M146 240h2M152 240h2M158 240h2M164 240h2M170 240h2M176 240h2M182 240h2M188 240h2M194 240h2M200 240h2M206 240h2M212 240h2M218 240h2M224 240h2M230 240h2M236 240h2M242 240h2M248 240h2M254 240h2M260 240h2M266 240h2M272 240h2M278 240h2M284 240h2M290 240h2M296 240h2M302 240h2M308 240h2M314 240h2M320 240h2M326 240h2M332 240h2M338 240h2M344 240h2M350 240h2M356 240h2M362 240h2M368 240h2M374 240h2M380 240h2M386 240h2M392 240h2M398 240h2M404 240h2M410 240h2M416 240h2M422 240h2M428 240h2M434 240h2M440 240h2M446 240h2M452 240h2M458 240h2M464 240h2M470 240h2M476 240h2M482 240h2M488 240h2M494 240h2M500 240h2M506 240h2M512 240h2M518 240h2M524 240h2M530 240h2M536 240h2M542 240h2M548 240h2M554 240h2M560 240h2M566 240h2M572 240h2M578 240h2M584 240h2M590 240h2M596 240h2M602 240h2M608 240h2M614 240h2M620 240h2M626 240h2M632 240h2M638 240h2M644 240h2M650 240h2M656 240h2M662 240h2M668 240h2M674 240h2M680 240h2M686 240h2M692 240h2M698 240h2"/>
+  <text x="20" y="234" class="note">zero</text>
+  <rect class="ink-fill" x="397" y="150" width="6" height="130"/>
+  <rect class="ink-fill" x="557" y="150" width="6" height="130"/>
+  <text x="400" y="140" class="on-urgent" text-anchor="middle">releases stop</text>
+  <text x="560" y="140" class="on-done" text-anchor="middle">releases resume</text>
+  <path class="measure" d="M400 292H560M400 287V297M560 287V297"/>
+  <text x="480" y="314" text-anchor="middle">reliability work</text>
+  <text x="210" y="120" class="note" text-anchor="middle">incident</text>
+  <text x="630" y="190" class="note" text-anchor="middle">within target</text>
+  <path class="axis" d="M20 332L684 332"/>
+  <polygon class="axis-head" points="690,332 682.8,328.5 682.8,335.5"/>
+  <text x="690" y="349" class="note" text-anchor="end">time</text>
+</svg>

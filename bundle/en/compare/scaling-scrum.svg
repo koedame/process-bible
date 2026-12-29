@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 596" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>SAFe, LeSS, Nexus and Scrum@Scale over the same ten weeks: when the whole is judged and how long a new direction waits to be planned</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="596"/>
+  <text x="20" y="24" class="strong">SAFe plans the whole every ten weeks or so. The other three plan it every Sprint.</text>
+  <text x="20" y="44" class="note">Schematic. Two-week Sprints, ten weeks for SAFe. Short ticks: a daily cross-team meeting.</text>
+  <text x="331" y="76" class="strong" text-anchor="middle">week 3: a new direction arrives (dot)</text>
+  <text x="16" y="190" class="strong">SAFe</text>
+  <text x="16" y="208" class="note">a program level</text>
+  <path class="axis" d="M188 196L698 196"/>
+  <path class="loop" d="M190 190C291.2 102.2 594.8 102.2 696 190"/>
+  <polygon class="loop-head" points="696,190 692.8,182.7 688.3,187.9"/>
+  <path class="axis" d="M188 191L188 201"/>
+  <path class="axis" d="M290 191L290 201"/>
+  <path class="axis" d="M392 191L392 201"/>
+  <path class="axis" d="M494 191L494 201"/>
+  <path class="axis" d="M596 191L596 201"/>
+  <path class="axis" d="M698 191L698 201"/>
+  <text x="443" y="122" class="on-loop" text-anchor="middle">one judgement of the whole program</text>
+  <circle class="ink-fill" cx="341" cy="216" r="6"/>
+  <path class="wait" d="M341 216L698 216"/>
+  <text x="351" y="233" class="on-wait">waits 7 weeks for the next increment plan</text>
+  <text x="16" y="290" class="strong">LeSS</text>
+  <text x="16" y="308" class="note">no layer on top</text>
+  <path class="axis" d="M188 296L698 296"/>
+  <path class="loop" d="M190 290C209.6 255.4 268.4 255.4 288 290"/>
+  <polygon class="loop-head" points="288,290 287.5,282 281.4,285.4"/>
+  <path class="loop" d="M292 290C311.6 255.4 370.4 255.4 390 290"/>
+  <polygon class="loop-head" points="390,290 389.5,282 383.4,285.4"/>
+  <path class="loop" d="M394 290C413.6 255.4 472.4 255.4 492 290"/>
+  <polygon class="loop-head" points="492,290 491.5,282 485.4,285.4"/>
+  <path class="loop" d="M496 290C515.6 255.4 574.4 255.4 594 290"/>
+  <polygon class="loop-head" points="594,290 593.5,282 587.4,285.4"/>
+  <path class="loop" d="M598 290C617.6 255.4 676.4 255.4 696 290"/>
+  <polygon class="loop-head" points="696,290 695.5,282 689.4,285.4"/>
+  <path class="axis" d="M188 291L188 301"/>
+  <path class="axis" d="M290 291L290 301"/>
+  <path class="axis" d="M392 291L392 301"/>
+  <path class="axis" d="M494 291L494 301"/>
+  <path class="axis" d="M596 291L596 301"/>
+  <path class="axis" d="M698 291L698 301"/>
+  <text x="545" y="260" class="on-loop" text-anchor="middle">one Review for all teams</text>
+  <circle class="ink-fill" cx="341" cy="316" r="6"/>
+  <path class="wait" d="M341 316L392 316"/>
+  <text x="351" y="333" class="on-wait">waits 1 week for the next Sprint</text>
+  <text x="16" y="390" class="strong">Nexus</text>
+  <text x="16" y="408" class="note">an Integration Team</text>
+  <path class="axis" d="M188 396L698 396"/>
+  <path class="loop" d="M190 390C209.6 355.4 268.4 355.4 288 390"/>
+  <polygon class="loop-head" points="288,390 287.5,382 281.4,385.4"/>
+  <path class="loop" d="M292 390C311.6 355.4 370.4 355.4 390 390"/>
+  <polygon class="loop-head" points="390,390 389.5,382 383.4,385.4"/>
+  <path class="loop" d="M394 390C413.6 355.4 472.4 355.4 492 390"/>
+  <polygon class="loop-head" points="492,390 491.5,382 485.4,385.4"/>
+  <path class="loop" d="M496 390C515.6 355.4 574.4 355.4 594 390"/>
+  <polygon class="loop-head" points="594,390 593.5,382 587.4,385.4"/>
+  <path class="loop" d="M598 390C617.6 355.4 676.4 355.4 696 390"/>
+  <polygon class="loop-head" points="696,390 695.5,382 689.4,385.4"/>
+  <path class="axis" d="M188 391L188 401"/>
+  <path class="axis" d="M290 391L290 401"/>
+  <path class="axis" d="M392 391L392 401"/>
+  <path class="axis" d="M494 391L494 401"/>
+  <path class="axis" d="M596 391L596 401"/>
+  <path class="axis" d="M698 391L698 401"/>
+  <path class="measure" d="M193.1 399L193.1 404"/>
+  <path class="measure" d="M203.3 399L203.3 404"/>
+  <path class="measure" d="M213.5 399L213.5 404"/>
+  <path class="measure" d="M223.7 399L223.7 404"/>
+  <path class="measure" d="M233.9 399L233.9 404"/>
+  <path class="measure" d="M244.1 399L244.1 404"/>
+  <path class="measure" d="M254.3 399L254.3 404"/>
+  <path class="measure" d="M264.5 399L264.5 404"/>
+  <path class="measure" d="M274.7 399L274.7 404"/>
+  <path class="measure" d="M284.9 399L284.9 404"/>
+  <path class="measure" d="M295.1 399L295.1 404"/>
+  <path class="measure" d="M305.3 399L305.3 404"/>
+  <path class="measure" d="M315.5 399L315.5 404"/>
+  <path class="measure" d="M325.7 399L325.7 404"/>
+  <path class="measure" d="M335.9 399L335.9 404"/>
+  <path class="measure" d="M346.1 399L346.1 404"/>
+  <path class="measure" d="M356.3 399L356.3 404"/>
+  <path class="measure" d="M366.5 399L366.5 404"/>
+  <path class="measure" d="M376.7 399L376.7 404"/>
+  <path class="measure" d="M386.9 399L386.9 404"/>
+  <path class="measure" d="M397.1 399L397.1 404"/>
+  <path class="measure" d="M407.3 399L407.3 404"/>
+  <path class="measure" d="M417.5 399L417.5 404"/>
+  <path class="measure" d="M427.7 399L427.7 404"/>
+  <path class="measure" d="M437.9 399L437.9 404"/>
+  <path class="measure" d="M448.1 399L448.1 404"/>
+  <path class="measure" d="M458.3 399L458.3 404"/>
+  <path class="measure" d="M468.5 399L468.5 404"/>
+  <path class="measure" d="M478.7 399L478.7 404"/>
+  <path class="measure" d="M488.9 399L488.9 404"/>
+  <path class="measure" d="M499.1 399L499.1 404"/>
+  <path class="measure" d="M509.3 399L509.3 404"/>
+  <path class="measure" d="M519.5 399L519.5 404"/>
+  <path class="measure" d="M529.7 399L529.7 404"/>
+  <path class="measure" d="M539.9 399L539.9 404"/>
+  <path class="measure" d="M550.1 399L550.1 404"/>
+  <path class="measure" d="M560.3 399L560.3 404"/>
+  <path class="measure" d="M570.5 399L570.5 404"/>
+  <path class="measure" d="M580.7 399L580.7 404"/>
+  <path class="measure" d="M590.9 399L590.9 404"/>
+  <path class="measure" d="M601.1 399L601.1 404"/>
+  <path class="measure" d="M611.3 399L611.3 404"/>
+  <path class="measure" d="M621.5 399L621.5 404"/>
+  <path class="measure" d="M631.7 399L631.7 404"/>
+  <path class="measure" d="M641.9 399L641.9 404"/>
+  <path class="measure" d="M652.1 399L652.1 404"/>
+  <path class="measure" d="M662.3 399L662.3 404"/>
+  <path class="measure" d="M672.5 399L672.5 404"/>
+  <path class="measure" d="M682.7 399L682.7 404"/>
+  <path class="measure" d="M692.9 399L692.9 404"/>
+  <text x="545" y="360" class="on-loop" text-anchor="middle">one Nexus Sprint Review</text>
+  <circle class="ink-fill" cx="341" cy="416" r="6"/>
+  <path class="wait" d="M341 416L392 416"/>
+  <text x="351" y="433" class="on-wait">waits 1 week for the next Sprint</text>
+  <text x="16" y="490" class="strong">Scrum@Scale</text>
+  <text x="16" y="508" class="note">leadership cycles</text>
+  <path class="axis" d="M188 496L698 496"/>
+  <path class="loop" d="M190 490C209.6 455.4 268.4 455.4 288 490"/>
+  <polygon class="loop-head" points="288,490 287.5,482 281.4,485.4"/>
+  <path class="loop" d="M292 490C311.6 455.4 370.4 455.4 390 490"/>
+  <polygon class="loop-head" points="390,490 389.5,482 383.4,485.4"/>
+  <path class="loop" d="M394 490C413.6 455.4 472.4 455.4 492 490"/>
+  <polygon class="loop-head" points="492,490 491.5,482 485.4,485.4"/>
+  <path class="loop" d="M496 490C515.6 455.4 574.4 455.4 594 490"/>
+  <polygon class="loop-head" points="594,490 593.5,482 587.4,485.4"/>
+  <path class="loop" d="M598 490C617.6 455.4 676.4 455.4 696 490"/>
+  <polygon class="loop-head" points="696,490 695.5,482 689.4,485.4"/>
+  <path class="axis" d="M188 491L188 501"/>
+  <path class="axis" d="M290 491L290 501"/>
+  <path class="axis" d="M392 491L392 501"/>
+  <path class="axis" d="M494 491L494 501"/>
+  <path class="axis" d="M596 491L596 501"/>
+  <path class="axis" d="M698 491L698 501"/>
+  <path class="measure" d="M193.1 499L193.1 504"/>
+  <path class="measure" d="M203.3 499L203.3 504"/>
+  <path class="measure" d="M213.5 499L213.5 504"/>
+  <path class="measure" d="M223.7 499L223.7 504"/>
+  <path class="measure" d="M233.9 499L233.9 504"/>
+  <path class="measure" d="M244.1 499L244.1 504"/>
+  <path class="measure" d="M254.3 499L254.3 504"/>
+  <path class="measure" d="M264.5 499L264.5 504"/>
+  <path class="measure" d="M274.7 499L274.7 504"/>
+  <path class="measure" d="M284.9 499L284.9 504"/>
+  <path class="measure" d="M295.1 499L295.1 504"/>
+  <path class="measure" d="M305.3 499L305.3 504"/>
+  <path class="measure" d="M315.5 499L315.5 504"/>
+  <path class="measure" d="M325.7 499L325.7 504"/>
+  <path class="measure" d="M335.9 499L335.9 504"/>
+  <path class="measure" d="M346.1 499L346.1 504"/>
+  <path class="measure" d="M356.3 499L356.3 504"/>
+  <path class="measure" d="M366.5 499L366.5 504"/>
+  <path class="measure" d="M376.7 499L376.7 504"/>
+  <path class="measure" d="M386.9 499L386.9 504"/>
+  <path class="measure" d="M397.1 499L397.1 504"/>
+  <path class="measure" d="M407.3 499L407.3 504"/>
+  <path class="measure" d="M417.5 499L417.5 504"/>
+  <path class="measure" d="M427.7 499L427.7 504"/>
+  <path class="measure" d="M437.9 499L437.9 504"/>
+  <path class="measure" d="M448.1 499L448.1 504"/>
+  <path class="measure" d="M458.3 499L458.3 504"/>
+  <path class="measure" d="M468.5 499L468.5 504"/>
+  <path class="measure" d="M478.7 499L478.7 504"/>
+  <path class="measure" d="M488.9 499L488.9 504"/>
+  <path class="measure" d="M499.1 499L499.1 504"/>
+  <path class="measure" d="M509.3 499L509.3 504"/>
+  <path class="measure" d="M519.5 499L519.5 504"/>
+  <path class="measure" d="M529.7 499L529.7 504"/>
+  <path class="measure" d="M539.9 499L539.9 504"/>
+  <path class="measure" d="M550.1 499L550.1 504"/>
+  <path class="measure" d="M560.3 499L560.3 504"/>
+  <path class="measure" d="M570.5 499L570.5 504"/>
+  <path class="measure" d="M580.7 499L580.7 504"/>
+  <path class="measure" d="M590.9 499L590.9 504"/>
+  <path class="measure" d="M601.1 499L601.1 504"/>
+  <path class="measure" d="M611.3 499L611.3 504"/>
+  <path class="measure" d="M621.5 499L621.5 504"/>
+  <path class="measure" d="M631.7 499L631.7 504"/>
+  <path class="measure" d="M641.9 499L641.9 504"/>
+  <path class="measure" d="M652.1 499L652.1 504"/>
+  <path class="measure" d="M662.3 499L662.3 504"/>
+  <path class="measure" d="M672.5 499L672.5 504"/>
+  <path class="measure" d="M682.7 499L682.7 504"/>
+  <path class="measure" d="M692.9 499L692.9 504"/>
+  <text x="545" y="460" class="on-loop" text-anchor="middle">MetaScrum at least every Sprint</text>
+  <circle class="ink-fill" cx="341" cy="516" r="6"/>
+  <path class="wait" d="M341 516L392 516"/>
+  <text x="351" y="533" class="on-wait">waits 1 week for the next Sprint</text>
+  <path class="axis" d="M188 556L698 556"/>
+  <polygon class="axis-head" points="704,556 696.8,552.5 696.8,559.5"/>
+  <text x="704" y="573" class="note" text-anchor="end"></text>
+  <text x="188" y="573" class="note" text-anchor="middle">week 0</text>
+  <text x="290" y="573" class="note" text-anchor="middle">week 2</text>
+  <text x="392" y="573" class="note" text-anchor="middle">week 4</text>
+  <text x="494" y="573" class="note" text-anchor="middle">week 6</text>
+  <text x="596" y="573" class="note" text-anchor="middle">week 8</text>
+  <text x="698" y="573" class="note" text-anchor="end">week 10</text>
+</svg>

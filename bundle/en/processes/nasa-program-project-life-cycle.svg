@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>NASA space flight project life cycle: phases Pre-A to F between Key Decision Points, with the cost and schedule commitment made at KDP C after preliminary design</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="450"/>
+  <text x="20" y="24" class="strong">NASA commits to a cost and date after preliminary design, at KDP C.</text>
+  <text x="20" y="44" class="note">Schematic: widths are not durations. Bars are Key Decision Points (KDPs), dots are reviews.</text>
+  <text x="20" y="62" class="note">Cost marks: projects with a life-cycle cost over $250 million. Review names: human space flight.</text>
+  <path class="measure" d="M300 232H540M300 227V237M540 227V237"/>
+  <text x="420" y="225" class="note" text-anchor="middle">development cost, C and D</text>
+  <path class="wait" d="M200 150L200 214"/>
+  <path class="wait" d="M193 150L207 150"/>
+  <path class="wait" d="M193 214L207 214"/>
+  <text x="186" y="178" class="on-wait" text-anchor="end">KDP B: a range</text>
+  <text x="186" y="196" class="on-wait" text-anchor="end">of estimates</text>
+  <path class="done" d="M300 200L540 200"/>
+  <circle class="ink-fill" cx="300" cy="200" r="6"/>
+  <text x="312" y="193" class="on-done">committed baseline</text>
+  <path class="ghost" d="M300 164L540 164"/>
+  <text x="548" y="169" class="on-urgent">+15%: tell Congress</text>
+  <path class="urgent" d="M300 132L540 132"/>
+  <text x="548" y="113" class="on-urgent">+30%: breach,</text>
+  <text x="548" y="131" class="on-urgent">may need new</text>
+  <text x="548" y="149" class="on-urgent">authorization</text>
+  <text x="205" y="94" class="note" text-anchor="end">Formulation</text>
+  <text x="395" y="94" class="note">Implementation</text>
+  <rect class="period" x="24" y="262" width="82" height="50" rx="4"/>
+  <text x="65" y="283" class="strong" text-anchor="middle">Pre-A</text>
+  <text x="65" y="302" class="note" text-anchor="middle">concepts</text>
+  <rect class="period" x="114" y="262" width="82" height="50" rx="4"/>
+  <text x="155" y="283" class="strong" text-anchor="middle">A</text>
+  <text x="155" y="302" class="note" text-anchor="middle">technology</text>
+  <rect class="period" x="204" y="262" width="92" height="50" rx="4"/>
+  <text x="250" y="283" class="strong" text-anchor="middle">B</text>
+  <text x="250" y="302" class="note" text-anchor="middle">first design</text>
+  <rect class="period" x="304" y="262" width="112" height="50" rx="4"/>
+  <text x="360" y="283" class="strong" text-anchor="middle">C</text>
+  <text x="360" y="302" class="note" text-anchor="middle">design, build</text>
+  <rect class="period" x="424" y="262" width="112" height="50" rx="4"/>
+  <text x="466" y="283" class="strong" text-anchor="middle">D</text>
+  <text x="466" y="302" class="note" text-anchor="middle">test, launch</text>
+  <rect class="period" x="544" y="262" width="92" height="50" rx="4"/>
+  <text x="590" y="283" class="strong" text-anchor="middle">E</text>
+  <text x="590" y="302" class="note" text-anchor="middle">operate</text>
+  <rect class="period" x="644" y="262" width="52" height="50" rx="4"/>
+  <text x="670" y="283" class="strong" text-anchor="middle">F</text>
+  <text x="670" y="302" class="note" text-anchor="middle">close</text>
+  <rect class="ink-fill" x="297" y="80" width="6" height="240"/>
+  <text x="300" y="340" class="strong" text-anchor="middle">KDP C</text>
+  <rect class="ink-fill" x="107" y="250" width="6" height="70"/>
+  <text x="110" y="340" text-anchor="middle">KDP A</text>
+  <rect class="ink-fill" x="197" y="250" width="6" height="70"/>
+  <text x="200" y="340" text-anchor="middle">KDP B</text>
+  <rect class="ink-fill" x="417" y="250" width="6" height="70"/>
+  <text x="420" y="340" text-anchor="middle">KDP D</text>
+  <rect class="ink-fill" x="637" y="250" width="6" height="70"/>
+  <text x="640" y="340" text-anchor="middle">KDP F</text>
+  <rect class="ink-fill" x="515" y="250" width="6" height="70"/>
+  <text x="518" y="340" text-anchor="middle">KDP E</text>
+  <path class="done" d="M530 262L530 242"/>
+  <polygon class="done-fill" points="530,242 544,247 530,252"/>
+  <text x="548" y="250" class="on-done">launch</text>
+  <circle class="ink-fill" cx="92" cy="364" r="6"/>
+  <text x="92" y="388" class="note" text-anchor="middle">MCR</text>
+  <circle class="ink-fill" cx="138" cy="364" r="6"/>
+  <text x="138" y="388" class="note" text-anchor="middle">SRR</text>
+  <circle class="ink-fill" cx="174" cy="364" r="6"/>
+  <text x="174" y="406" class="note" text-anchor="middle">SDR</text>
+  <circle class="ink-fill" cx="278" cy="364" r="6"/>
+  <text x="278" y="388" class="note" text-anchor="middle">PDR</text>
+  <circle class="ink-fill" cx="362" cy="364" r="6"/>
+  <text x="362" y="388" class="note" text-anchor="middle">CDR</text>
+  <circle class="ink-fill" cx="398" cy="364" r="6"/>
+  <text x="398" y="406" class="note" text-anchor="middle">SIR</text>
+  <circle class="ink-fill" cx="452" cy="364" r="6"/>
+  <text x="452" y="388" class="note" text-anchor="middle">ORR</text>
+  <circle class="ink-fill" cx="484" cy="364" r="6"/>
+  <text x="484" y="406" class="note" text-anchor="middle">FRR</text>
+  <circle class="ink-fill" cx="602" cy="364" r="6"/>
+  <text x="602" y="388" class="note" text-anchor="middle">DR</text>
+  <circle class="ink-fill" cx="668" cy="364" r="6"/>
+  <text x="668" y="388" class="note" text-anchor="middle">DRR</text>
+  <path class="axis" d="M20 422L698 422"/>
+  <polygon class="axis-head" points="704,422 696.8,418.5 696.8,425.5"/>
+  <text x="704" y="439" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" data-pb-shows="time handoff gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Formal inspection as set out in NASA-STD-8739.9: six numbered stages passed between author, moderator and inspectors</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="470"/>
+  <text x="20" y="24" class="strong">The author hands the work over, and it returns as a list of defects to fix.</text>
+  <text x="20" y="44" class="note">Schematic. Stages and roles as written in NASA-STD-8739.9 (2013).</text>
+  <rect class="period" x="410" y="104" width="70" height="204" rx="4"/>
+  <text x="445" y="254" class="note" text-anchor="middle">about 2 h</text>
+  <text x="12" y="134">author</text>
+  <text x="12" y="214">moderator</text>
+  <text x="12" y="294">inspectors</text>
+  <path class="ghost" d="M96 130L704 130"/>
+  <path class="ghost" d="M96 210L704 210"/>
+  <path class="ghost" d="M96 290L704 290"/>
+  <path class="loop" d="M108 122C175.2 68.8 376.8 68.8 444 122"/>
+  <polygon class="loop-head" points="444,122 440.5,114.8 436.2,120.3"/>
+  <text x="468" y="76" class="on-loop">wait for the verdict</text>
+  <circle class="ink-fill" cx="108" cy="130" r="6"/>
+  <path class="measure" d="M112 138L154 202"/>
+  <polygon class="ink-fill" points="154,202 153,194.1 147.1,197.9"/>
+  <rect class="ink-fill" x="129" y="154" width="6" height="32"/>
+  <text x="122" y="175" class="note" text-anchor="end">entry check</text>
+  <circle class="ink-fill" cx="160" cy="210" r="6"/>
+  <path class="measure" d="M168 216L214 282"/>
+  <polygon class="ink-fill" points="214,282 212.7,274.1 207,278.1"/>
+  <circle class="ink-fill" cx="230" cy="130" r="6"/>
+  <circle class="ink-fill" cx="230" cy="210" r="6"/>
+  <circle class="ink-fill" cx="230" cy="290" r="6"/>
+  <rect class="card" x="296" y="266" width="30" height="18" rx="3"/>
+  <rect class="card" x="299" y="261" width="30" height="18" rx="3"/>
+  <rect class="card" x="302" y="256" width="30" height="18" rx="3"/>
+  <path class="measure" d="M344 276L388 218"/>
+  <polygon class="ink-fill" points="388,218 380.9,221.6 386.4,225.8"/>
+  <text x="354" y="234" class="note" text-anchor="end">defects, a</text>
+  <text x="354" y="250" class="note" text-anchor="end">day ahead</text>
+  <circle class="ink-fill" cx="445" cy="130" r="6"/>
+  <circle class="ink-fill" cx="445" cy="210" r="6"/>
+  <circle class="ink-fill" cx="445" cy="290" r="6"/>
+  <path class="measure" d="M456 202L506 138"/>
+  <polygon class="ink-fill" points="506,138 498.8,141.5 504.3,145.8"/>
+  <path class="work" d="M514 130L582 130"/>
+  <circle class="commit" cx="524" cy="130" r="4.5"/>
+  <circle class="commit" cx="548" cy="130" r="4.5"/>
+  <circle class="commit" cx="572" cy="130" r="4.5"/>
+  <path class="measure" d="M588 138L626 202"/>
+  <polygon class="ink-fill" points="626,202 625.3,194 619.3,197.6"/>
+  <circle class="ink-fill" cx="632" cy="210" r="6"/>
+  <rect class="ink-fill" x="653" y="192" width="6" height="36"/>
+  <text x="668" y="244" class="note" text-anchor="middle">exit</text>
+  <text x="160" y="322" text-anchor="middle">1 planning</text>
+  <text x="232" y="340" text-anchor="middle">2 overview (optional)</text>
+  <text x="318" y="322" text-anchor="middle">3 preparation</text>
+  <text x="445" y="340" text-anchor="middle">4 meeting</text>
+  <text x="548" y="322" text-anchor="middle">5 rework</text>
+  <text x="640" y="340" text-anchor="middle">6 follow-up</text>
+  <path class="loop back optional" d="M640 352C544 399.9 256 399.9 160 352"/>
+  <polygon class="loop-head back" points="160,352 164.9,358.3 168,352.1"/>
+  <text x="400" y="412" class="on-loop" text-anchor="middle">re-inspection, if the moderator decides</text>
+  <path class="axis" d="M96 440L698 440"/>
+  <polygon class="axis-head" points="704,440 696.8,436.5 696.8,443.5"/>
+  <text x="704" y="457" class="note" text-anchor="end">time</text>
+</svg>

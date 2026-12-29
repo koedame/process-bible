@@ -1,0 +1,7 @@
+id,activity,depends_on,optimistic,most_likely,pessimistic,expected,owner
+A,Agree the specification,,2,3,4,3.0,TODO
+B,Build against the new interface,A,3,5,10,5.5,TODO
+C,Build the screens,A,3,4,5,4.0,TODO
+D,Write the user guide,C,1,2,3,2.0,TODO
+E,Integrate and test,B;D,2,3,10,4.0,TODO
+F,Release,E,1,1,1,1.0,TODO

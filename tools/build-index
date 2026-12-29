@@ -1,0 +1,37 @@
+#!/usr/bin/env node
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { generated } from './lib/generate.js';
+import { loadBundle, readText } from './lib/load.js';
+
+const USAGE = `Usage: build-index [--catalog <file>] [<bundle dir>]
+
+Writes what is derived from the pages and from ./catalog.json (or --catalog): every index.md, the "## Sources"
+section of each page with x-pb-sources, the process lists on problem pages and the lists of candidates in
+guides/inclusion.md. The bundle directory defaults to ../bundle. check-bundle fails when these are out of date.`;
+
+const args = process.argv.slice(2);
+if (args.includes('--help')) {
+  console.log(USAGE);
+  process.exit(0);
+}
+let catalogFile = new URL('./catalog.json', import.meta.url);
+if (args[0] === '--catalog' && args[1]) catalogFile = args.splice(0, 2)[1];
+if (args.length > 1 || args[0]?.startsWith('-')) {
+  console.error(USAGE);
+  process.exit(2);
+}
+const bundleDir = resolve(args[0] ?? fileURLToPath(new URL('../bundle', import.meta.url)));
+const bundle = loadBundle(bundleDir);
+let written = 0;
+const listed = JSON.parse(readFileSync(catalogFile, 'utf8'));
+for (const [rel, content] of generated(bundle.pages, listed)) {
+  const path = join(bundle.root, rel);
+  if (existsSync(path) && readText(path) === content) continue;
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, content);
+  console.log(`wrote ${rel}`);
+  written += 1;
+}
+console.log(`${written} file${written === 1 ? '' : 's'} written`);

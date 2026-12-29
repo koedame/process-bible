@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" data-pb-shows="time wip-limit handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Site Reliability Engineering: operations work is capped at half of an SRE team's time, and the excess goes back to the developers</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="340"/>
+  <text x="20" y="24" class="strong">Operations work may not rise above half of the team's time.</text>
+  <text x="20" y="42" class="note">Schematic. The amounts of work are invented.</text>
+  <path class="card" d="M90 90H160V250H90Z"/>
+  <path class="on-work" d="M90 170H160V250H90Z"/>
+  <path class="card" d="M210 90H280V250H210Z"/>
+  <path class="on-work" d="M210 170H280V250H210Z"/>
+  <path class="card" d="M330 90H400V250H330Z"/>
+  <path class="on-work" d="M330 170H400V250H330Z"/>
+  <path class="card" d="M530 90H600V250H530Z"/>
+  <path class="on-work" d="M530 170H600V250H530Z"/>
+  <path class="urgent-fill" d="M330 144H400V170H330Z"/>
+  <path class="measure" d="M405 150L470 76"/>
+  <polygon class="ink-fill" points="470,76 462.6,79.1 467.9,83.7"/>
+  <text x="432" y="70" class="on-loop">excess goes back to product developers</text>
+  <path class="measure" d="M70 170h2M76 170h2M82 170h2M88 170h2M94 170h2M100 170h2M106 170h2M112 170h2M118 170h2M124 170h2M130 170h2M136 170h2M142 170h2M148 170h2M154 170h2M160 170h2M166 170h2M172 170h2M178 170h2M184 170h2M190 170h2M196 170h2M202 170h2M208 170h2M214 170h2M220 170h2M226 170h2M232 170h2M238 170h2M244 170h2M250 170h2M256 170h2M262 170h2M268 170h2M274 170h2M280 170h2M286 170h2M292 170h2M298 170h2M304 170h2M310 170h2M316 170h2M322 170h2M328 170h2M334 170h2M340 170h2M346 170h2M352 170h2M358 170h2M364 170h2M370 170h2M376 170h2M382 170h2M388 170h2M394 170h2M400 170h2M406 170h2M412 170h2M418 170h2M424 170h2M430 170h2M436 170h2M442 170h2M448 170h2M454 170h2M460 170h2M466 170h2M472 170h2M478 170h2M484 170h2M490 170h2M496 170h2M502 170h2M508 170h2M514 170h2M520 170h2M526 170h2M532 170h2M538 170h2M544 170h2M550 170h2M556 170h2M562 170h2M568 170h2M574 170h2M580 170h2M586 170h2M592 170h2M598 170h2M604 170h2M610 170h2M616 170h2M622 170h2M628 170h2M634 170h2"/>
+  <text x="644" y="174" class="note">half</text>
+  <text x="20" y="220" class="note">ops</text>
+  <text x="20" y="110" class="note">projects</text>
+  <text x="125" y="272" text-anchor="middle">period 1</text>
+  <text x="245" y="272" text-anchor="middle">period 2</text>
+  <text x="365" y="272" text-anchor="middle">period 3</text>
+  <text x="565" y="272" text-anchor="middle">period 4</text>
+  <path class="axis" d="M20 308L694 308"/>
+  <polygon class="axis-head" points="700,308 692.8,304.5 692.8,311.5"/>
+  <text x="700" y="325" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Sources from '../components/Sources.astro';
+import { catalog } from '../lib/catalog.js';
+import { pageData } from '../lib/jsonld.js';
+import { renderBody } from '../lib/render.js';
+import { ABOUT_PARTS } from '../lib/urls.js';
+
+const data = catalog();
+const description = 'What the catalog includes, how to read its evidence, what has changed, and how to report an error.';
+const parts = ABOUT_PARTS.map(([id, anchor]) => {
+  const guide = data.find('guides', id);
+  return { anchor, title: guide.title, ...renderBody(guide, data, { shift: 1, prefix: anchor }) };
+});
+---
+<Base title="About" description={description} path="/about/" jsonLd={pageData({ title: 'About', description, path: '/about/', trail: [] })}>
+  <Breadcrumb trail={[['Home', '/']]} />
+  <h1>About Process Bible</h1>
+  <p class="lede">{description}</p>
+  <ul class="jump">{parts.map((part) => <li><a href={`#${part.anchor}`}>{part.title}</a></li>)}</ul>
+  <div class="prose">
+    {parts.map((part) => (
+      <section aria-labelledby={part.anchor}>
+        <h2 id={part.anchor}>{part.title}</h2>
+        <Fragment set:html={part.html} />
+        <Sources cites={part.cites} level={3} id={`${part.anchor}-sources`} labelledby={`${part.anchor} ${part.anchor}-sources`} />
+      </section>
+    ))}
+    <p><a href="/about/index.md">This page as Markdown</a></p>
+  </div>
+</Base>

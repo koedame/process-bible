@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 476" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Continuous Delivery and Continuous Deployment given the same five changes: when each reaches users, and how many arrive together</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="476"/>
+  <text x="20" y="24" class="strong">Delivery can hold a tested change. Deployment sends it on at once.</text>
+  <text x="20" y="44" class="note">Schematic, invented days. Cross: fails the tests. Red: a defect the tests miss.</text>
+  <text x="20" y="86" class="strong">Continuous Delivery</text>
+  <text x="20" y="126">users</text>
+  <text x="20" y="178">passed tests</text>
+  <text x="20" y="226">commit</text>
+  <path class="axis" d="M150 122L694 122"/>
+  <path class="axis" d="M150 174L694 174"/>
+  <circle class="commit" cx="177.2" cy="222" r="4.5"/>
+  <path class="work" d="M177.2 222C197.6 222 197.6 174 218 174"/>
+  <circle class="merge" cx="218" cy="174" r="6"/>
+  <circle class="commit" cx="245.2" cy="222" r="4.5"/>
+  <path class="work" d="M245.2 222C265.6 222 265.6 174 286 174"/>
+  <circle class="merge" cx="286" cy="174" r="6"/>
+  <circle class="commit" cx="381.2" cy="222" r="4.5"/>
+  <path class="urgent" d="M381.2 222C401.6 222 401.6 174 422 174"/>
+  <circle class="merge" cx="422" cy="174" r="6"/>
+  <circle class="commit" cx="449.2" cy="222" r="4.5"/>
+  <path class="work" d="M449.2 222C469.6 222 469.6 174 490 174"/>
+  <circle class="merge" cx="490" cy="174" r="6"/>
+  <circle class="commit" cx="313.2" cy="222" r="4.5"/>
+  <path class="work" d="M313.2 222C333.6 222 333.6 198 354 198"/>
+  <path class="reject" d="M348 192L360 204M348 204L360 192"/>
+  <path class="work" d="M292 174L354 174"/>
+  <path class="work" d="M224 174L354 174"/>
+  <path class="work" d="M354 174L354 122"/>
+  <rect class="ink-fill" x="351" y="136" width="6" height="24"/>
+  <path class="done" d="M354 122L354 100"/>
+  <polygon class="done-fill" points="354,100 368,105 354,110"/>
+  <text x="374" y="112" class="on-done">2 changes</text>
+  <path class="work" d="M496 174L592 174"/>
+  <path class="urgent" d="M428 174L592 174"/>
+  <path class="urgent" d="M592 174L592 122"/>
+  <rect class="ink-fill" x="589" y="136" width="6" height="24"/>
+  <path class="done" d="M592 122L592 100"/>
+  <polygon class="done-fill" points="592,100 606,105 592,110"/>
+  <text x="612" y="112" class="on-done">2 changes</text>
+  <text x="342" y="152" class="note" text-anchor="end">a person releases</text>
+  <text x="578" y="140" class="on-urgent" text-anchor="end">day 6.5: two suspects</text>
+  <text x="578" y="164" class="on-wait" text-anchor="end">ready, waiting for release</text>
+  <text x="20" y="270" class="strong">Continuous Deployment</text>
+  <text x="20" y="310">users</text>
+  <text x="20" y="362">passed tests</text>
+  <text x="20" y="410">commit</text>
+  <path class="axis" d="M150 306L694 306"/>
+  <path class="axis" d="M150 358L694 358"/>
+  <circle class="commit" cx="177.2" cy="406" r="4.5"/>
+  <path class="work" d="M177.2 406C197.6 406 197.6 358 218 358"/>
+  <circle class="merge" cx="218" cy="358" r="6"/>
+  <circle class="commit" cx="245.2" cy="406" r="4.5"/>
+  <path class="work" d="M245.2 406C265.6 406 265.6 358 286 358"/>
+  <circle class="merge" cx="286" cy="358" r="6"/>
+  <circle class="commit" cx="381.2" cy="406" r="4.5"/>
+  <path class="urgent" d="M381.2 406C401.6 406 401.6 358 422 358"/>
+  <circle class="merge" cx="422" cy="358" r="6"/>
+  <circle class="commit" cx="449.2" cy="406" r="4.5"/>
+  <path class="work" d="M449.2 406C469.6 406 469.6 358 490 358"/>
+  <circle class="merge" cx="490" cy="358" r="6"/>
+  <circle class="commit" cx="313.2" cy="406" r="4.5"/>
+  <path class="work" d="M313.2 406C333.6 406 333.6 382 354 382"/>
+  <path class="reject" d="M348 376L360 388M348 388L360 376"/>
+  <path class="work" d="M218 352L218 306"/>
+  <path class="done" d="M218 306L218 284"/>
+  <polygon class="done-fill" points="218,284 232,289 218,294"/>
+  <path class="work" d="M286 352L286 306"/>
+  <path class="done" d="M286 306L286 284"/>
+  <polygon class="done-fill" points="286,284 300,289 286,294"/>
+  <path class="urgent" d="M422 352L422 306"/>
+  <path class="done" d="M422 306L422 284"/>
+  <polygon class="done-fill" points="422,284 436,289 422,294"/>
+  <path class="work" d="M490 352L490 306"/>
+  <path class="done" d="M490 306L490 284"/>
+  <polygon class="done-fill" points="490,284 504,289 490,294"/>
+  <text x="506" y="330" class="on-urgent">red, day 4: one suspect</text>
+  <path class="axis" d="M150 438L698 438"/>
+  <polygon class="axis-head" points="704,438 696.8,434.5 696.8,441.5"/>
+  <text x="704" y="455" class="note" text-anchor="end"></text>
+  <text x="218" y="456" class="note" text-anchor="middle">day 1</text>
+  <text x="286" y="456" class="note" text-anchor="middle">day 2</text>
+  <text x="354" y="456" class="note" text-anchor="middle">day 3</text>
+  <text x="422" y="456" class="note" text-anchor="middle">day 4</text>
+  <text x="490" y="456" class="note" text-anchor="middle">day 5</text>
+  <text x="558" y="456" class="note" text-anchor="middle">day 6</text>
+  <text x="626" y="456" class="note" text-anchor="middle">day 7</text>
+</svg>

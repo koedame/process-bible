@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 436" data-pb-shows="time divergence-convergence branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Big Picture EventStorming: separate accounts merge into one timeline, then an optional vote converges on one hot spot</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="436"/>
+  <text x="20" y="24" class="strong">Many partial accounts become one story, and a vote can show the main trouble spot.</text>
+  <text x="20" y="42" class="note">Schematic of the Big Picture format. A dot is a domain event; the counts are not targets.</text>
+  <text x="130" y="72" class="strong" text-anchor="middle">Chaotic exploration</text>
+  <text x="130" y="90" class="note" text-anchor="middle">everyone writes at once</text>
+  <text x="293" y="72" class="strong" text-anchor="middle">Timeline</text>
+  <text x="293" y="90" class="note" text-anchor="middle">put in order</text>
+  <text x="439" y="72" class="strong" text-anchor="middle">Walkthrough</text>
+  <text x="439" y="90" class="note" text-anchor="middle">one tells, others check</text>
+  <text x="614" y="72" class="strong" text-anchor="middle">Arrow voting</text>
+  <text x="614" y="90" class="note" text-anchor="middle">an optional step</text>
+  <path class="work" d="M48 126L232 126"/>
+  <path class="work" d="M232 126C293 126 293 222 354 222"/>
+  <circle class="commit" cx="60" cy="126" r="4.5"/>
+  <circle class="commit" cx="84" cy="126" r="4.5"/>
+  <circle class="commit" cx="108" cy="126" r="4.5"/>
+  <path class="work" d="M118 164L232 164"/>
+  <path class="work" d="M232 164C293 164 293 222 354 222"/>
+  <circle class="commit" cx="130" cy="164" r="4.5"/>
+  <circle class="commit" cx="154" cy="164" r="4.5"/>
+  <path class="work" d="M34 202L232 202"/>
+  <path class="work" d="M232 202C293 202 293 222 354 222"/>
+  <circle class="commit" cx="46" cy="202" r="4.5"/>
+  <circle class="commit" cx="70" cy="202" r="4.5"/>
+  <circle class="commit" cx="94" cy="202" r="4.5"/>
+  <circle class="commit" cx="118" cy="202" r="4.5"/>
+  <path class="work" d="M138 242L232 242"/>
+  <path class="work" d="M232 242C293 242 293 222 354 222"/>
+  <circle class="commit" cx="150" cy="242" r="4.5"/>
+  <circle class="commit" cx="174" cy="242" r="4.5"/>
+  <circle class="commit" cx="198" cy="242" r="4.5"/>
+  <path class="work" d="M60 280L232 280"/>
+  <path class="work" d="M232 280C293 280 293 222 354 222"/>
+  <circle class="commit" cx="72" cy="280" r="4.5"/>
+  <circle class="commit" cx="96" cy="280" r="4.5"/>
+  <path class="work" d="M108 318L232 318"/>
+  <path class="work" d="M232 318C293 318 293 222 354 222"/>
+  <circle class="commit" cx="120" cy="318" r="4.5"/>
+  <circle class="commit" cx="144" cy="318" r="4.5"/>
+  <circle class="commit" cx="168" cy="318" r="4.5"/>
+  <path class="work" d="M354 222L700 222"/>
+  <circle class="merge" cx="354" cy="222" r="6"/>
+  <circle class="commit" cx="372" cy="222" r="4.5"/>
+  <circle class="commit" cx="396" cy="222" r="4.5"/>
+  <circle class="commit" cx="420" cy="222" r="4.5"/>
+  <circle class="commit" cx="444" cy="222" r="4.5"/>
+  <circle class="commit" cx="468" cy="222" r="4.5"/>
+  <circle class="commit" cx="492" cy="222" r="4.5"/>
+  <circle class="commit" cx="516" cy="222" r="4.5"/>
+  <circle class="commit" cx="540" cy="222" r="4.5"/>
+  <circle class="commit" cx="564" cy="222" r="4.5"/>
+  <circle class="commit" cx="588" cy="222" r="4.5"/>
+  <circle class="commit" cx="612" cy="222" r="4.5"/>
+  <circle class="commit" cx="636" cy="222" r="4.5"/>
+  <circle class="commit" cx="660" cy="222" r="4.5"/>
+  <polygon class="urgent-fill" points="396,192 406,202 396,212 386,202"/>
+  <polygon class="urgent-fill" points="492,192 502,202 492,212 482,202"/>
+  <polygon class="urgent-fill" points="612,192 622,202 612,212 602,202"/>
+  <path class="measure" d="M546 274L612 234"/>
+  <polygon class="ink-fill" points="612,234 604,234.8 607.6,240.7"/>
+  <path class="measure" d="M566 282L612 234"/>
+  <polygon class="ink-fill" points="612,234 604.5,236.8 609.5,241.6"/>
+  <path class="measure" d="M588 286L612 234"/>
+  <polygon class="ink-fill" points="612,234 605.8,239.1 612.1,242"/>
+  <path class="measure" d="M612 286L612 234"/>
+  <polygon class="ink-fill" points="612,234 608.5,241.2 615.5,241.2"/>
+  <path class="measure" d="M470 280L492 234"/>
+  <polygon class="ink-fill" points="492,234 485.8,239 492,242"/>
+  <text x="696" y="168" class="on-urgent" text-anchor="end">hot spots: doubts and conflicts</text>
+  <text x="612" y="308" text-anchor="middle">likely the main blocker</text>
+  <path class="measure" d="M46 350H232M46 345V355M232 345V355"/>
+  <text x="139" y="370" class="note" text-anchor="middle">separate and incomplete</text>
+  <path class="measure" d="M354 350H700M354 345V355M700 345V355"/>
+  <text x="529" y="370" class="note" text-anchor="middle">one timeline everyone can correct</text>
+  <path class="axis" d="M20 402L698 402"/>
+  <polygon class="axis-head" points="704,402 696.8,398.5 696.8,405.5"/>
+  <text x="704" y="419" class="note" text-anchor="end">time in the workshop</text>
+</svg>

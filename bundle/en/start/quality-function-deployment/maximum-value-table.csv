@@ -1,0 +1,3 @@
+need_id,need,customer_words,priority,target,carried_by,test,owner,status
+N1,"Example: I know my order arrived","I call to ask if you got it",0.45,"Confirmation shown within 5 seconds",order service,"automated test of the confirmation time",TODO,open
+N2,"Example: I can fix a wrong address","I had to cancel and order again",0.30,"Address editable until dispatch",account page,"walkthrough with two customers",TODO,open

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Daily Scrum: the Sprint Goal stays while the plan for reaching it is inspected every working day and adapted as needed</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="392"/>
+  <text x="20" y="24" class="strong">The goal stays put; the plan is checked every working day and adapted as needed.</text>
+  <text x="20" y="44" class="note">Schematic. Part of one Sprint, one dot for each 15-minute Daily Scrum.</text>
+  <rect class="period" x="24" y="62" width="680" height="236" rx="4"/>
+  <path class="done" d="M40 104L688 104"/>
+  <text x="40" y="90" class="on-done">Sprint Goal: the same all Sprint</text>
+  <path class="loop" d="M40 221C55.2 167.8 100.8 167.8 116 221"/>
+  <polygon class="loop-head" points="116,221 117.4,213.1 110.7,215"/>
+  <path class="loop" d="M116 221C131.2 167.8 176.8 167.8 192 221"/>
+  <polygon class="loop-head" points="192,221 193.4,213.1 186.7,215"/>
+  <path class="loop" d="M192 221C207.2 167.8 252.8 167.8 268 221"/>
+  <polygon class="loop-head" points="268,221 269.4,213.1 262.7,215"/>
+  <path class="loop" d="M268 221C283.2 167.8 328.8 167.8 344 221"/>
+  <polygon class="loop-head" points="344,221 345.4,213.1 338.7,215"/>
+  <path class="loop" d="M344 221C359.2 167.8 404.8 167.8 420 221"/>
+  <polygon class="loop-head" points="420,221 421.4,213.1 414.7,215"/>
+  <path class="loop" d="M420 221C435.2 167.8 480.8 167.8 496 221"/>
+  <polygon class="loop-head" points="496,221 497.4,213.1 490.7,215"/>
+  <path class="loop" d="M496 221C511.2 167.8 556.8 167.8 572 221"/>
+  <polygon class="loop-head" points="572,221 573.4,213.1 566.7,215"/>
+  <path class="loop" d="M572 221C587.2 167.8 632.8 167.8 648 221"/>
+  <polygon class="loop-head" points="648,221 649.4,213.1 642.7,215"/>
+  <path class="work" d="M48 230L108 230"/>
+  <path class="work" d="M124 230L184 230"/>
+  <path class="work" d="M200 230L260 230"/>
+  <path class="work" d="M276 230L336 230"/>
+  <path class="work" d="M352 230L412 230"/>
+  <path class="work" d="M428 230L488 230"/>
+  <path class="work" d="M504 230L564 230"/>
+  <path class="work" d="M580 230L640 230"/>
+  <circle class="ink-fill" cx="40" cy="230" r="6"/>
+  <circle class="ink-fill" cx="116" cy="230" r="6"/>
+  <circle class="ink-fill" cx="192" cy="230" r="6"/>
+  <circle class="ink-fill" cx="268" cy="230" r="6"/>
+  <circle class="ink-fill" cx="344" cy="230" r="6"/>
+  <circle class="ink-fill" cx="420" cy="230" r="6"/>
+  <circle class="ink-fill" cx="496" cy="230" r="6"/>
+  <circle class="ink-fill" cx="572" cy="230" r="6"/>
+  <circle class="ink-fill" cx="648" cy="230" r="6"/>
+  <text x="40" y="152" class="on-loop">progress is inspected one day after it was planned</text>
+  <text x="78" y="254" class="note" text-anchor="middle">plan 1</text>
+  <text x="154" y="254" class="note" text-anchor="middle">plan 2</text>
+  <text x="230" y="254" class="note" text-anchor="middle">plan 3</text>
+  <text x="306" y="254" class="note" text-anchor="middle">plan 4</text>
+  <text x="382" y="254" class="note" text-anchor="middle">plan 5</text>
+  <text x="458" y="254" class="note" text-anchor="middle">plan 6</text>
+  <text x="534" y="254" class="note" text-anchor="middle">plan 7</text>
+  <text x="610" y="254" class="note" text-anchor="middle">plan 8</text>
+  <text x="40" y="278" class="note">each piece: the Sprint Backlog, adapted if needed; the team may also replan in between</text>
+  <path class="measure" d="M116 322H192M116 317V327M192 317V327"/>
+  <text x="202" y="326" class="note">1 working day</text>
+  <path class="axis" d="M20 362L698 362"/>
+  <polygon class="axis-head" points="704,362 696.8,358.5 696.8,365.5"/>
+  <text x="704" y="379" class="note" text-anchor="end">time</text>
+</svg>

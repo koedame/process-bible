@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" data-pb-shows="time gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Disciplined Agile delivery life cycle: three phases with milestone gates on one time axis</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="420"/>
+  <text x="20" y="24" class="strong">Each gate asks whether to go on, before the project ends.</text>
+  <text x="20" y="44" class="note">Schematic of one project. The bars are milestones; phase lengths are not to scale.</text>
+  <rect class="period" x="20" y="150" width="160" height="120" rx="4"/>
+  <text x="100" y="170" text-anchor="middle">Inception</text>
+  <rect class="period" x="184" y="150" width="376" height="120" rx="4"/>
+  <text x="372" y="170" text-anchor="middle">Construction</text>
+  <rect class="period" x="564" y="150" width="140" height="120" rx="4"/>
+  <text x="634" y="170" text-anchor="middle">Transition</text>
+  <path class="work" d="M20 250L704 250"/>
+  <rect class="ink-fill" x="177" y="228" width="6" height="44"/>
+  <text x="180" y="296" class="note" text-anchor="middle">stakeholder</text>
+  <text x="180" y="312" class="note" text-anchor="middle">consensus</text>
+  <rect class="ink-fill" x="257" y="228" width="6" height="44"/>
+  <text x="260" y="296" class="note" text-anchor="middle">proven</text>
+  <text x="260" y="312" class="note" text-anchor="middle">architecture</text>
+  <rect class="ink-fill" x="397" y="228" width="6" height="44"/>
+  <text x="400" y="296" class="note" text-anchor="middle">project</text>
+  <text x="400" y="312" class="note" text-anchor="middle">viability</text>
+  <rect class="ink-fill" x="557" y="228" width="6" height="44"/>
+  <text x="560" y="296" class="note" text-anchor="middle">sufficient</text>
+  <text x="560" y="312" class="note" text-anchor="middle">functionality</text>
+  <rect class="ink-fill" x="677" y="228" width="6" height="44"/>
+  <text x="680" y="296" class="note" text-anchor="middle">production</text>
+  <text x="680" y="312" class="note" text-anchor="middle">ready</text>
+  <circle class="ink-fill" cx="200" cy="250" r="6"/>
+  <path class="loop" d="M200 242C211 188.8 244 188.8 255 242"/>
+  <polygon class="loop-head" points="255,242 256.9,234.2 250.1,235.7"/>
+  <text x="194" y="192" class="on-loop strong">architecture shown with working code</text>
+  <path class="axis" d="M20 360L698 360"/>
+  <polygon class="axis-head" points="704,360 696.8,356.5 696.8,363.5"/>
+  <text x="704" y="377" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Test-Driven Development: a list of test cases worked off one short red, green, refactor cycle at a time</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="480"/>
+  <text x="20" y="24" class="strong">One test at a time: it fails, the code makes it pass, then the code is cleaned.</text>
+  <text x="20" y="44" class="note">Schematic. An arc is the wait until a test confirms the code.</text>
+  <text x="20" y="80" class="note">test list</text>
+  <rect class="card" x="130" y="90" width="34" height="16" rx="3"/>
+  <rect class="card" x="133" y="85" width="34" height="16" rx="3"/>
+  <rect class="card" x="136" y="80" width="34" height="16" rx="3"/>
+  <rect class="card" x="320" y="90" width="34" height="16" rx="3"/>
+  <rect class="card" x="323" y="85" width="34" height="16" rx="3"/>
+  <rect class="card" x="326" y="80" width="34" height="16" rx="3"/>
+  <rect class="card" x="510" y="90" width="34" height="16" rx="3"/>
+  <rect class="card" x="513" y="85" width="34" height="16" rx="3"/>
+  <text x="368" y="72" class="note">a case found on the way joins the list</text>
+  <text x="20" y="218">test first</text>
+  <path class="work" d="M110 214L690 214"/>
+  <path class="measure" d="M138 112L138 140"/>
+  <path class="loop" d="M138 202C153.2 143.5 198.8 143.5 214 202"/>
+  <polygon class="loop-head" points="214,202 215.6,194.2 208.8,195.9"/>
+  <polygon class="urgent-fill" points="138,206 146,214 138,222 130,214"/>
+  <polygon class="done-fill" points="207,207 221,207 221,221 207,221"/>
+  <circle class="commit" cx="270" cy="214" r="4.5"/>
+  <path class="measure" d="M328 112L328 140"/>
+  <path class="loop" d="M328 202C343.2 143.5 388.8 143.5 404 202"/>
+  <polygon class="loop-head" points="404,202 405.6,194.2 398.8,195.9"/>
+  <polygon class="urgent-fill" points="328,206 336,214 328,222 320,214"/>
+  <polygon class="done-fill" points="397,207 411,207 411,221 397,221"/>
+  <circle class="commit" cx="460" cy="214" r="4.5"/>
+  <path class="measure" d="M518 112L518 140"/>
+  <path class="loop" d="M518 202C533.2 143.5 578.8 143.5 594 202"/>
+  <polygon class="loop-head" points="594,202 595.6,194.2 588.8,195.9"/>
+  <polygon class="urgent-fill" points="518,206 526,214 518,222 510,214"/>
+  <polygon class="done-fill" points="587,207 601,207 601,221 587,221"/>
+  <circle class="commit" cx="650" cy="214" r="4.5"/>
+  <text x="138" y="242" class="on-urgent" text-anchor="middle">red</text>
+  <text x="214" y="242" class="on-done" text-anchor="middle">green</text>
+  <text x="270" y="242" text-anchor="middle">refactor</text>
+  <text x="20" y="300" class="strong">For comparison: test-last in equally short steps</text>
+  <text x="20" y="370">test last</text>
+  <path class="work" d="M110 366L690 366"/>
+  <circle class="ink-fill" cx="138" cy="366" r="6"/>
+  <path class="loop" d="M138 354C153.2 322.1 198.8 322.1 214 354"/>
+  <polygon class="loop-head" points="214,354 214,346 207.8,349"/>
+  <polygon class="done-fill" points="207,359 221,359 221,373 207,373"/>
+  <circle class="commit" cx="270" cy="366" r="4.5"/>
+  <circle class="ink-fill" cx="328" cy="366" r="6"/>
+  <path class="loop" d="M328 354C343.2 322.1 388.8 322.1 404 354"/>
+  <polygon class="loop-head" points="404,354 404,346 397.8,349"/>
+  <polygon class="done-fill" points="397,359 411,359 411,373 397,373"/>
+  <circle class="commit" cx="460" cy="366" r="4.5"/>
+  <circle class="ink-fill" cx="518" cy="366" r="6"/>
+  <path class="loop" d="M518 354C533.2 322.1 578.8 322.1 594 354"/>
+  <polygon class="loop-head" points="594,354 594,346 587.8,349"/>
+  <polygon class="done-fill" points="587,359 601,359 601,373 587,373"/>
+  <circle class="commit" cx="650" cy="366" r="4.5"/>
+  <text x="138" y="394" text-anchor="middle">code</text>
+  <text x="214" y="394" text-anchor="middle">test</text>
+  <text x="270" y="394" text-anchor="middle">refactor</text>
+  <text x="20" y="416" class="note">39 professionals, short tasks: small, even steps went with better results;</text>
+  <text x="20" y="434" class="note">order had no important influence.</text>
+  <path class="axis" d="M110 458L684 458"/>
+  <polygon class="axis-head" points="690,458 682.8,454.5 682.8,461.5"/>
+  <text x="690" y="475" class="note" text-anchor="end">time</text>
+</svg>

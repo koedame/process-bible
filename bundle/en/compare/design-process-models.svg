@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 724" data-pb-shows="time divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Double Diamond, design thinking and the Design Sprint: one piece of design work drawn three times, with where options widen, where the people affected come in, and which lengths the sources give</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="724"/>
+  <text x="20" y="24" class="strong">All three open and close twice. They differ in when users come in and in the clock.</text>
+  <text x="20" y="44" class="note">Schematic. Height is the range of options. Left to right is order of work, not a clock.</text>
+  <text x="205" y="66" class="note" text-anchor="middle">open up the</text>
+  <text x="205" y="82" class="note" text-anchor="middle">problem</text>
+  <text x="270" y="66" class="note" text-anchor="middle">settle</text>
+  <text x="270" y="82" class="note" text-anchor="middle">on one</text>
+  <text x="345" y="66" class="note" text-anchor="middle">open up</text>
+  <text x="345" y="82" class="note" text-anchor="middle">answers</text>
+  <text x="420" y="66" class="note" text-anchor="middle">choose</text>
+  <text x="420" y="82" class="note" text-anchor="middle"></text>
+  <text x="500" y="66" class="note" text-anchor="middle">make</text>
+  <text x="500" y="82" class="note" text-anchor="middle"></text>
+  <text x="590" y="66" class="note" text-anchor="middle">try</text>
+  <text x="590" y="82" class="note" text-anchor="middle"></text>
+  <text x="16" y="158" class="strong">Double</text>
+  <text x="16" y="176" class="strong">Diamond</text>
+  <text x="16" y="194" class="note">two diamonds</text>
+  <path class="work" d="M140 168C172.5 168 172.5 129 205 129"/>
+  <path class="work" d="M140 168C172.5 168 172.5 155 205 155"/>
+  <path class="work" d="M140 168C172.5 168 172.5 181 205 181"/>
+  <path class="work" d="M140 168C172.5 168 172.5 207 205 207"/>
+  <path class="work" d="M205 129C237.5 129 237.5 168 270 168"/>
+  <path class="work" d="M205 155C237.5 155 237.5 168 270 168"/>
+  <path class="work" d="M205 181C237.5 181 237.5 168 270 168"/>
+  <path class="work" d="M205 207C237.5 207 237.5 168 270 168"/>
+  <path class="work" d="M270 168C307.5 168 307.5 129 345 129"/>
+  <path class="work" d="M270 168C307.5 168 307.5 155 345 155"/>
+  <path class="work" d="M270 168C307.5 168 307.5 181 345 181"/>
+  <path class="work" d="M270 168C307.5 168 307.5 207 345 207"/>
+  <path class="work" d="M345 129C467.5 129 467.5 168 590 168"/>
+  <path class="work" d="M345 155C467.5 155 467.5 168 590 168"/>
+  <path class="work" d="M345 181C467.5 181 467.5 168 590 168"/>
+  <path class="work" d="M345 207C467.5 207 467.5 168 590 168"/>
+  <path class="loop back optional" d="M590 156C527.6 94.8 340.4 94.8 278 156"/>
+  <polygon class="loop-head back" points="278,156 285.6,153.4 280.7,148.5"/>
+  <text x="430" y="102" class="on-loop" text-anchor="middle">learning can reopen a diamond</text>
+  <circle class="ink-fill" cx="205" cy="168" r="6"/>
+  <text x="205" y="118" class="strong" text-anchor="middle">users</text>
+  <text x="205" y="228" class="note" text-anchor="middle">Discover</text>
+  <text x="270" y="228" class="note" text-anchor="middle">Define</text>
+  <text x="345" y="228" class="note" text-anchor="middle">Develop</text>
+  <text x="470" y="228" class="note" text-anchor="middle">Deliver: test small</text>
+  <text x="16" y="338" class="strong">Design</text>
+  <text x="16" y="356" class="strong">thinking</text>
+  <text x="16" y="374" class="note">five modes</text>
+  <path class="work" d="M140 348C172.5 348 172.5 309 205 309"/>
+  <path class="work" d="M140 348C172.5 348 172.5 335 205 335"/>
+  <path class="work" d="M140 348C172.5 348 172.5 361 205 361"/>
+  <path class="work" d="M140 348C172.5 348 172.5 387 205 387"/>
+  <path class="work" d="M205 309C237.5 309 237.5 348 270 348"/>
+  <path class="work" d="M205 335C237.5 335 237.5 348 270 348"/>
+  <path class="work" d="M205 361C237.5 361 237.5 348 270 348"/>
+  <path class="work" d="M205 387C237.5 387 237.5 348 270 348"/>
+  <path class="work" d="M270 348C307.5 348 307.5 309 345 309"/>
+  <path class="work" d="M270 348C307.5 348 307.5 335 345 335"/>
+  <path class="work" d="M270 348C307.5 348 307.5 361 345 361"/>
+  <path class="work" d="M270 348C307.5 348 307.5 387 345 387"/>
+  <path class="reject" d="M345.5 304.5L354.5 313.5M345.5 313.5L354.5 304.5"/>
+  <path class="reject" d="M345.5 382.5L354.5 391.5M345.5 391.5L354.5 382.5"/>
+  <path class="work" d="M345 335C382.5 335 382.5 335 420 335"/>
+  <path class="work" d="M420 335L560 335"/>
+  <path class="work" d="M560 335C575 335 575 348 590 348"/>
+  <path class="work" d="M345 361C382.5 361 382.5 361 420 361"/>
+  <path class="work" d="M420 361L560 361"/>
+  <path class="work" d="M560 361C575 361 575 348 590 348"/>
+  <path class="loop back optional" d="M590 326C527.6 264.8 340.4 264.8 278 326"/>
+  <polygon class="loop-head back" points="278,326 285.6,323.4 280.7,318.5"/>
+  <text x="430" y="272" class="on-loop" text-anchor="middle">testing can reframe the problem</text>
+  <circle class="ink-fill" cx="205" cy="348" r="6"/>
+  <text x="205" y="298" class="strong" text-anchor="middle">users</text>
+  <circle class="ink-fill" cx="590" cy="348" r="6"/>
+  <text x="602" y="353" class="strong">users</text>
+  <text x="205" y="408" class="note" text-anchor="middle">Empathize</text>
+  <text x="278" y="408" class="note" text-anchor="middle">Define</text>
+  <text x="345" y="408" class="note" text-anchor="middle">Ideate</text>
+  <text x="500" y="408" class="note" text-anchor="middle">Prototype</text>
+  <text x="590" y="408" class="note" text-anchor="middle">Test</text>
+  <text x="16" y="490" class="strong">Design</text>
+  <text x="16" y="508" class="strong">Sprint</text>
+  <text x="16" y="526" class="note">five days</text>
+  <path class="work" d="M140 500C172.5 500 172.5 473 205 473"/>
+  <path class="work" d="M140 500C172.5 500 172.5 491 205 491"/>
+  <path class="work" d="M140 500C172.5 500 172.5 509 205 509"/>
+  <path class="work" d="M140 500C172.5 500 172.5 527 205 527"/>
+  <path class="work" d="M205 473C237.5 473 237.5 500 270 500"/>
+  <path class="work" d="M205 491C237.5 491 237.5 500 270 500"/>
+  <path class="work" d="M205 509C237.5 509 237.5 500 270 500"/>
+  <path class="work" d="M205 527C237.5 527 237.5 500 270 500"/>
+  <path class="work" d="M270 500C307.5 500 307.5 461 345 461"/>
+  <path class="work" d="M270 500C307.5 500 307.5 487 345 487"/>
+  <path class="work" d="M270 500C307.5 500 307.5 513 345 513"/>
+  <path class="work" d="M270 500C307.5 500 307.5 539 345 539"/>
+  <path class="work" d="M345 461C382.5 461 382.5 500 420 500"/>
+  <path class="work" d="M345 487C382.5 487 382.5 500 420 500"/>
+  <path class="work" d="M345 513C382.5 513 382.5 500 420 500"/>
+  <path class="work" d="M345 539C382.5 539 382.5 500 420 500"/>
+  <rect class="ink-fill" x="417" y="476" width="6" height="48"/>
+  <path class="work" d="M420 500L590 500"/>
+  <circle class="ink-fill" cx="590" cy="500" r="6"/>
+  <text x="602" y="505" class="strong">users</text>
+  <text x="420" y="452" text-anchor="middle">the Decider</text>
+  <text x="205" y="560" class="note" text-anchor="middle">Monday</text>
+  <text x="345" y="560" class="note" text-anchor="middle">Tuesday</text>
+  <text x="426" y="560" class="note" text-anchor="middle">Wednesday</text>
+  <text x="506" y="560" class="note" text-anchor="middle">Thursday</text>
+  <text x="590" y="560" class="note" text-anchor="middle">Friday</text>
+  <text x="140" y="584" class="note">Before Monday: user research, which one course study says belongs there.</text>
+  <text x="20" y="624" class="strong">Lengths the sources give, on one scale</text>
+  <rect class="period" x="140" y="636" width="45" height="20" rx="4"/>
+  <text x="193" y="651">Design Sprint: one week</text>
+  <text x="477.5" y="668" class="note" text-anchor="middle">one double-diamond form of design thinking</text>
+  <path class="measure" d="M275 678H680M275 673V683M680 673V683"/>
+  <text x="680" y="651" class="note" text-anchor="end">Double Diamond, d.school modes: none</text>
+  <path class="axis" d="M140 692L698 692"/>
+  <polygon class="axis-head" points="704,692 696.8,688.5 696.8,695.5"/>
+  <text x="704" y="709" class="note" text-anchor="end"></text>
+  <text x="140" y="710" class="note" text-anchor="middle">0</text>
+  <text x="275" y="710" class="note" text-anchor="middle">3 weeks</text>
+  <text x="410" y="710" class="note" text-anchor="middle">6 weeks</text>
+  <text x="545" y="710" class="note" text-anchor="middle">9 weeks</text>
+  <text x="680" y="710" class="note" text-anchor="end">12 weeks</text>
+</svg>

@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import Sources from '../../components/Sources.astro';
+import { asList, catalog } from '../../lib/catalog.js';
+import { pageData } from '../../lib/jsonld.js';
+import { renderPage } from '../../lib/render.js';
+import { PROBLEM_GROUPS } from '../../../../tools/lib/schema.js';
+
+export function getStaticPaths() {
+  return catalog().sections.problems.map((page) => ({ params: { id: page.id } }));
+}
+
+const data = catalog();
+const page = data.find('problems', Astro.params.id);
+const group = page.data['x-pb-group'];
+const path = `/problems/${page.id}/`;
+const trail = [['Problems', '/problems/'], [PROBLEM_GROUPS[group], `/problems/#${group}`]];
+const { intro, sections, cites } = renderPage(page, data);
+const symptoms = asList(page.data['x-pb-symptoms']);
+---
+<Base title={page.title} description={page.description} path={path} jsonLd={pageData({ title: page.title, description: page.description, path, trail })}>
+  <Breadcrumb trail={trail} />
+  <h1>{page.title}</h1>
+  <p class="lede">{page.description}</p>
+  <div class="prose">
+    <section aria-labelledby="symptoms">
+      <h2 id="symptoms">You may be here if</h2>
+      <ul>{symptoms.map((symptom) => <li>{symptom}</li>)}</ul>
+    </section>
+    <Fragment set:html={intro} />
+    {sections.map((section) => (
+      <section aria-labelledby={section.id}>
+        <h2 id={section.id}>{section.title}</h2>
+        <Fragment set:html={section.html} />
+      </section>
+    ))}
+    {sections.length === 0 && <p>No process in the catalog is listed for this problem yet.</p>}
+    {sections.length > 0 && <p><a href={`/choose/?problem=${page.id}`}>Narrow these by what your work is like</a></p>}
+    <Sources cites={cites} />
+    <p><a href={`/problems/${page.id}.md`}>This page as Markdown</a></p>
+  </div>
+</Base>

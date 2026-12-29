@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 368" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Three program strategies in MIL-STD-498, appendix G: grand design, incremental and evolutionary, on one time axis</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="368"/>
+  <text x="20" y="24" class="strong">The strategy decides how much is defined first and when software reaches the field.</text>
+  <text x="20" y="44" class="note">Schematic. Three builds are an example. The acquirer selects the strategy; developers may propose one.</text>
+  <text x="20" y="90" class="strong">Grand design</text>
+  <text x="20" y="108" class="note">once through</text>
+  <path class="work" d="M180 118L660 118"/>
+  <circle class="commit" cx="180" cy="118" r="4.5"/>
+  <rect class="period" x="180" y="68" width="480" height="40" rx="4"/>
+  <text x="420" y="93" text-anchor="middle">define all, design, build, test</text>
+  <path class="done" d="M660 118L660 88"/>
+  <polygon class="done-fill" points="660,88 674,93 660,98"/>
+  <text x="20" y="170" class="strong">Incremental</text>
+  <text x="20" y="188" class="note">all defined first</text>
+  <path class="work" d="M180 198L660 198"/>
+  <circle class="commit" cx="180" cy="198" r="4.5"/>
+  <rect class="period" x="180" y="148" width="84" height="40" rx="4"/>
+  <text x="222" y="173" text-anchor="middle">define all</text>
+  <rect class="period" x="272" y="148" width="122" height="40" rx="4"/>
+  <text x="333" y="173" text-anchor="middle">build 1</text>
+  <rect class="period" x="402" y="148" width="122" height="40" rx="4"/>
+  <text x="463" y="173" text-anchor="middle">build 2</text>
+  <rect class="period" x="532" y="148" width="122" height="40" rx="4"/>
+  <text x="593" y="173" text-anchor="middle">build 3</text>
+  <path class="ghost" d="M394 198L394 168"/>
+  <polygon class="ghost" points="394,168 408,173 394,178"/>
+  <path class="ghost" d="M524 198L524 168"/>
+  <polygon class="ghost" points="524,168 538,173 524,178"/>
+  <path class="done" d="M660 198L660 168"/>
+  <polygon class="done-fill" points="660,168 674,173 660,178"/>
+  <text x="20" y="250" class="strong">Evolutionary</text>
+  <text x="20" y="268" class="note">defined in part first</text>
+  <path class="work" d="M180 278L660 278"/>
+  <circle class="commit" cx="180" cy="278" r="4.5"/>
+  <rect class="period" x="180" y="228" width="84" height="40" rx="4"/>
+  <text x="222" y="253" text-anchor="middle">define part</text>
+  <rect class="period" x="272" y="228" width="122" height="40" rx="4"/>
+  <text x="333" y="253" text-anchor="middle">build 1</text>
+  <rect class="period" x="402" y="228" width="122" height="40" rx="4"/>
+  <text x="463" y="253" text-anchor="middle">refine, build 2</text>
+  <rect class="period" x="532" y="228" width="122" height="40" rx="4"/>
+  <text x="593" y="253" text-anchor="middle">refine, build 3</text>
+  <path class="done" d="M394 278L394 248"/>
+  <polygon class="done-fill" points="394,248 408,253 394,258"/>
+  <path class="done" d="M524 278L524 248"/>
+  <polygon class="done-fill" points="524,248 538,253 524,258"/>
+  <path class="done" d="M660 278L660 248"/>
+  <polygon class="done-fill" points="660,248 674,253 660,258"/>
+  <text x="180" y="312" class="note">flag: software reaches the field. Dashed: an interim release that may happen.</text>
+  <path class="axis" d="M20 344L698 344"/>
+  <polygon class="axis-head" points="704,344 696.8,340.5 696.8,347.5"/>
+  <text x="704" y="361" class="note" text-anchor="end">time</text>
+</svg>

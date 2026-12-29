@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-pb-shows="time handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>A command typed in a shared chat room, run by a bot on operational systems, with the command and its result visible to the whole team</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="400"/>
+  <text x="20" y="24" class="strong">The command and its result land where teammates can see them.</text>
+  <text x="20" y="42" class="note">Schematic, not to scale. Positions show order, not measured durations.</text>
+  <text x="20" y="104">Teammates</text>
+  <path class="ghost" d="M150 100L696 100"/>
+  <text x="20" y="192">Chat room</text>
+  <path class="ghost" d="M150 188L696 188"/>
+  <text x="20" y="280">Bot</text>
+  <path class="ghost" d="M150 276L696 276"/>
+  <text x="20" y="334">Systems</text>
+  <path class="ghost" d="M150 330L696 330"/>
+  <path class="work" d="M150 188L660 188"/>
+  <path class="measure" d="M196 106L208 180"/>
+  <polygon class="ink-fill" points="208,180 210.3,172.3 203.4,173.4"/>
+  <circle class="ink-fill" cx="208" cy="188" r="6"/>
+  <text x="262" y="90" class="note" text-anchor="middle">one types a command</text>
+  <path class="measure" d="M214 196L262 270"/>
+  <polygon class="ink-fill" points="262,270 261,262.1 255.2,265.9"/>
+  <circle class="ink-fill" cx="266" cy="276" r="6"/>
+  <path class="work" d="M266 276L420 276"/>
+  <path class="measure" d="M284 282L302 322"/>
+  <polygon class="ink-fill" points="302,322 302.2,314 295.9,316.9"/>
+  <path class="measure" d="M380 324L400 284"/>
+  <polygon class="ink-fill" points="400,284 393.7,288.9 399.9,292"/>
+  <text x="340" y="353" class="note" text-anchor="middle">runs the codified task</text>
+  <path class="measure" d="M420 270L470 196"/>
+  <polygon class="ink-fill" points="470,196 463.1,200 468.9,203.9"/>
+  <circle class="ink-fill" cx="474" cy="188" r="6"/>
+  <text x="530" y="210" class="note" text-anchor="middle">result posted</text>
+  <path class="measure" d="M478 180L488 108"/>
+  <polygon class="ink-fill" points="488,108 483.6,114.7 490.5,115.6"/>
+  <path class="measure" d="M490 180L560 108"/>
+  <polygon class="ink-fill" points="560,108 552.5,110.7 557.5,115.6"/>
+  <text x="490" y="90" class="note" text-anchor="middle">others see both and join in</text>
+  <path class="axis" d="M150 372L690 372"/>
+  <polygon class="axis-head" points="696,372 688.8,368.5 688.8,375.5"/>
+  <text x="696" y="389" class="note" text-anchor="end">time</text>
+</svg>

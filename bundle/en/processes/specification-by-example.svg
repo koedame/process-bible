@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" data-pb-shows="time divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Specification by Example: a goal narrows to a few key examples, which live on as documentation through later changes</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="310"/>
+  <text x="20" y="24" class="strong">Many examples become a few, kept and checked for as long as the software changes.</text>
+  <text x="20" y="44" class="note">Schematic. The thick line is the living documentation.</text>
+  <text x="20" y="76" class="note">specifying collaboratively</text>
+  <path class="measure" d="M20 88H314M20 83V93M314 83V93"/>
+  <text x="374" y="76" class="note">kept, validated often, evolved</text>
+  <path class="measure" d="M374 88H690M374 83V93M690 83V93"/>
+  <rect class="card" x="20" y="153" width="34" height="22" rx="3"/>
+  <text x="37" y="222" text-anchor="middle">goal</text>
+  <path class="measure" d="M62 164L84 164"/>
+  <polygon class="ink-fill" points="90,164 82.8,160.5 82.8,167.5"/>
+  <rect class="card" x="98" y="157" width="30" height="20" rx="3"/>
+  <rect class="card" x="101" y="152" width="30" height="20" rx="3"/>
+  <text x="115" y="222" text-anchor="middle">scope</text>
+  <path class="measure" d="M138 164L156 164"/>
+  <polygon class="ink-fill" points="162,164 154.8,160.5 154.8,167.5"/>
+  <rect class="card" x="170" y="129" width="12" height="12" rx="3"/>
+  <rect class="card" x="170" y="147" width="12" height="12" rx="3"/>
+  <rect class="card" x="170" y="165" width="12" height="12" rx="3"/>
+  <rect class="card" x="170" y="183" width="12" height="12" rx="3"/>
+  <rect class="card" x="187" y="129" width="12" height="12" rx="3"/>
+  <rect class="card" x="187" y="147" width="12" height="12" rx="3"/>
+  <rect class="card" x="187" y="165" width="12" height="12" rx="3"/>
+  <rect class="card" x="187" y="183" width="12" height="12" rx="3"/>
+  <rect class="card" x="204" y="129" width="12" height="12" rx="3"/>
+  <rect class="card" x="204" y="147" width="12" height="12" rx="3"/>
+  <rect class="card" x="204" y="165" width="12" height="12" rx="3"/>
+  <rect class="card" x="204" y="183" width="12" height="12" rx="3"/>
+  <rect class="card" x="221" y="129" width="12" height="12" rx="3"/>
+  <rect class="card" x="221" y="147" width="12" height="12" rx="3"/>
+  <rect class="card" x="221" y="165" width="12" height="12" rx="3"/>
+  <rect class="card" x="221" y="183" width="12" height="12" rx="3"/>
+  <text x="202" y="222" text-anchor="middle">examples</text>
+  <path class="measure" d="M240 164L258 164"/>
+  <polygon class="ink-fill" points="264,164 256.8,160.5 256.8,167.5"/>
+  <rect class="card" x="272" y="159" width="34" height="18" rx="3"/>
+  <rect class="card" x="275" y="154" width="34" height="18" rx="3"/>
+  <rect class="card" x="278" y="149" width="34" height="18" rx="3"/>
+  <text x="292" y="222" text-anchor="middle">key examples</text>
+  <path class="measure" d="M318 164L362 164"/>
+  <polygon class="ink-fill" points="368,164 360.8,160.5 360.8,167.5"/>
+  <text x="343" y="152" class="note" text-anchor="middle">automate</text>
+  <path class="done" d="M374 164L690 164"/>
+  <polygon class="commit" points="384,155 388,155 388,161 384,161"/>
+  <polygon class="commit" points="408,155 412,155 412,161 408,161"/>
+  <polygon class="commit" points="432,155 436,155 436,161 432,161"/>
+  <polygon class="commit" points="456,155 460,155 460,161 456,161"/>
+  <polygon class="commit" points="480,155 484,155 484,161 480,161"/>
+  <polygon class="commit" points="504,155 508,155 508,161 504,161"/>
+  <polygon class="commit" points="528,155 532,155 532,161 528,161"/>
+  <polygon class="commit" points="552,155 556,155 556,161 552,161"/>
+  <polygon class="commit" points="576,155 580,155 580,161 576,161"/>
+  <polygon class="commit" points="600,155 604,155 604,161 600,161"/>
+  <polygon class="commit" points="624,155 628,155 628,161 624,161"/>
+  <polygon class="commit" points="648,155 652,155 652,161 648,161"/>
+  <polygon class="commit" points="672,155 676,155 676,161 672,161"/>
+  <text x="532" y="142" class="note" text-anchor="middle">each mark: validated again</text>
+  <circle class="ink-fill" cx="454" cy="216" r="6"/>
+  <path class="measure" d="M454 208L454 171"/>
+  <polygon class="ink-fill" points="454,171 450.5,178.2 457.5,178.2"/>
+  <text x="454" y="240" class="note" text-anchor="middle">change</text>
+  <circle class="ink-fill" cx="546" cy="216" r="6"/>
+  <path class="measure" d="M546 208L546 171"/>
+  <polygon class="ink-fill" points="546,171 542.5,178.2 549.5,178.2"/>
+  <text x="546" y="240" class="note" text-anchor="middle">change</text>
+  <circle class="ink-fill" cx="638" cy="216" r="6"/>
+  <path class="measure" d="M638 208L638 171"/>
+  <polygon class="ink-fill" points="638,171 634.5,178.2 641.5,178.2"/>
+  <text x="638" y="240" class="note" text-anchor="middle">change</text>
+  <path class="axis" d="M20 284L684 284"/>
+  <polygon class="axis-head" points="690,284 682.8,280.5 682.8,287.5"/>
+  <text x="690" y="301" class="note" text-anchor="end">time</text>
+</svg>

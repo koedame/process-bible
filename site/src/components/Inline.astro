@@ -1,0 +1,8 @@
+---
+const { value } = Astro.props;
+const parts = [value].flat(Infinity);
+---
+{parts.map((part, i) => {
+  const comma = i && typeof part !== 'string' && typeof parts[i - 1] !== 'string' ? ', ' : '';
+  return typeof part === 'string' ? part : <>{comma}<a href={part.href}>{part.text}</a></>;
+})}

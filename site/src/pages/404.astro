@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Page not found" description="There is no page at this address." path="/404/" markdown={false} noindex>
+  <h1>Page not found</h1>
+  <p>There is no page at this address. The catalog may not cover what you are looking for yet.</p>
+  <p><button type="button" data-search-open hidden>Search the catalog</button></p>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/processes/">All processes</a></li>
+    <li><a href="/problems/">All problems</a></li>
+  </ul>
+</Base>

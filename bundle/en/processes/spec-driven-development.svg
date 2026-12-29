@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Spec-driven development: a gate after each written stage, then tasks implemented and checked</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="380"/>
+  <text x="20" y="24" class="strong">Nothing moves past a bar until a person has checked it.</text>
+  <text x="20" y="44" class="note">Schematic. Lengths are not measured. A dashed arc goes back to fix a stage.</text>
+  <path class="work" d="M70 220L696 220"/>
+  <circle class="commit" cx="70" cy="220" r="4.5"/>
+  <text x="70" y="186" class="strong" text-anchor="middle">specify</text>
+  <text x="70" y="204" class="note" text-anchor="middle">what and why</text>
+  <rect class="ink-fill" x="127" y="198" width="6" height="44"/>
+  <circle class="commit" cx="200" cy="220" r="4.5"/>
+  <text x="200" y="186" class="strong" text-anchor="middle">plan</text>
+  <text x="200" y="204" class="note" text-anchor="middle">technical choices</text>
+  <rect class="ink-fill" x="257" y="198" width="6" height="44"/>
+  <circle class="commit" cx="330" cy="220" r="4.5"/>
+  <text x="330" y="186" class="strong" text-anchor="middle">tasks</text>
+  <text x="330" y="204" class="note" text-anchor="middle">small pieces</text>
+  <rect class="ink-fill" x="387" y="198" width="6" height="44"/>
+  <path class="loop back optional" d="M130 246C118.8 285.9 85.2 285.9 74 246"/>
+  <polygon class="loop-head back" points="74,246 72.6,253.9 79.3,252"/>
+  <path class="loop back optional" d="M260 246C248.8 285.9 215.2 285.9 204 246"/>
+  <polygon class="loop-head back" points="204,246 202.6,253.9 209.3,252"/>
+  <circle class="commit" cx="440" cy="220" r="4.5"/>
+  <rect class="ink-fill" x="467" y="198" width="6" height="44"/>
+  <text x="440" y="246" class="note" text-anchor="middle">task 1</text>
+  <circle class="commit" cx="530" cy="220" r="4.5"/>
+  <rect class="ink-fill" x="557" y="198" width="6" height="44"/>
+  <text x="530" y="246" class="note" text-anchor="middle">task 2</text>
+  <circle class="commit" cx="620" cy="220" r="4.5"/>
+  <rect class="ink-fill" x="647" y="198" width="6" height="44"/>
+  <text x="620" y="246" class="note" text-anchor="middle">task 3</text>
+  <text x="530" y="162" class="strong" text-anchor="middle">implement and check</text>
+  <text x="530" y="180" class="note" text-anchor="middle">each change reviewed</text>
+  <text x="20" y="320" class="note">The specification stays beside the code; someone has to keep the two in step.</text>
+  <path class="axis" d="M20 350L698 350"/>
+  <polygon class="axis-head" points="704,350 696.8,346.5 696.8,353.5"/>
+  <text x="704" y="367" class="note" text-anchor="end">time</text>
+</svg>

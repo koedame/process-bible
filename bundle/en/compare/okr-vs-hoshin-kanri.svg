@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" data-pb-shows="time feedback-delay handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>OKR and Hoshin Kanri over the same year: OKR grades each quarter, Hoshin Kanri agrees plans both ways before the year, reviews monthly and reviews the year at its end</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="540"/>
+  <text x="20" y="24" class="strong">The same year. OKR grades a goal after a quarter; Hoshin Kanri judges it after a year.</text>
+  <text x="20" y="44" class="note">Schematic, with a quarter as the OKR cycle. An arc runs from setting a goal to judging it.</text>
+  <text x="20" y="84" class="strong">OKR</text>
+  <text x="20" y="180" class="note">organization</text>
+  <text x="20" y="229" class="note">team</text>
+  <path class="axis" d="M108 176L160 176"/>
+  <path class="axis" d="M108 224L176 224"/>
+  <path class="measure" d="M134 218L134 182"/>
+  <polygon class="ink-fill" points="134,182 130.5,189.2 137.5,189.2"/>
+  <text x="20" y="254" class="note">publish, and connect</text>
+  <text x="20" y="271" class="note">to an objective above</text>
+  <path class="work" d="M176 224L680 224"/>
+  <path class="loop" d="M176 216C276.8 53.7 579.2 53.7 680 216"/>
+  <polygon class="loop-head" points="680,216 679.2,208 673.2,211.7"/>
+  <text x="428" y="84" class="on-loop" text-anchor="middle">Google also sets annual objectives</text>
+  <path class="loop" d="M176 216C201.2 146.8 276.8 146.8 302 216"/>
+  <polygon class="loop-head" points="302,216 302.8,208 296.3,210.4"/>
+  <path class="loop" d="M302 216C327.2 146.8 402.8 146.8 428 216"/>
+  <polygon class="loop-head" points="428,216 428.8,208 422.3,210.4"/>
+  <path class="loop" d="M428 216C453.2 146.8 528.8 146.8 554 216"/>
+  <polygon class="loop-head" points="554,216 554.8,208 548.3,210.4"/>
+  <path class="loop" d="M554 216C579.2 146.8 654.8 146.8 680 216"/>
+  <polygon class="loop-head" points="680,216 680.8,208 674.3,210.4"/>
+  <text x="302" y="254" class="on-loop" text-anchor="middle">grade</text>
+  <text x="428" y="254" class="on-loop" text-anchor="middle">grade</text>
+  <text x="554" y="254" class="on-loop" text-anchor="middle">grade</text>
+  <text x="680" y="254" class="on-loop" text-anchor="end">grade</text>
+  <circle class="ink-fill" cx="176" cy="224" r="6"/>
+  <circle class="ink-fill" cx="302" cy="224" r="6"/>
+  <circle class="ink-fill" cx="428" cy="224" r="6"/>
+  <circle class="ink-fill" cx="554" cy="224" r="6"/>
+  <circle class="ink-fill" cx="680" cy="224" r="6"/>
+  <text x="239" y="254" class="note" text-anchor="middle">check-ins</text>
+  <circle class="ink-fill" cx="218" cy="224" r="6"/>
+  <circle class="ink-fill" cx="260" cy="224" r="6"/>
+  <text x="20" y="308" class="strong">Hoshin Kanri</text>
+  <text x="20" y="404" class="note">organization</text>
+  <text x="20" y="453" class="note">team</text>
+  <path class="axis" d="M108 400L160 400"/>
+  <path class="axis" d="M108 448L176 448"/>
+  <path class="measure" d="M118 406L118 442"/>
+  <polygon class="ink-fill" points="118,442 121.5,434.8 114.5,434.8"/>
+  <path class="measure" d="M134 442L134 406"/>
+  <polygon class="ink-fill" points="134,406 130.5,413.2 137.5,413.2"/>
+  <path class="measure" d="M150 406L150 442"/>
+  <polygon class="ink-fill" points="150,442 153.5,434.8 146.5,434.8"/>
+  <text x="20" y="478" class="note">catchball: plans go</text>
+  <text x="20" y="495" class="note">down and back up</text>
+  <path class="work" d="M176 448L680 448"/>
+  <path class="loop" d="M176 440C276.8 291 579.2 291 680 440"/>
+  <polygon class="loop-head" points="680,440 678.8,432.1 673.1,436"/>
+  <text x="428" y="310" class="on-loop" text-anchor="middle">annual review: what was learned picks next year’s objectives</text>
+  <path class="loop" d="M176 440C184.4 413.4 209.6 413.4 218 440"/>
+  <polygon class="loop-head" points="218,440 219.1,432.1 212.5,434.2"/>
+  <path class="loop" d="M218 440C226.4 413.4 251.6 413.4 260 440"/>
+  <polygon class="loop-head" points="260,440 261.1,432.1 254.5,434.2"/>
+  <path class="loop" d="M260 440C268.4 413.4 293.6 413.4 302 440"/>
+  <polygon class="loop-head" points="302,440 303.1,432.1 296.5,434.2"/>
+  <path class="loop" d="M302 440C310.4 413.4 335.6 413.4 344 440"/>
+  <polygon class="loop-head" points="344,440 345.1,432.1 338.5,434.2"/>
+  <path class="loop" d="M344 440C352.4 413.4 377.6 413.4 386 440"/>
+  <polygon class="loop-head" points="386,440 387.1,432.1 380.5,434.2"/>
+  <path class="loop" d="M386 440C394.4 413.4 419.6 413.4 428 440"/>
+  <polygon class="loop-head" points="428,440 429.1,432.1 422.5,434.2"/>
+  <path class="loop" d="M428 440C436.4 413.4 461.6 413.4 470 440"/>
+  <polygon class="loop-head" points="470,440 471.1,432.1 464.5,434.2"/>
+  <path class="loop" d="M470 440C478.4 413.4 503.6 413.4 512 440"/>
+  <polygon class="loop-head" points="512,440 513.1,432.1 506.5,434.2"/>
+  <path class="loop" d="M512 440C520.4 413.4 545.6 413.4 554 440"/>
+  <polygon class="loop-head" points="554,440 555.1,432.1 548.5,434.2"/>
+  <path class="loop" d="M554 440C562.4 413.4 587.6 413.4 596 440"/>
+  <polygon class="loop-head" points="596,440 597.1,432.1 590.5,434.2"/>
+  <path class="loop" d="M596 440C604.4 413.4 629.6 413.4 638 440"/>
+  <polygon class="loop-head" points="638,440 639.1,432.1 632.5,434.2"/>
+  <path class="loop" d="M638 440C646.4 413.4 671.6 413.4 680 440"/>
+  <polygon class="loop-head" points="680,440 681.1,432.1 674.5,434.2"/>
+  <circle class="ink-fill" cx="176" cy="448" r="6"/>
+  <circle class="ink-fill" cx="218" cy="448" r="6"/>
+  <circle class="ink-fill" cx="260" cy="448" r="6"/>
+  <circle class="ink-fill" cx="302" cy="448" r="6"/>
+  <circle class="ink-fill" cx="344" cy="448" r="6"/>
+  <circle class="ink-fill" cx="386" cy="448" r="6"/>
+  <circle class="ink-fill" cx="428" cy="448" r="6"/>
+  <circle class="ink-fill" cx="470" cy="448" r="6"/>
+  <circle class="ink-fill" cx="512" cy="448" r="6"/>
+  <circle class="ink-fill" cx="554" cy="448" r="6"/>
+  <circle class="ink-fill" cx="596" cy="448" r="6"/>
+  <circle class="ink-fill" cx="638" cy="448" r="6"/>
+  <circle class="ink-fill" cx="680" cy="448" r="6"/>
+  <text x="428" y="478" class="note" text-anchor="middle">progress reviewed at least monthly</text>
+  <path class="axis" d="M176 512L698 512"/>
+  <polygon class="axis-head" points="704,512 696.8,508.5 696.8,515.5"/>
+  <text x="704" y="529" class="note" text-anchor="end"></text>
+  <text x="176" y="529" class="note" text-anchor="middle">year starts</text>
+  <text x="302" y="529" class="note" text-anchor="middle">month 3</text>
+  <text x="428" y="529" class="note" text-anchor="middle">month 6</text>
+  <text x="554" y="529" class="note" text-anchor="middle">month 9</text>
+  <text x="680" y="529" class="note" text-anchor="end">month 12</text>
+</svg>

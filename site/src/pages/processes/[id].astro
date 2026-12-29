@@ -1,0 +1,119 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import ProblemLinks from '../../components/ProblemLinks.astro';
+import Sources from '../../components/Sources.astro';
+import { AI_NAMES, appearsIn, asList, catalog, KIND_NAMES, problemsNamed, relationGroups } from '../../lib/catalog.js';
+import { longDate, pageData } from '../../lib/jsonld.js';
+import { citeHtml, renderInline, renderPage } from '../../lib/render.js';
+import { LAYERS } from '../../../../tools/lib/schema.js';
+
+export function getStaticPaths() {
+  return catalog().sections.processes.map((page) => ({ params: { id: page.id } }));
+}
+
+const data = catalog();
+const page = data.find('processes', Astro.params.id);
+const front = page.data;
+const path = `/processes/${page.id}/`;
+const layer = front['x-pb-layer'];
+const trail = [['Processes', '/processes/'], [LAYERS[layer], `/processes/?layer=${layer}`]];
+const { intro, sections, cites } = renderPage(page, data);
+
+const origin = front['x-pb-origin'];
+const ai = front['x-pb-ai-era'];
+const aliases = asList(front['x-pb-aliases']);
+const originCite = citeHtml(cites, origin.source);
+const aiCite = citeHtml(cites, ai.source);
+const reviewed = String(front['x-pb-reviewed']).slice(0, 10);
+const relations = relationGroups(data, page.id);
+
+const elsewhere = appearsIn(data, page.id);
+const ELSEWHERE_NAMES = { compare: 'Comparison', combine: 'Combination', tools: 'Tool' };
+const kit = front['x-pb-kit'];
+const kitParent = kit?.see ? data.find('processes', kit.see) : null;
+const kitId = kitParent ? kitParent.data['x-pb-kit'] : kit === 'planned' ? page.id : kit;
+const kitPage = typeof kitId === 'string' ? data.find('start', kitId) : null;
+
+const listed = {
+  'What it solves': problemsNamed(data, page, 'x-pb-solves'),
+  'What it does not solve': problemsNamed(data, page, 'x-pb-does-not-solve'),
+};
+const toc = [...sections.map((s) => [s.id, s.title]), ['sources', 'Sources']];
+const kinds = new Set(cites.ordered().map(({ source }) => source.kind));
+---
+<Base title={page.title} description={page.description} path={path} jsonLd={pageData({ title: page.title, description: page.description, path, modified: reviewed, trail })}>
+  <Breadcrumb trail={trail} />
+  <h1>{page.title}</h1>
+  <p class="lede">{page.description}</p>
+  <div class="reading-layout">
+    <div class="prose intro">
+      <Fragment set:html={intro} />
+    </div>
+    <aside class="facts" aria-label={`About ${page.title}`}>
+      <dl>
+        <dt>Kind</dt>
+        <dd>{KIND_NAMES[front['x-pb-kind']]}</dd>
+        <dt>Origin</dt>
+        <dd>{origin.year}, {asList(origin.by).join(', ')}<Fragment set:html={originCite} /></dd>
+        {aliases.length > 0 && <dt>Also called</dt>}
+        {aliases.length > 0 && <dd>{aliases.join(', ')}</dd>}
+        <dt><a href="/ai/">AI era</a></dt>
+        <dd><strong>{AI_NAMES[ai.status]}.</strong> <Fragment set:html={renderInline(ai.summary, page, data) + aiCite} /></dd>
+        <dt>Checked against sources</dt>
+        <dd><time datetime={reviewed}>{longDate(reviewed)}</time></dd>
+      </dl>
+      <p class="legend">
+        Source marks:
+        {kinds.has('primary') && <span><sup class="cite cite-primary" aria-hidden="true"><span>1</span></sup> primary</span>}
+        {kinds.has('field') && <span><sup class="cite cite-field" aria-hidden="true"><span>1</span></sup> study or report</span>}
+        {kinds.has('commentary') && <span><sup class="cite cite-commentary" aria-hidden="true"><span>1</span></sup> commentary</span>}
+      </p>
+      <p><a href={`/processes/${page.id}.md`}>This page as Markdown</a></p>
+      <nav class="toc toc-wide" aria-label="On this page">
+        <p>On this page</p>
+        <ol>{toc.map(([id, title]) => <li><a href={`#${id}`}>{title}</a></li>)}</ol>
+      </nav>
+    </aside>
+    <article class="prose body">
+      <details class="toc toc-narrow">
+        <summary>On this page</summary>
+        <ol>{toc.map(([id, title]) => <li><a href={`#${id}`}>{title}</a></li>)}</ol>
+      </details>
+      {sections.map((section) => (
+        <section aria-labelledby={section.id}>
+          <h2 id={section.id}>{section.title}</h2>
+          {section.title === 'How it relates' && relations.length > 0 && (
+            <dl class="relations">
+              {relations.map(([label, items]) => (
+                <div>
+                  <dt>{label}</dt>
+                  {items.map((item) => (
+                    <dd>
+                      {item.written ? <a href={`/processes/${item.other}/`}>{item.name}</a> : <span>{item.name}</span>}
+                      {item.note && <Fragment set:html={`<span class="note">${renderInline(item.note, page, data)}</span>`} />}
+                    </dd>
+                  ))}
+                </div>
+              ))}
+            </dl>
+          )}
+          <Fragment set:html={section.html} />
+          {section.title === 'How it relates' && elsewhere.length > 0 && (
+            <ul>{elsewhere.map((item) => <li>{ELSEWHERE_NAMES[item.section]}: <a href={`/${item.section}/${item.page.id}/`}>{item.page.title}</a></li>)}</ul>
+          )}
+          {listed[section.title] && <ProblemLinks problems={listed[section.title]} />}
+          {section.title === 'How to adopt it' && (
+            <p class="kit">
+              {kitParent ? <Fragment>Start this as part of <a href={`/processes/${kitParent.id}/`}>{kitParent.title}</a>, {kitPage ? <Fragment>with its starter kit: <a href={`/start/${kitPage.id}/`}>{kitPage.title}</a></Fragment> : 'whose starter kit is not written yet.'}</Fragment>
+                : kitPage ? <Fragment>Starter kit: <a href={`/start/${kitPage.id}/`}>{kitPage.title}</a></Fragment>
+                : kit?.none ? <Fragment>No starter kit. {kit.none}</Fragment>
+                : <Fragment>A starter kit is not written yet.</Fragment>}
+            </p>
+          )}
+        </section>
+      ))}
+      <Sources cites={cites} />
+    </article>
+  </div>
+</Base>

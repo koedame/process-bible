@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Spike: a short side experiment leaves the planned work, returns an answer and its code is usually discarded</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="400"/>
+  <text x="20" y="24" class="strong">The answer comes back into planning. The code is usually thrown away.</text>
+  <text x="20" y="44" class="note">Schematic. The box stands for a short period; how long differs by source.</text>
+  <text x="20" y="116" class="note">planned work</text>
+  <path class="work" d="M20 130L150 130"/>
+  <path class="ghost" d="M150 130L480 130"/>
+  <path class="work" d="M480 130L700 130"/>
+  <circle class="ink-fill" cx="480" cy="130" r="6"/>
+  <text x="494" y="116" class="on-work">plan with the answer</text>
+  <text x="164" y="116" class="note">what depends on the answer waits</text>
+  <rect class="period" x="240" y="224" width="160" height="96" rx="4"/>
+  <text x="248" y="242" class="note">spike, short time</text>
+  <path class="loop" d="M150 130C195 130 195 270 240 270"/>
+  <path class="loop" d="M240 270L400 270"/>
+  <path class="measure" d="M400 262L476 140"/>
+  <polygon class="ink-fill" points="476,140 469.2,144.3 475.1,148"/>
+  <text x="448" y="214" class="on-done">answer</text>
+  <path class="ghost" d="M400 270L450 300"/>
+  <path class="reject" d="M451 298L465 312M451 312L465 298"/>
+  <text x="476" y="310" class="on-urgent">code usually thrown away</text>
+  <path class="axis" d="M20 356L698 356"/>
+  <polygon class="axis-head" points="704,356 696.8,352.5 696.8,359.5"/>
+  <text x="704" y="373" class="note" text-anchor="end">time</text>
+</svg>

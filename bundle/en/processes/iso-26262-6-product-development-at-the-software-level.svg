@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>ISO 26262-6: how many methods in seven of its tables, as a 2012 thesis reproduces them, are highly recommended at each ASIL</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="392"/>
+  <text x="20" y="24" class="strong">A higher ASIL raises the bar unevenly from stage to stage.</text>
+  <text x="20" y="44" class="note">Height: number of methods. Solid: highly recommended (++). Dashed frame: all methods in the table.</text>
+  <text x="20" y="62" class="note">From a 2010 version, via a 2012 thesis. Bars: ASIL A to D. Stage widths are not durations.</text>
+  <rect class="ghost" x="26" y="130" width="17" height="160"/>
+  <rect class="commit" x="26" y="210" width="17" height="80"/>
+  <text x="34.5" y="205" text-anchor="middle">4</text>
+  <text x="34.5" y="306" class="note" text-anchor="middle">A</text>
+  <rect class="ghost" x="47" y="130" width="17" height="160"/>
+  <rect class="commit" x="47" y="170" width="17" height="120"/>
+  <text x="55.5" y="165" text-anchor="middle">6</text>
+  <text x="55.5" y="306" class="note" text-anchor="middle">B</text>
+  <rect class="ghost" x="68" y="130" width="17" height="160"/>
+  <rect class="commit" x="68" y="150" width="17" height="140"/>
+  <text x="76.5" y="145" text-anchor="middle">7</text>
+  <text x="76.5" y="306" class="note" text-anchor="middle">C</text>
+  <rect class="ghost" x="89" y="130" width="17" height="160"/>
+  <rect class="commit" x="89" y="130" width="17" height="160"/>
+  <text x="97.5" y="125" text-anchor="middle">8</text>
+  <text x="97.5" y="306" class="note" text-anchor="middle">D</text>
+  <text x="66" y="326" class="note" text-anchor="middle">modeling and</text>
+  <text x="66" y="342" class="note" text-anchor="middle">coding rules</text>
+  <rect class="ghost" x="123" y="150" width="17" height="140"/>
+  <rect class="commit" x="123" y="270" width="17" height="20"/>
+  <text x="131.5" y="265" text-anchor="middle">1</text>
+  <text x="131.5" y="306" class="note" text-anchor="middle">A</text>
+  <rect class="ghost" x="144" y="150" width="17" height="140"/>
+  <rect class="commit" x="144" y="270" width="17" height="20"/>
+  <text x="152.5" y="265" text-anchor="middle">1</text>
+  <text x="152.5" y="306" class="note" text-anchor="middle">B</text>
+  <rect class="ghost" x="165" y="150" width="17" height="140"/>
+  <rect class="commit" x="165" y="230" width="17" height="60"/>
+  <text x="173.5" y="225" text-anchor="middle">3</text>
+  <text x="173.5" y="306" class="note" text-anchor="middle">C</text>
+  <rect class="ghost" x="186" y="150" width="17" height="140"/>
+  <rect class="commit" x="186" y="190" width="17" height="100"/>
+  <text x="194.5" y="185" text-anchor="middle">5</text>
+  <text x="194.5" y="306" class="note" text-anchor="middle">D</text>
+  <text x="163" y="326" class="note" text-anchor="middle">architecture</text>
+  <text x="163" y="342" class="note" text-anchor="middle">verification</text>
+  <rect class="ghost" x="220" y="130" width="17" height="160"/>
+  <rect class="commit" x="220" y="270" width="17" height="20"/>
+  <text x="228.5" y="265" text-anchor="middle">1</text>
+  <text x="228.5" y="306" class="note" text-anchor="middle">A</text>
+  <rect class="ghost" x="241" y="130" width="17" height="160"/>
+  <rect class="commit" x="241" y="250" width="17" height="40"/>
+  <text x="249.5" y="245" text-anchor="middle">2</text>
+  <text x="249.5" y="306" class="note" text-anchor="middle">B</text>
+  <rect class="ghost" x="262" y="130" width="17" height="160"/>
+  <rect class="commit" x="262" y="190" width="17" height="100"/>
+  <text x="270.5" y="185" text-anchor="middle">5</text>
+  <text x="270.5" y="306" class="note" text-anchor="middle">C</text>
+  <rect class="ghost" x="283" y="130" width="17" height="160"/>
+  <rect class="commit" x="283" y="190" width="17" height="100"/>
+  <text x="291.5" y="185" text-anchor="middle">5</text>
+  <text x="291.5" y="306" class="note" text-anchor="middle">D</text>
+  <text x="260" y="326" class="note" text-anchor="middle">unit design</text>
+  <text x="260" y="342" class="note" text-anchor="middle">verification</text>
+  <rect class="ghost" x="317" y="190" width="17" height="100"/>
+  <rect class="commit" x="317" y="250" width="17" height="40"/>
+  <text x="325.5" y="245" text-anchor="middle">2</text>
+  <text x="325.5" y="306" class="note" text-anchor="middle">A</text>
+  <rect class="ghost" x="338" y="190" width="17" height="100"/>
+  <rect class="commit" x="338" y="250" width="17" height="40"/>
+  <text x="346.5" y="245" text-anchor="middle">2</text>
+  <text x="346.5" y="306" class="note" text-anchor="middle">B</text>
+  <rect class="ghost" x="359" y="190" width="17" height="100"/>
+  <rect class="commit" x="359" y="230" width="17" height="60"/>
+  <text x="367.5" y="225" text-anchor="middle">3</text>
+  <text x="367.5" y="306" class="note" text-anchor="middle">C</text>
+  <rect class="ghost" x="380" y="190" width="17" height="100"/>
+  <rect class="commit" x="380" y="190" width="17" height="100"/>
+  <text x="388.5" y="185" text-anchor="middle">5</text>
+  <text x="388.5" y="306" class="note" text-anchor="middle">D</text>
+  <text x="357" y="326" class="note" text-anchor="middle">unit</text>
+  <text x="357" y="342" class="note" text-anchor="middle">testing</text>
+  <rect class="ghost" x="414" y="230" width="17" height="60"/>
+  <rect class="commit" x="414" y="270" width="17" height="20"/>
+  <text x="422.5" y="265" text-anchor="middle">1</text>
+  <text x="422.5" y="306" class="note" text-anchor="middle">A</text>
+  <rect class="ghost" x="435" y="230" width="17" height="60"/>
+  <rect class="commit" x="435" y="250" width="17" height="40"/>
+  <text x="443.5" y="245" text-anchor="middle">2</text>
+  <text x="443.5" y="306" class="note" text-anchor="middle">B</text>
+  <rect class="ghost" x="456" y="230" width="17" height="60"/>
+  <rect class="commit" x="456" y="270" width="17" height="20"/>
+  <text x="464.5" y="265" text-anchor="middle">1</text>
+  <text x="464.5" y="306" class="note" text-anchor="middle">C</text>
+  <rect class="ghost" x="477" y="230" width="17" height="60"/>
+  <rect class="commit" x="477" y="250" width="17" height="40"/>
+  <text x="485.5" y="245" text-anchor="middle">2</text>
+  <text x="485.5" y="306" class="note" text-anchor="middle">D</text>
+  <text x="454" y="326" class="note" text-anchor="middle">unit code</text>
+  <text x="454" y="342" class="note" text-anchor="middle">coverage</text>
+  <rect class="ghost" x="511" y="250" width="17" height="40"/>
+  
+  <text x="519.5" y="285" text-anchor="middle">0</text>
+  <text x="519.5" y="306" class="note" text-anchor="middle">A</text>
+  <rect class="ghost" x="532" y="250" width="17" height="40"/>
+  
+  <text x="540.5" y="285" text-anchor="middle">0</text>
+  <text x="540.5" y="306" class="note" text-anchor="middle">B</text>
+  <rect class="ghost" x="553" y="250" width="17" height="40"/>
+  <rect class="commit" x="553" y="250" width="17" height="40"/>
+  <text x="561.5" y="245" text-anchor="middle">2</text>
+  <text x="561.5" y="306" class="note" text-anchor="middle">C</text>
+  <rect class="ghost" x="574" y="250" width="17" height="40"/>
+  <rect class="commit" x="574" y="250" width="17" height="40"/>
+  <text x="582.5" y="245" text-anchor="middle">2</text>
+  <text x="582.5" y="306" class="note" text-anchor="middle">D</text>
+  <text x="551" y="326" class="note" text-anchor="middle">integration</text>
+  <text x="551" y="342" class="note" text-anchor="middle">coverage</text>
+  <rect class="ghost" x="608" y="230" width="17" height="60"/>
+  <rect class="commit" x="608" y="250" width="17" height="40"/>
+  <text x="616.5" y="245" text-anchor="middle">2</text>
+  <text x="616.5" y="306" class="note" text-anchor="middle">A</text>
+  <rect class="ghost" x="629" y="230" width="17" height="60"/>
+  <rect class="commit" x="629" y="250" width="17" height="40"/>
+  <text x="637.5" y="245" text-anchor="middle">2</text>
+  <text x="637.5" y="306" class="note" text-anchor="middle">B</text>
+  <rect class="ghost" x="650" y="230" width="17" height="60"/>
+  <rect class="commit" x="650" y="230" width="17" height="60"/>
+  <text x="658.5" y="225" text-anchor="middle">3</text>
+  <text x="658.5" y="306" class="note" text-anchor="middle">C</text>
+  <rect class="ghost" x="671" y="230" width="17" height="60"/>
+  <rect class="commit" x="671" y="230" width="17" height="60"/>
+  <text x="679.5" y="225" text-anchor="middle">3</text>
+  <text x="679.5" y="306" class="note" text-anchor="middle">D</text>
+  <text x="648" y="326" class="note" text-anchor="middle">test</text>
+  <text x="648" y="342" class="note" text-anchor="middle">environments</text>
+  <path class="axis" d="M20 364L698 364"/>
+  <polygon class="axis-head" points="704,364 696.8,360.5 696.8,367.5"/>
+  <text x="704" y="381" class="note" text-anchor="end">order of work</text>
+</svg>

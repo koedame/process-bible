@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 458" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>ECSS-M-ST-10C: seven phases from 0 to F with thirteen reviews, and risk, hardware, verification and disposal work that runs across several phases</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="458"/>
+  <text x="20" y="24" class="strong">Reviews close the phases. Some work runs across several of them.</text>
+  <text x="20" y="44" class="note">Schematic. The width of a phase says nothing about how long it lasts.</text>
+  <text x="20" y="62" class="note">Bar: review at the end of a phase, where the customer decides on moving on. Dot in a box: other review.</text>
+  <rect class="period" x="22" y="100" width="66" height="66" rx="4"/>
+  <text x="55" y="118" class="strong" text-anchor="middle">0</text>
+  <text x="55" y="184" class="note" text-anchor="middle">needs</text>
+  <rect class="period" x="92" y="100" width="68" height="66" rx="4"/>
+  <text x="126" y="118" class="strong" text-anchor="middle">A</text>
+  <text x="126" y="184" class="note" text-anchor="middle">feasibility</text>
+  <rect class="period" x="164" y="100" width="102" height="66" rx="4"/>
+  <text x="215" y="118" class="strong" text-anchor="middle">B</text>
+  <text x="215" y="184" class="note" text-anchor="middle">preliminary</text>
+  <rect class="period" x="270" y="100" width="96" height="66" rx="4"/>
+  <text x="318" y="118" class="strong" text-anchor="middle">C</text>
+  <text x="318" y="184" class="note" text-anchor="middle">detailed</text>
+  <rect class="period" x="370" y="100" width="96" height="66" rx="4"/>
+  <text x="418" y="118" class="strong" text-anchor="middle">D</text>
+  <text x="418" y="184" class="note" text-anchor="middle">qualify, build</text>
+  <rect class="period" x="470" y="100" width="168" height="66" rx="4"/>
+  <text x="554" y="118" class="strong" text-anchor="middle">E</text>
+  <text x="554" y="184" class="note" text-anchor="middle">utilization</text>
+  <rect class="period" x="642" y="100" width="56" height="66" rx="4"/>
+  <text x="670" y="118" class="strong" text-anchor="middle">F</text>
+  <text x="670" y="184" class="note" text-anchor="middle">disposal</text>
+  <rect class="ink-fill" x="87" y="98" width="6" height="70"/>
+  <text x="90" y="90" text-anchor="middle">MDR</text>
+  <rect class="ink-fill" x="159" y="98" width="6" height="70"/>
+  <text x="162" y="90" text-anchor="middle">PRR</text>
+  <rect class="ink-fill" x="265" y="98" width="6" height="70"/>
+  <text x="268" y="90" text-anchor="middle">PDR</text>
+  <rect class="ink-fill" x="365" y="98" width="6" height="70"/>
+  <text x="368" y="90" text-anchor="middle">CDR</text>
+  <rect class="ink-fill" x="465" y="98" width="6" height="70"/>
+  <text x="468" y="90" text-anchor="middle">AR, ORR</text>
+  <rect class="ink-fill" x="637" y="98" width="6" height="70"/>
+  <text x="640" y="90" text-anchor="middle">ELR</text>
+  <rect class="ink-fill" x="697" y="98" width="6" height="70"/>
+  <text x="704" y="90" text-anchor="end">MCR</text>
+  <circle class="ink-fill" cx="215" cy="138" r="6"/>
+  <text x="215" y="160" text-anchor="middle">SRR</text>
+  <circle class="ink-fill" cx="418" cy="138" r="6"/>
+  <text x="418" y="160" text-anchor="middle">QR</text>
+  <circle class="ink-fill" cx="490" cy="138" r="6"/>
+  <text x="490" y="160" text-anchor="middle">FRR</text>
+  <circle class="ink-fill" cx="526" cy="138" r="6"/>
+  <text x="526" y="160" text-anchor="middle">LRR</text>
+  <circle class="ink-fill" cx="614" cy="138" r="6"/>
+  <text x="614" y="160" text-anchor="middle">CRR</text>
+  <path class="done" d="M558 144L558 122"/>
+  <polygon class="done-fill" points="558,122 572,127 558,132"/>
+  <text x="565" y="160" class="note" text-anchor="middle">launch</text>
+  <path class="work" d="M55 250L318 250"/>
+  <circle class="ink-fill" cx="55" cy="250" r="6"/>
+  <text x="55" y="238" class="note" text-anchor="middle">preliminary</text>
+  <circle class="ink-fill" cx="134" cy="250" r="6"/>
+  <text x="134" y="238" class="note" text-anchor="middle">elaborated</text>
+  <circle class="ink-fill" cx="215" cy="250" r="6"/>
+  <text x="215" y="238" class="note" text-anchor="middle">updated</text>
+  <circle class="ink-fill" cx="318" cy="250" r="6"/>
+  <text x="318" y="238" class="note" text-anchor="middle">updated</text>
+  <text x="336" y="255" class="on-work">risk assessment</text>
+  <path class="work" d="M215 298L418 298"/>
+  <circle class="ink-fill" cx="215" cy="298" r="6"/>
+  <text x="215" y="286" class="note" text-anchor="middle">long-lead orders</text>
+  <circle class="ink-fill" cx="318" cy="298" r="6"/>
+  <text x="318" y="286" class="note" text-anchor="middle">test models</text>
+  <circle class="ink-fill" cx="418" cy="298" r="6"/>
+  <text x="418" y="286" class="note" text-anchor="middle">flight units</text>
+  <text x="20" y="303" class="on-work">hardware</text>
+  <path class="work" d="M215 346L580 346"/>
+  <circle class="ink-fill" cx="215" cy="346" r="6"/>
+  <text x="215" y="334" class="note" text-anchor="middle">early plan</text>
+  <circle class="ink-fill" cx="318" cy="346" r="6"/>
+  <text x="318" y="334" class="note" text-anchor="middle">test planning</text>
+  <circle class="ink-fill" cx="418" cy="346" r="6"/>
+  <text x="418" y="334" class="note" text-anchor="middle">qualification</text>
+  <circle class="ink-fill" cx="580" cy="346" r="6"/>
+  <text x="580" y="334" class="note" text-anchor="middle">in-orbit checks</text>
+  <text x="20" y="351" class="on-work">verification</text>
+  <path class="work" d="M215 394L668 394"/>
+  <circle class="ink-fill" cx="215" cy="394" r="6"/>
+  <text x="215" y="382" class="note" text-anchor="middle">prepared</text>
+  <circle class="ink-fill" cx="580" cy="394" r="6"/>
+  <text x="580" y="382" class="note" text-anchor="middle">finalized</text>
+  <circle class="ink-fill" cx="668" cy="394" r="6"/>
+  <text x="668" y="382" class="note" text-anchor="middle">carried out</text>
+  <text x="20" y="399" class="on-work">disposal plan</text>
+  <path class="axis" d="M20 426L698 426"/>
+  <polygon class="axis-head" points="704,426 696.8,422.5 696.8,429.5"/>
+  <text x="704" y="443" class="note" text-anchor="end">time</text>
+</svg>

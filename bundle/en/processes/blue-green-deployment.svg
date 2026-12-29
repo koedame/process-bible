@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" data-pb-shows="time handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Blue-green deployment: a router switch moves requests between two environments</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="316"/>
+  <text x="20" y="24" class="strong">One environment serves while the other is prepared.</text>
+  <text x="20" y="44" class="note">Schematic. A solid thick line means it is taking requests.</text>
+  <text x="20" y="124">blue</text>
+  <text x="20" y="224">green</text>
+  <path class="work" d="M90 120L390 120"/>
+  <path class="ghost" d="M390 120L700 120"/>
+  <path class="ghost" d="M90 220L390 220"/>
+  <path class="work" d="M390 220L700 220"/>
+  <path class="measure" d="M390 124L390 216"/>
+  <polygon class="ink-fill" points="390,216 393.5,208.8 386.5,208.8"/>
+  <text x="380" y="174" text-anchor="end">router switches</text>
+  <path class="ghost" d="M520 216V130"/>
+  <polygon class="axis-head" points="520,125 516.5,132.2 523.5,132.2"/>
+  <text x="532" y="174" class="note">switch back if needed</text>
+  <text x="120" y="106" class="on-work">live: old version</text>
+  <text x="404" y="106" class="note">idle: old version kept</text>
+  <text x="700" y="84" class="note" text-anchor="end">later: next version tested here</text>
+  <text x="140" y="246" class="note">new version deployed and tested</text>
+  <text x="420" y="246" class="on-work">live: new version</text>
+  <path class="axis" d="M90 280L694 280"/>
+  <polygon class="axis-head" points="700,280 692.8,276.5 692.8,283.5"/>
+  <text x="700" y="297" class="note" text-anchor="end">time</text>
+</svg>

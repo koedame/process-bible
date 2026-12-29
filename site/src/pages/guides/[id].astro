@@ -1,0 +1,14 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { catalog } from '../../lib/catalog.js';
+import { GUIDE_ROUTES, UNPUBLISHED_GUIDES } from '../../lib/urls.js';
+
+export function getStaticPaths() {
+  return catalog()
+    .sections.guides.filter((g) => !(g.id in GUIDE_ROUTES) && !UNPUBLISHED_GUIDES.has(g.id))
+    .map((g) => ({ params: { id: g.id } }));
+}
+
+const { id } = Astro.params;
+---
+<GuidePage id={id} path={`/guides/${id}/`} />

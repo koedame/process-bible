@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 536" data-pb-shows="time handoff gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Handling an incident: the on-call engineer, the incident command roles and the postmortem on one timeline, with four hand-offs that can drop</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="536"/>
+  <text x="20" y="24" class="strong">One incident passes through three practices. Each pass between them can drop.</text>
+  <text x="20" y="44" class="note">Schematic. Time is not to scale: minutes on the left, days on the right.</text>
+  <text x="20" y="108" class="strong">On call</text>
+  <text x="20" y="126" class="note">one shift</text>
+  <path class="work" d="M128 112L250 112"/>
+  <circle class="ink-fill" cx="128" cy="112" r="6"/>
+  <text x="128" y="96">page</text>
+  <circle class="ink-fill" cx="176" cy="112" r="6"/>
+  <text x="176" y="136" class="note" text-anchor="middle">answers</text>
+  <rect class="ink-fill" x="247" y="96" width="6" height="32"/>
+  <text x="250" y="88" text-anchor="middle">declare?</text>
+  <polygon class="urgent-fill" points="214,104 222,112 214,120 206,112"/>
+  <text x="214" y="99" class="on-urgent strong" text-anchor="middle">1</text>
+  <path class="measure" d="M250 130L250 204"/>
+  <polygon class="ink-fill" points="250,204 253.5,196.8 246.5,196.8"/>
+  <text x="20" y="210" class="strong">Command</text>
+  <text x="20" y="228" class="note">until resolved</text>
+  <path class="work" d="M250 214L474 214"/>
+  <text x="262" y="204">commander</text>
+  <path class="work" d="M272 214C290 214 286 242 304 242H474"/>
+  <text x="308" y="234" class="note">operations</text>
+  <path class="work" d="M272 214C290 214 286 270 304 270H474"/>
+  <text x="308" y="262" class="note">communication</text>
+  <path class="work" d="M272 214C290 214 286 298 304 298H474"/>
+  <text x="308" y="290" class="note">planning</text>
+  <circle class="ink-fill" cx="382" cy="214" r="6"/>
+  <text x="362" y="156" text-anchor="middle">command passes,</text>
+  <text x="362" y="173" class="note" text-anchor="middle">new one confirms</text>
+  <polygon class="urgent-fill" points="420,206 428,214 420,222 412,214"/>
+  <text x="420" y="201" class="on-urgent strong" text-anchor="middle">2</text>
+  <path class="done" d="M474 214L474 184"/>
+  <polygon class="done-fill" points="474,184 488,189 474,194"/>
+  <text x="470" y="174" class="on-done" text-anchor="middle">resolved</text>
+  <path class="measure" d="M490 224L520 358"/>
+  <polygon class="ink-fill" points="520,358 521.8,350.2 515,351.7"/>
+  <polygon class="urgent-fill" points="506,287 514,295 506,303 498,295"/>
+  <text x="518" y="300" class="on-urgent strong">3</text>
+  <text x="20" y="368" class="strong">Postmortem</text>
+  <text x="20" y="386" class="note">days later</text>
+  <path class="work" d="M520 372L644 372"/>
+  <circle class="ink-fill" cx="524" cy="372" r="6"/>
+  <text x="524" y="396" class="note" text-anchor="middle">timeline</text>
+  <circle class="ink-fill" cx="580" cy="372" r="6"/>
+  <text x="580" y="358" class="note" text-anchor="middle">discussion</text>
+  <circle class="ink-fill" cx="644" cy="372" r="6"/>
+  <text x="644" y="396" class="note" text-anchor="middle">actions</text>
+  <polygon class="urgent-fill" points="668,364 676,372 668,380 660,372"/>
+  <text x="680" y="377" class="on-urgent strong">4</text>
+  <path class="loop" d="M644 364C644 260 690 230 690 122"/>
+  <polygon class="loop-head" points="690,116 686.5,123.2 693.5,123.2"/>
+  <circle class="ink-fill" cx="690" cy="104" r="6"/>
+  <text x="704" y="88" class="on-loop" text-anchor="end">fewer or better pages</text>
+  <path class="measure" d="M250 424H580V386"/>
+  <polygon class="ink-fill" points="580,380 576.5,387.2 583.5,387.2"/>
+  <text x="262" y="416" class="note">the incident document carries what happened</text>
+  <path class="axis" d="M128 446L698 446"/>
+  <polygon class="axis-head" points="704,446 696.8,442.5 696.8,449.5"/>
+  <text x="704" y="463" class="note" text-anchor="end"></text>
+  <polygon class="urgent-fill" points="28,456 36,464 28,472 20,464"/>
+  <text x="40" y="469" class="on-urgent strong">1</text>
+  <text x="56" y="469" class="note">nobody declares, and one person keeps debugging</text>
+  <polygon class="urgent-fill" points="28,476 36,484 28,492 20,484"/>
+  <text x="40" y="489" class="on-urgent strong">2</text>
+  <text x="56" y="489" class="note">the next commander starts without the state</text>
+  <polygon class="urgent-fill" points="28,496 36,504 28,512 20,504"/>
+  <text x="40" y="509" class="on-urgent strong">3</text>
+  <text x="56" y="509" class="note">no rule says this incident needs a review, or the record is thin</text>
+  <polygon class="urgent-fill" points="28,516 36,524 28,532 20,524"/>
+  <text x="40" y="529" class="on-urgent strong">4</text>
+  <text x="56" y="529" class="note">actions have no owner, and the same page returns</text>
+</svg>

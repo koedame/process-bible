@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 432" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Trunk-Based Development: short branches return to one trunk within two days</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="432"/>
+  <text x="20" y="24" class="strong">Each developer branch is back on the trunk within two days.</text>
+  <text x="20" y="44" class="note">Schematic. Two developers over ten working days, with one late release branch.</text>
+  <text x="20" y="104">developer A</text>
+  <text x="20" y="184">trunk</text>
+  <text x="20" y="264">developer B</text>
+  <text x="20" y="344">release</text>
+  <path class="work" d="M110 180L700 180"/>
+  <path class="work" d="M121.6 180C133.6 180 133.6 100 145.6 100"/>
+  <path class="work" d="M145.6 100L190.4 100"/>
+  <path class="work" d="M190.4 100C202.4 100 202.4 180 214.4 180"/>
+  <circle class="commit" cx="168" cy="100" r="4.5"/>
+  <path class="work" d="M243.4 180C255.4 180 255.4 100 267.4 100"/>
+  <path class="work" d="M267.4 100L294.8 100"/>
+  <path class="work" d="M294.8 100C306.8 100 306.8 180 318.8 180"/>
+  <circle class="commit" cx="281.1" cy="100" r="4.5"/>
+  <path class="work" d="M365.2 180C377.2 180 377.2 100 389.2 100"/>
+  <path class="work" d="M389.2 100L434 100"/>
+  <path class="work" d="M434 100C446 100 446 180 458 180"/>
+  <circle class="commit" cx="411.6" cy="100" r="4.5"/>
+  <path class="work" d="M492.8 180C504.8 180 504.8 100 516.8 100"/>
+  <path class="work" d="M516.8 100L538.4 100"/>
+  <path class="work" d="M538.4 100C550.4 100 550.4 180 562.4 180"/>
+  <circle class="commit" cx="527.6" cy="100" r="4.5"/>
+  <path class="work" d="M585.6 180C597.6 180 597.6 100 609.6 100"/>
+  <path class="work" d="M609.6 100L642.8 100"/>
+  <path class="work" d="M642.8 100C654.8 100 654.8 180 666.8 180"/>
+  <circle class="commit" cx="626.2" cy="100" r="4.5"/>
+  <path class="work" d="M162.2 180C174.2 180 174.2 260 186.2 260"/>
+  <path class="work" d="M186.2 260L207.8 260"/>
+  <path class="work" d="M207.8 260C219.8 260 219.8 180 231.8 180"/>
+  <circle class="commit" cx="197" cy="260" r="4.5"/>
+  <path class="work" d="M284 180C296 180 296 260 308 260"/>
+  <path class="work" d="M308 260L364.4 260"/>
+  <path class="work" d="M364.4 260C376.4 260 376.4 180 388.4 180"/>
+  <circle class="commit" cx="336.2" cy="260" r="4.5"/>
+  <path class="work" d="M400 180C412 180 412 260 424 260"/>
+  <path class="work" d="M424 260L451.4 260"/>
+  <path class="work" d="M451.4 260C463.4 260 463.4 180 475.4 180"/>
+  <circle class="commit" cx="437.7" cy="260" r="4.5"/>
+  <path class="work" d="M539.2 180C551.2 180 551.2 260 563.2 260"/>
+  <path class="work" d="M563.2 260L619.6 260"/>
+  <path class="work" d="M619.6 260C631.6 260 631.6 180 643.6 180"/>
+  <circle class="commit" cx="591.4" cy="260" r="4.5"/>
+  <circle class="merge" cx="214.4" cy="180" r="6"/>
+  <circle class="merge" cx="318.8" cy="180" r="6"/>
+  <circle class="merge" cx="458" cy="180" r="6"/>
+  <circle class="merge" cx="562.4" cy="180" r="6"/>
+  <circle class="merge" cx="666.8" cy="180" r="6"/>
+  <circle class="merge" cx="231.8" cy="180" r="6"/>
+  <circle class="merge" cx="388.4" cy="180" r="6"/>
+  <circle class="merge" cx="475.4" cy="180" r="6"/>
+  <circle class="merge" cx="643.6" cy="180" r="6"/>
+  <path class="measure" d="M365.2 82H458M365.2 77V87M458 77V87"/>
+  <text x="411.6" y="72" class="note" text-anchor="middle">under 2 days</text>
+  <path class="work" d="M492.8 180C512.8 180 512.8 340 532.8 340"/>
+  <path class="work" d="M532.8 340L661 340"/>
+  <text x="500.8" y="364" class="note" text-anchor="end">cut just before the release</text>
+  <circle class="commit" cx="574" cy="180" r="4.5"/>
+  <path class="measure" d="M576 188L596 332"/>
+  <polygon class="ink-fill" points="596,332 598.5,324.4 591.6,325.3"/>
+  <circle class="commit" cx="598" cy="340" r="4.5"/>
+  <text x="608" y="307" class="note">cherry-pick</text>
+  <text x="598" y="364" class="note" text-anchor="middle">bug fixed on trunk first</text>
+  <path class="done" d="M661 334L661 312"/>
+  <polygon class="done-fill" points="661,312 675,317 661,322"/>
+  <path class="axis" d="M110 394L698 394"/>
+  <polygon class="axis-head" points="704,394 696.8,390.5 696.8,397.5"/>
+  <text x="704" y="411" class="note" text-anchor="end">time</text>
+</svg>

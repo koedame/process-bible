@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>NoEstimates: finished items are counted over time and the rate is projected to a date</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="420"/>
+  <text x="20" y="24" class="strong">Count finished items, extend the rate to the date, and decide what will not fit.</text>
+  <text x="20" y="44" class="note">Schematic. Each step up is one finished item.</text>
+  <text x="20" y="66" class="note">items</text>
+  <path class="axis" d="M56 330L56 76"/>
+  <path class="ghost" d="M70 74L700 74"/>
+  <text x="70" y="66" class="note">the list today (it can grow)</text>
+  <path class="done" d="M70 330L90 330"/>
+  <path class="done" d="M90 330L90 314"/>
+  <path class="done" d="M90 314L130 314"/>
+  <path class="done" d="M130 314L130 298"/>
+  <path class="done" d="M130 298L170 298"/>
+  <path class="done" d="M170 298L170 282"/>
+  <path class="done" d="M170 282L230 282"/>
+  <path class="done" d="M230 282L230 266"/>
+  <path class="done" d="M230 266L270 266"/>
+  <path class="done" d="M270 266L270 250"/>
+  <path class="done" d="M270 250L310 250"/>
+  <path class="done" d="M310 250L310 234"/>
+  <path class="done" d="M310 234L370 234"/>
+  <path class="done" d="M370 234L370 218"/>
+  <path class="done" d="M370 218L390 218"/>
+  <path class="ghost" d="M390 218L610 141"/>
+  <rect class="ink-fill" x="607" y="137" width="6" height="193"/>
+  <path class="measure" d="M624 76L624 139"/>
+  <text x="632" y="103.5" class="on-urgent">deliver or</text>
+  <text x="632" y="120.5" class="on-urgent">remove?</text>
+  <text x="600" y="320" class="note" text-anchor="end">the date</text>
+  <text x="390" y="240" class="note">today</text>
+  <text x="150" y="228" class="on-done">delivered so far</text>
+  <text x="550" y="129" class="note" text-anchor="end">forecast</text>
+  <path class="axis" d="M56 368L698 368"/>
+  <polygon class="axis-head" points="704,368 696.8,364.5 696.8,371.5"/>
+  <text x="704" y="385" class="note" text-anchor="end">time</text>
+</svg>

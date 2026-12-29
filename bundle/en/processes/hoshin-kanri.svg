@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 402" data-pb-shows="time abstraction-level feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Hoshin Kanri: objectives go down the levels and answers come back up, then monthly and annual reviews that inform the next plan</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="402"/>
+  <text x="20" y="22" class="strong">A few objectives travel down the levels</text>
+  <text x="20" y="40" class="strong">and the answers travel back before work starts.</text>
+  <text x="20" y="58" class="note">Schematic. Catchball is drawn as arrows both ways; the number of reviews is shortened.</text>
+  <path class="work" d="M170 102L690 102"/>
+  <text x="20" y="107">Vision (five years)</text>
+  <path class="work" d="M170 156L600 156"/>
+  <text x="20" y="161">Annual plan</text>
+  <path class="work" d="M170 210L600 210"/>
+  <text x="20" y="215">Department plans</text>
+  <path class="done" d="M170 264L600 264"/>
+  <text x="20" y="269">Individual work</text>
+  <path class="measure" d="M200 108L200 148"/>
+  <polygon class="ink-fill" points="200,150 203.5,142.8 196.5,142.8"/>
+  <path class="measure" d="M240 162L240 202"/>
+  <polygon class="ink-fill" points="240,204 243.5,196.8 236.5,196.8"/>
+  <path class="measure" d="M280 216L280 256"/>
+  <polygon class="ink-fill" points="280,258 283.5,250.8 276.5,250.8"/>
+  <path class="measure" d="M320 258L320 218"/>
+  <polygon class="ink-fill" points="320,216 316.5,223.2 323.5,223.2"/>
+  <path class="measure" d="M340 204L340 164"/>
+  <polygon class="ink-fill" points="340,162 336.5,169.2 343.5,169.2"/>
+  <text x="250" y="296" class="note" text-anchor="middle">catchball</text>
+  <circle class="ink-fill" cx="390" cy="264" r="6"/>
+  <circle class="ink-fill" cx="450" cy="264" r="6"/>
+  <circle class="ink-fill" cx="510" cy="264" r="6"/>
+  <circle class="ink-fill" cx="570" cy="264" r="6"/>
+  <path class="loop" d="M396 258C405.6 228.7 434.4 228.7 444 258"/>
+  <polygon class="loop-head" points="444,258 445.1,250.1 438.4,252.2"/>
+  <path class="loop" d="M456 258C465.6 228.7 494.4 228.7 504 258"/>
+  <polygon class="loop-head" points="504,258 505.1,250.1 498.4,252.2"/>
+  <path class="loop" d="M516 258C525.6 228.7 554.4 228.7 564 258"/>
+  <polygon class="loop-head" points="564,258 565.1,250.1 558.4,252.2"/>
+  <text x="480" y="296" class="note" text-anchor="middle">monthly review</text>
+  <circle class="ink-fill" cx="600" cy="156" r="6"/>
+  <text x="600" y="140" class="note" text-anchor="middle">annual review</text>
+  <path class="loop" d="M600 164V186H646"/>
+  <polygon class="loop-head" points="652,186 644.8,182.5 644.8,189.5"/>
+  <text x="652" y="208" class="note" text-anchor="middle">next plan</text>
+  <path class="axis" d="M20 366L698 366"/>
+  <polygon class="axis-head" points="704,366 696.8,362.5 696.8,369.5"/>
+  <text x="704" y="383" class="note" text-anchor="end">one year</text>
+</svg>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 442" data-pb-shows="time handoff gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Code review: a change goes to a second person, comes back with comments and is approved before it is committed (flow and median waits at Google, 2018)</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="442"/>
+  <text x="20" y="24" class="strong">A second person reads the change before it is committed.</text>
+  <text x="20" y="44" class="note">Schematic of the flow at Google. One round of comments.</text>
+  <text x="20" y="124">author</text>
+  <text x="20" y="208">reviewer</text>
+  <path class="work" d="M100 120L640 120"/>
+  <path class="ghost" d="M100 204L640 204"/>
+  <circle class="commit" cx="130" cy="120" r="4.5"/>
+  <text x="130" y="104" class="note" text-anchor="middle">change</text>
+  <circle class="ink-fill" cx="212" cy="120" r="6"/>
+  <text x="212" y="104" class="note" text-anchor="middle">analyzers run</text>
+  <path class="measure" d="M236 126L272 196"/>
+  <polygon class="ink-fill" points="272,196 271.8,188 265.6,191.2"/>
+  <circle class="ink-fill" cx="282" cy="204" r="6"/>
+  <text x="282" y="228" text-anchor="middle">comments</text>
+  <path class="measure" d="M292 196L328 128"/>
+  <polygon class="ink-fill" points="328,128 321.6,132.7 327.7,136"/>
+  <circle class="commit" cx="346" cy="120" r="4.5"/>
+  <circle class="commit" cx="392" cy="120" r="4.5"/>
+  <path class="loop back" d="M392 112C382.8 85.4 355.2 85.4 346 112"/>
+  <polygon class="loop-head back" points="346,112 351.6,106.3 345.1,104.1"/>
+  <text x="369" y="82" class="on-loop" text-anchor="middle">addresses them</text>
+  <path class="measure" d="M404 126L440 196"/>
+  <polygon class="ink-fill" points="440,196 439.8,188 433.6,191.2"/>
+  <circle class="ink-fill" cx="450" cy="204" r="6"/>
+  <text x="450" y="228" text-anchor="middle">approves (LGTM)</text>
+  <path class="measure" d="M460 196L496 128"/>
+  <polygon class="ink-fill" points="496,128 489.6,132.7 495.7,136"/>
+  <rect class="ink-fill" x="519" y="102" width="6" height="36"/>
+  <text x="522" y="94" class="note" text-anchor="middle">approval</text>
+  <circle class="merge" cx="622" cy="120" r="6"/>
+  <text x="622" y="104" class="on-done" text-anchor="middle">committed</text>
+  <text x="20" y="274" class="strong">Median times at Google, from review logs</text>
+  <text x="20" y="308" class="note">first comments, small change</text>
+  <path class="measure" d="M220 304H300M220 299V309M300 299V309"/>
+  <text x="310" y="308" class="note">under 1 hour</text>
+  <text x="20" y="342" class="note">first comments, very large</text>
+  <path class="measure" d="M220 338H620M220 333V343M620 333V343"/>
+  <text x="630" y="342" class="note">about 5 h</text>
+  <text x="20" y="376" class="note">whole review, all sizes</text>
+  <path class="measure" d="M220 372H540M220 367V377M540 367V377"/>
+  <text x="550" y="376" class="note">under 4 hours</text>
+  <path class="axis" d="M220 400L698 400"/>
+  <polygon class="axis-head" points="704,400 696.8,396.5 696.8,403.5"/>
+  <text x="704" y="417" class="note" text-anchor="end">hours</text>
+  <text x="220" y="418" class="note" text-anchor="middle">0</text>
+  <text x="300" y="418" class="note" text-anchor="middle">1</text>
+  <text x="380" y="418" class="note" text-anchor="middle">2</text>
+  <text x="460" y="418" class="note" text-anchor="middle">3</text>
+  <text x="540" y="418" class="note" text-anchor="middle">4</text>
+  <text x="620" y="418" class="note" text-anchor="middle">5</text>
+</svg>

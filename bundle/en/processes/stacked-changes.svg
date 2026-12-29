@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 444" data-pb-shows="time branch-merge feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Stacked changes: later layers are written while earlier ones are in review</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="444"/>
+  <text x="20" y="24" class="strong">A stack writes the next change while the last one waits.</text>
+  <text x="20" y="44" class="note">Schematic. Amber is time in review. Same time scale in both halves.</text>
+  <text x="20" y="68" class="strong">One change at a time</text>
+  <text x="20" y="96">main</text>
+  <text x="20" y="138">change</text>
+  <path class="work" d="M110 92L700 92"/>
+  <path class="work" d="M116 92C132 92 132 134 148 134"/>
+  <path class="work" d="M148 134L340 134"/>
+  <rect class="wait-fill" x="220" y="124" width="120" height="20" rx="3"/>
+  <path class="work" d="M340 134C356 134 356 92 372 92"/>
+  <circle class="merge" cx="372" cy="92" r="6"/>
+  <path class="work" d="M376 92C392 92 392 134 408 134"/>
+  <path class="work" d="M408 134L600 134"/>
+  <rect class="wait-fill" x="480" y="124" width="120" height="20" rx="3"/>
+  <path class="work" d="M600 134C616 134 616 92 632 92"/>
+  <circle class="merge" cx="632" cy="92" r="6"/>
+  <circle class="commit" cx="176" cy="134" r="4.5"/>
+  <circle class="commit" cx="204" cy="134" r="4.5"/>
+  <circle class="commit" cx="436" cy="134" r="4.5"/>
+  <circle class="commit" cx="464" cy="134" r="4.5"/>
+  <text x="280" y="160" class="on-wait" text-anchor="middle">change 1 in review</text>
+  <text x="540" y="160" class="on-wait" text-anchor="middle">change 2 in review</text>
+  <text x="20" y="196" class="strong">Stacked</text>
+  <text x="20" y="236">main</text>
+  <text x="20" y="282">layer 1</text>
+  <text x="20" y="328">layer 2</text>
+  <text x="20" y="374">layer 3</text>
+  <path class="work" d="M110 232L700 232"/>
+  <path class="work" d="M116 232C132 232 132 278 148 278"/>
+  <path class="work" d="M148 278L372 278"/>
+  <rect class="wait-fill" x="220" y="268" width="152" height="20" rx="3"/>
+  <path class="work" d="M206 278C222 278 222 324 238 324"/>
+  <path class="work" d="M238 324L440 324"/>
+  <rect class="wait-fill" x="302" y="314" width="138" height="20" rx="3"/>
+  <path class="work" d="M290 324C306 324 306 370 322 370"/>
+  <path class="work" d="M322 370L500 370"/>
+  <rect class="wait-fill" x="372" y="360" width="128" height="20" rx="3"/>
+  <path class="work" d="M372 278C388 278 388 232 404 232"/>
+  <path class="work" d="M440 324C456 324 456 232 472 232"/>
+  <path class="work" d="M500 370C516 370 516 232 532 232"/>
+  <circle class="merge" cx="404" cy="232" r="6"/>
+  <circle class="merge" cx="472" cy="232" r="6"/>
+  <circle class="merge" cx="532" cy="232" r="6"/>
+  <circle class="commit" cx="172" cy="278" r="4.5"/>
+  <circle class="commit" cx="196" cy="278" r="4.5"/>
+  <circle class="commit" cx="258" cy="324" r="4.5"/>
+  <circle class="commit" cx="280" cy="324" r="4.5"/>
+  <circle class="commit" cx="338" cy="370" r="4.5"/>
+  <circle class="commit" cx="358" cy="278" r="4.5"/>
+  <text x="358" y="264" class="on-work" text-anchor="middle">fix</text>
+  <text x="358" y="310" class="note" text-anchor="middle">rebase</text>
+  <text x="358" y="356" class="note" text-anchor="middle">rebase</text>
+  <circle class="commit" cx="358" cy="324" r="4.5"/>
+  <circle class="commit" cx="358" cy="370" r="4.5"/>
+  <text x="546" y="220" class="note">merged bottom-up</text>
+  <text x="546" y="282" class="note">a fix low down moves</text>
+  <text x="546" y="299" class="note">every layer above</text>
+  <path class="axis" d="M110 406L698 406"/>
+  <polygon class="axis-head" points="704,406 696.8,402.5 696.8,409.5"/>
+  <text x="704" y="423" class="note" text-anchor="end">time</text>
+</svg>

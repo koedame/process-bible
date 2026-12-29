@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 548" data-pb-shows="time feedback-delay gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Waterfall model: the one pass with its late, long way back, and the feedback and "build it twice" of the 1970 refinement</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="548"/>
+  <text x="20" y="24" class="strong">In one pass, a design fault can stay hidden until testing, and the way back is long.</text>
+  <text x="20" y="44" class="note">Schematic. Stages are drawn equally long. Arrows pointing left mean work is done again.</text>
+  <text x="20" y="70" class="strong">The one pass, with a gate between stages</text>
+  <path class="loop" d="M200 136C248 80.1 392 80.1 440 136"/>
+  <polygon class="loop-head" points="440,136 437.9,128.3 432.7,132.8"/>
+  <text x="320" y="86" class="on-loop" text-anchor="middle">a design fault waits until testing</text>
+  <rect class="period" x="22" y="138" width="116" height="46" rx="4"/>
+  <text x="80" y="166" class="note" text-anchor="middle">Requirements</text>
+  <rect class="period" x="142" y="138" width="116" height="46" rx="4"/>
+  <text x="200" y="166" class="note" text-anchor="middle">Design</text>
+  <rect class="period" x="262" y="138" width="116" height="46" rx="4"/>
+  <text x="320" y="166" class="note" text-anchor="middle">Coding</text>
+  <rect class="period" x="382" y="138" width="116" height="46" rx="4"/>
+  <text x="440" y="166" class="note" text-anchor="middle">Testing</text>
+  <rect class="period" x="502" y="138" width="116" height="46" rx="4"/>
+  <text x="560" y="166" class="note" text-anchor="middle">Operations</text>
+  <rect class="ink-fill" x="137" y="138" width="6" height="46"/>
+  <rect class="ink-fill" x="257" y="138" width="6" height="46"/>
+  <rect class="ink-fill" x="377" y="138" width="6" height="46"/>
+  <rect class="ink-fill" x="497" y="138" width="6" height="46"/>
+  <path class="loop back" d="M440 186C392 255.2 248 255.2 200 186"/>
+  <polygon class="loop-head back" points="200,186 201.2,193.9 207,189.9"/>
+  <text x="320" y="262" class="on-loop strong" text-anchor="middle">the design, and the code built on it, are done again</text>
+  <text x="20" y="312" class="strong">With the feedback and the “build it twice” step of the 1970 refinement</text>
+  <rect class="period" x="22" y="360" width="116" height="46" rx="4"/>
+  <text x="80" y="388" class="note" text-anchor="middle">Requirements</text>
+  <rect class="period" x="142" y="360" width="116" height="46" rx="4"/>
+  <text x="200" y="388" class="note" text-anchor="middle">Design</text>
+  <rect class="period" x="262" y="360" width="116" height="46" rx="4"/>
+  <text x="320" y="388" class="note" text-anchor="middle">Coding</text>
+  <rect class="period" x="382" y="360" width="116" height="46" rx="4"/>
+  <text x="440" y="388" class="note" text-anchor="middle">Testing</text>
+  <rect class="period" x="502" y="360" width="116" height="46" rx="4"/>
+  <text x="560" y="388" class="note" text-anchor="middle">Operations</text>
+  <path class="loop back" d="M200 408C176 426.6 104 426.6 80 408"/>
+  <polygon class="loop-head back" points="80,408 83.6,415.2 87.8,409.7"/>
+  <path class="loop back" d="M320 408C296 426.6 224 426.6 200 408"/>
+  <polygon class="loop-head back" points="200,408 203.6,415.2 207.8,409.7"/>
+  <path class="loop back" d="M440 408C416 426.6 344 426.6 320 408"/>
+  <polygon class="loop-head back" points="320,408 323.6,415.2 327.8,409.7"/>
+  <path class="loop back" d="M560 408C536 426.6 464 426.6 440 408"/>
+  <polygon class="loop-head back" points="440,408 443.6,415.2 447.8,409.7"/>
+  <text x="20" y="332" class="note">Small arcs: rework is kept one stage back.</text>
+  <rect class="period" x="22" y="448" width="236" height="34" rx="4"/>
+  <text x="140" y="470" text-anchor="middle">a first version, built early</text>
+  <path class="loop" d="M258 465H350V418"/>
+  <polygon class="loop-head" points="350,412 346.5,419.2 353.5,419.2"/>
+  <text x="362" y="455" class="on-loop">what the first version teaches</text>
+  <text x="362" y="472" class="on-loop">goes into the delivered one</text>
+  <text x="22" y="502" class="note">e.g. a 10-month pilot in a 30-month project</text>
+  <path class="axis" d="M20 524L694 524"/>
+  <polygon class="axis-head" points="700,524 692.8,520.5 692.8,527.5"/>
+  <text x="700" y="541" class="note" text-anchor="end">time</text>
+</svg>

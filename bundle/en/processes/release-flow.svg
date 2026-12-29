@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 436" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Release Flow: a release branch at the end of each sprint, fixes copied from main</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="436"/>
+  <text x="20" y="24" class="strong">Release branches leave main and never come back.</text>
+  <text x="20" y="44" class="note">Schematic. Three-week sprints; a fix is needed in sprint 130.</text>
+  <rect class="period" x="104" y="60" width="194" height="310" rx="4"/>
+  <rect class="period" x="302" y="60" width="208" height="310" rx="4"/>
+  <rect class="period" x="514" y="60" width="190" height="310" rx="4"/>
+  <text x="112" y="76" class="note">sprint 129</text>
+  <text x="310" y="76" class="note">sprint 130</text>
+  <text x="522" y="76" class="note">sprint 131</text>
+  <text x="20" y="104">topic</text>
+  <text x="20" y="174">main</text>
+  <text x="20" y="266">M129</text>
+  <text x="20" y="330">M130</text>
+  <path class="work" d="M104 170L700 170"/>
+  <path class="work" d="M122 170C132 170 132 100 142 100"/>
+  <path class="work" d="M142 100L166 100"/>
+  <path class="work" d="M166 100C176 100 176 170 186 170"/>
+  <circle class="commit" cx="154" cy="100" r="4.5"/>
+  <circle class="merge" cx="186" cy="170" r="6"/>
+  <path class="work" d="M196 170C206 170 206 100 216 100"/>
+  <path class="work" d="M216 100L242 100"/>
+  <path class="work" d="M242 100C252 100 252 170 262 170"/>
+  <circle class="commit" cx="229" cy="100" r="4.5"/>
+  <circle class="merge" cx="262" cy="170" r="6"/>
+  <path class="work" d="M318 170C328 170 328 100 338 100"/>
+  <path class="work" d="M338 100L366 100"/>
+  <path class="work" d="M366 100C376 100 376 170 386 170"/>
+  <circle class="commit" cx="352" cy="100" r="4.5"/>
+  <circle class="merge" cx="386" cy="170" r="6"/>
+  <path class="work" d="M404 170C414 170 414 100 424 100"/>
+  <path class="work" d="M424 100L450 100"/>
+  <path class="work" d="M450 100C460 100 460 170 470 170"/>
+  <circle class="commit" cx="437" cy="100" r="4.5"/>
+  <circle class="merge" cx="470" cy="170" r="6"/>
+  <path class="work" d="M534 170C544 170 544 100 554 100"/>
+  <path class="work" d="M554 100L580 100"/>
+  <path class="work" d="M580 100C590 100 590 170 600 170"/>
+  <circle class="commit" cx="567" cy="100" r="4.5"/>
+  <circle class="merge" cx="600" cy="170" r="6"/>
+  <path class="work" d="M610 170C620 170 620 100 630 100"/>
+  <path class="work" d="M630 100L656 100"/>
+  <path class="work" d="M656 100C666 100 666 170 676 170"/>
+  <circle class="commit" cx="643" cy="100" r="4.5"/>
+  <circle class="merge" cx="676" cy="170" r="6"/>
+  <path class="measure" d="M186 192H300M186 187V197M300 187V197"/>
+  <text x="243" y="212" class="note" text-anchor="middle">waits for release</text>
+  <path class="work" d="M300 170C320 170 320 262 340 262"/>
+  <path class="work" d="M340 262L572 262"/>
+  <path class="done" d="M348 258L348 236"/>
+  <polygon class="done-fill" points="348,236 362,241 348,246"/>
+  <text x="368" y="248" class="on-done">deploy</text>
+  <path class="work" d="M512 170C532 170 532 326 552 326"/>
+  <path class="work" d="M552 326L700 326"/>
+  <path class="done" d="M560 322L560 300"/>
+  <polygon class="done-fill" points="560,300 574,305 560,310"/>
+  <text x="580" y="312" class="on-done">deploy</text>
+  <circle class="commit" cx="490" cy="170" r="4.5"/>
+  <path class="measure" d="M490 178L502 254"/>
+  <polygon class="ink-fill" points="502,254 504.3,246.3 497.4,247.4"/>
+  <circle class="commit" cx="504" cy="262" r="4.5"/>
+  <text x="484" y="222" class="note" text-anchor="end">cherry-pick</text>
+  <text x="516" y="286" class="note" text-anchor="end">fix: main first</text>
+  <text x="580" y="286" class="note">left behind</text>
+  <path class="axis" d="M104 400L698 400"/>
+  <polygon class="axis-head" points="704,400 696.8,396.5 696.8,403.5"/>
+  <text x="704" y="417" class="note" text-anchor="end">time</text>
+</svg>

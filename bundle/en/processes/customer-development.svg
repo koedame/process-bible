@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 426" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Customer Development: spending stays low through Discovery and Validation, which can loop back, and rises after proof of sales</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="426"/>
+  <text x="20" y="24" class="strong">Spending stays low until there is proof that customers buy.</text>
+  <text x="20" y="42" class="note">Schematic, not to scale. All four steps are expected to take several passes.</text>
+  <rect class="period" x="40" y="140" width="156" height="62" rx="4"/>
+  <text x="118" y="166" class="strong" text-anchor="middle">Discovery</text>
+  <text x="118" y="187" class="note" text-anchor="middle">test the guesses</text>
+  <rect class="period" x="200" y="140" width="156" height="62" rx="4"/>
+  <text x="278" y="166" class="strong" text-anchor="middle">Validation</text>
+  <text x="278" y="187" class="note" text-anchor="middle">make sales repeatable</text>
+  <rect class="period" x="372" y="140" width="156" height="62" rx="4"/>
+  <text x="450" y="166" class="strong" text-anchor="middle">Creation</text>
+  <text x="450" y="187" class="note" text-anchor="middle">drive demand</text>
+  <rect class="period" x="532" y="140" width="156" height="62" rx="4"/>
+  <text x="610" y="166" class="strong" text-anchor="middle">Company Building</text>
+  <text x="610" y="187" class="note" text-anchor="middle">organize to execute</text>
+  <path class="loop back optional" d="M278 136C246 74.8 150 74.8 118 136"/>
+  <polygon class="loop-head back" points="118,136 124.4,131.2 118.3,128"/>
+  <text x="198" y="76" class="on-loop" text-anchor="middle">too few paying customers: go back</text>
+  <polygon class="envelope" points="40,370 40,342 364,342 528,296 688,258 688,370"/>
+  <path class="work" d="M40 342H364L528 296L688 258"/>
+  <text x="52" y="328" class="note">height: spending rate</text>
+  <text x="52" y="361">founders test with customers</text>
+  <text x="676" y="340" text-anchor="end">sales and marketing</text>
+  <text x="676" y="358" text-anchor="end">teams are built</text>
+  <rect class="ink-fill" x="361" y="126" width="6" height="244"/>
+  <path class="axis" d="M20 370L698 370"/>
+  <polygon class="axis-head" points="704,370 696.8,366.5 696.8,373.5"/>
+  <text x="704" y="387" class="note" text-anchor="end">time</text>
+  <text x="364" y="395" class="strong" text-anchor="middle">the proof: a tested sales road map</text>
+  <text x="364" y="413" class="strong" text-anchor="middle">and valid purchase orders</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" data-pb-shows="time wip-limit" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Lean: the same value-adding steps with long waits and a step that adds nothing, then in a tight sequence started by the customer</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="350"/>
+  <text x="20" y="24" class="strong">Remove what adds no value, and the useful steps can follow one another.</text>
+  <text x="20" y="44" class="note">Schematic. Solid line: a step that adds value. Shaded: waiting.</text>
+  <text x="20" y="90" class="strong">Before</text>
+  <path class="work" d="M70 130L130 130"/>
+  <path class="work" d="M360 130L430 130"/>
+  <path class="work" d="M580 130L650 130"/>
+  <rect class="wait-fill" x="130" y="118" width="100" height="24" rx="3"/>
+  <rect class="wait-fill" x="300" y="118" width="60" height="24" rx="3"/>
+  <rect class="wait-fill" x="430" y="118" width="150" height="24" rx="3"/>
+  <path class="ghost" d="M230 130H300"/>
+  <path class="reject" d="M258 123L272 137M258 137L272 123"/>
+  <text x="265" y="164" class="note" text-anchor="middle">adds no value</text>
+  <text x="505" y="164" class="note" text-anchor="middle">waiting</text>
+  <text x="20" y="212" class="strong">After</text>
+  <circle class="ink-fill" cx="58" cy="250" r="6"/>
+  <text x="58" y="280" class="note" text-anchor="middle">customer asks</text>
+  <path class="work" d="M70 250L130 250"/>
+  <path class="work" d="M136 250L206 250"/>
+  <path class="work" d="M212 250L282 250"/>
+  <circle class="ink-fill" cx="290" cy="250" r="6"/>
+  <text x="300" y="255" class="note">value delivered</text>
+  <path class="measure" d="M70 290H650M70 285V295M650 285V295"/>
+  <text x="460" y="282" class="note" text-anchor="middle">time the "before" line took</text>
+  <path class="axis" d="M20 320L698 320"/>
+  <polygon class="axis-head" points="704,320 696.8,316.5 696.8,323.5"/>
+  <text x="704" y="337" class="note" text-anchor="end">time</text>
+</svg>

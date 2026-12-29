@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>OODA loop: two passes along time, where orientation can lead straight to action and feedback reaches the next observation</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="428"/>
+  <text x="20" y="24" class="strong">Orientation shapes the other three steps, and action can follow it without a decision.</text>
+  <text x="20" y="44" class="note">Schematic. Boyd's sketch, unrolled along time.</text>
+  <text x="375" y="82" class="on-loop" text-anchor="middle">feedback from decision and action</text>
+  <rect class="period" x="110" y="146" width="80" height="68" rx="4"/>
+  <path class="measure" d="M60 200L140 200"/>
+  <polygon class="ink-fill" points="140,200 132.8,196.5 132.8,203.5"/>
+  <path class="measure" d="M160 200L240 200"/>
+  <polygon class="ink-fill" points="240,200 232.8,196.5 232.8,203.5"/>
+  <path class="measure" d="M260 200L320 200"/>
+  <polygon class="ink-fill" points="320,200 312.8,196.5 312.8,203.5"/>
+  <path class="work" d="M150 210C190 274 290 274 328 212"/>
+  <polygon class="commit" points="330,208 323.9,213.2 330.2,216"/>
+  <circle class="ink-fill" cx="50" cy="200" r="6"/>
+  <text x="50" y="182" class="strong" text-anchor="middle">Observe</text>
+  <circle class="ink-fill" cx="250" cy="200" r="6"/>
+  <text x="250" y="182" class="strong" text-anchor="middle">Decide</text>
+  <circle class="ink-fill" cx="330" cy="200" r="6"/>
+  <text x="330" y="182" class="strong" text-anchor="middle">Act</text>
+  <circle class="ink-fill" cx="150" cy="200" r="6"/>
+  <text x="150" y="166" class="strong" text-anchor="middle">Orient</text>
+  <rect class="period" x="480" y="146" width="80" height="68" rx="4"/>
+  <path class="measure" d="M430 200L510 200"/>
+  <polygon class="ink-fill" points="510,200 502.8,196.5 502.8,203.5"/>
+  <path class="measure" d="M530 200L610 200"/>
+  <polygon class="ink-fill" points="610,200 602.8,196.5 602.8,203.5"/>
+  <path class="measure" d="M630 200L680 200"/>
+  <polygon class="ink-fill" points="680,200 672.8,196.5 672.8,203.5"/>
+  <path class="work" d="M520 210C560 274 650 274 688 212"/>
+  <polygon class="commit" points="690,208 683.9,213.2 690.2,216"/>
+  <circle class="ink-fill" cx="420" cy="200" r="6"/>
+  <text x="420" y="182" class="strong" text-anchor="middle">Observe</text>
+  <circle class="ink-fill" cx="620" cy="200" r="6"/>
+  <text x="620" y="182" class="strong" text-anchor="middle">Decide</text>
+  <circle class="ink-fill" cx="690" cy="200" r="6"/>
+  <text x="690" y="182" class="strong" text-anchor="middle">Act</text>
+  <circle class="ink-fill" cx="520" cy="200" r="6"/>
+  <text x="520" y="166" class="strong" text-anchor="middle">Orient</text>
+  <path class="loop" d="M250 169V96M330 169V96M250 96H420V163"/>
+  <polygon class="loop-head" points="420,169 423.5,161.8 416.5,161.8"/>
+  <path class="work" d="M140 210C190 330 380 330 418 212"/>
+  <polygon class="commit" points="420,208 414.3,213.6 420.8,216"/>
+  <text x="280" y="326" class="on-work" text-anchor="middle">implicit guidance and control</text>
+  <text x="20" y="356" class="note">Orient: genetic heritage, cultural traditions, previous experience, new information,</text>
+  <text x="20" y="374" class="note">and analyses and synthesis.</text>
+  <path class="axis" d="M20 398L698 398"/>
+  <polygon class="axis-head" points="704,398 696.8,394.5 696.8,401.5"/>
+  <text x="704" y="415" class="note" text-anchor="end">time</text>
+</svg>

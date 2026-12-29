@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Continuous delivery and continuous deployment given the same four changes</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="336"/>
+  <text x="20" y="24" class="strong">Same changes, same tests. Only the last step differs.</text>
+  <text x="20" y="44" class="note">Schematic. The upright bar is the automated tests; the third change fails.</text>
+  <text x="20" y="126">continuous</text>
+  <text x="20" y="144">delivery</text>
+  <text x="20" y="256">continuous</text>
+  <text x="20" y="274">deployment</text>
+  <circle class="commit" cx="170" cy="130" r="4.5"/>
+  <path class="work" d="M170 130L200 130"/>
+  <rect class="ink-fill" x="199" y="117" width="6" height="26"/>
+  <circle class="commit" cx="170" cy="260" r="4.5"/>
+  <path class="work" d="M170 260L200 260"/>
+  <rect class="ink-fill" x="199" y="247" width="6" height="26"/>
+  <circle class="commit" cx="300" cy="130" r="4.5"/>
+  <path class="work" d="M300 130L330 130"/>
+  <rect class="ink-fill" x="329" y="117" width="6" height="26"/>
+  <circle class="commit" cx="300" cy="260" r="4.5"/>
+  <path class="work" d="M300 260L330 260"/>
+  <rect class="ink-fill" x="329" y="247" width="6" height="26"/>
+  <circle class="commit" cx="430" cy="130" r="4.5"/>
+  <path class="work" d="M430 130L460 130"/>
+  <rect class="ink-fill" x="459" y="117" width="6" height="26"/>
+  <circle class="commit" cx="430" cy="260" r="4.5"/>
+  <path class="work" d="M430 260L460 260"/>
+  <rect class="ink-fill" x="459" y="247" width="6" height="26"/>
+  <circle class="commit" cx="560" cy="130" r="4.5"/>
+  <path class="work" d="M560 130L590 130"/>
+  <rect class="ink-fill" x="589" y="117" width="6" height="26"/>
+  <circle class="commit" cx="560" cy="260" r="4.5"/>
+  <path class="work" d="M560 260L590 260"/>
+  <rect class="ink-fill" x="589" y="247" width="6" height="26"/>
+  <path class="reject" d="M472 124L484 136M472 136L484 124"/>
+  <path class="reject" d="M472 254L484 266M472 266L484 254"/>
+  <path class="done" d="M205 260L240 260"/>
+  <path class="done" d="M240 260L240 238"/>
+  <polygon class="done-fill" points="240,238 254,243 240,248"/>
+  <path class="done" d="M335 260L370 260"/>
+  <path class="done" d="M370 260L370 238"/>
+  <polygon class="done-fill" points="370,238 384,243 370,248"/>
+  <path class="done" d="M595 260L630 260"/>
+  <path class="done" d="M630 260L630 238"/>
+  <polygon class="done-fill" points="630,238 644,243 630,248"/>
+  <path class="done" d="M335 130L390 130"/>
+  <path class="done" d="M390 130L390 108"/>
+  <polygon class="done-fill" points="390,108 404,113 390,118"/>
+  <path class="done" d="M595 130L650 130"/>
+  <path class="done" d="M650 130L650 108"/>
+  <polygon class="done-fill" points="650,108 664,113 650,118"/>
+  <path class="done" d="M205 130L222 130"/>
+  <rect class="card" x="224" y="121" width="30" height="18" rx="3"/>
+  <text x="190" y="164" class="note">ready, not released</text>
+  <text x="360" y="92" class="on-done">released when people choose</text>
+  <text x="190" y="222" class="on-done">released as soon as it passes</text>
+  <path class="axis" d="M150 302L694 302"/>
+  <polygon class="axis-head" points="700,302 692.8,298.5 692.8,305.5"/>
+  <text x="700" y="319" class="note" text-anchor="end">time</text>
+</svg>

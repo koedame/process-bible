@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 334" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>PDCA / PDSA: two cycles along time, each judging its plan against a prediction, with what was learned carried into the next plan</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="334"/>
+  <text x="20" y="22" class="strong">A plan states a prediction; the study step judges it,</text>
+  <text x="20" y="40" class="strong">and the lesson goes into the next plan.</text>
+  <text x="20" y="58" class="note">Schematic. The lengths of the steps are not to scale.</text>
+  <text x="130" y="80" class="on-loop" text-anchor="middle">prediction judged</text>
+  <text x="345" y="80" class="on-loop" text-anchor="middle">learning</text>
+  <rect class="period" x="26" y="196" width="298" height="28" rx="4"/>
+  <path class="loop" d="M40 200C76 112.2 184 112.2 220 200"/>
+  <polygon class="loop-head" points="220,200 220.5,192 214,194.7"/>
+  <circle class="ink-fill" cx="40" cy="210" r="6"/>
+  <text x="40" y="246" class="strong" text-anchor="middle">Plan</text>
+  <text x="40" y="264" class="note" text-anchor="middle">predict</text>
+  <circle class="ink-fill" cx="130" cy="210" r="6"/>
+  <text x="130" y="246" class="strong" text-anchor="middle">Do</text>
+  <text x="130" y="264" class="note" text-anchor="middle">small test</text>
+  <circle class="ink-fill" cx="220" cy="210" r="6"/>
+  <text x="220" y="246" class="strong" text-anchor="middle">Study</text>
+  <text x="220" y="264" class="note" text-anchor="middle">compare</text>
+  <circle class="ink-fill" cx="310" cy="210" r="6"/>
+  <text x="310" y="246" class="strong" text-anchor="middle">Act</text>
+  <text x="310" y="282" class="note" text-anchor="middle">adopt, drop, rerun</text>
+  <rect class="period" x="366" y="196" width="298" height="28" rx="4"/>
+  <path class="loop" d="M380 200C416 112.2 524 112.2 560 200"/>
+  <polygon class="loop-head" points="560,200 560.5,192 554,194.7"/>
+  <circle class="ink-fill" cx="380" cy="210" r="6"/>
+  <text x="380" y="246" class="strong" text-anchor="middle">Plan</text>
+  <text x="380" y="264" class="note" text-anchor="middle">predict</text>
+  <circle class="ink-fill" cx="470" cy="210" r="6"/>
+  <text x="470" y="246" class="strong" text-anchor="middle">Do</text>
+  <text x="470" y="264" class="note" text-anchor="middle">small test</text>
+  <circle class="ink-fill" cx="560" cy="210" r="6"/>
+  <text x="560" y="246" class="strong" text-anchor="middle">Study</text>
+  <text x="560" y="264" class="note" text-anchor="middle">compare</text>
+  <circle class="ink-fill" cx="650" cy="210" r="6"/>
+  <text x="650" y="246" class="strong" text-anchor="middle">Act</text>
+  <text x="650" y="282" class="note" text-anchor="middle">adopt, drop, rerun</text>
+  <path class="loop" d="M310 203V94M310 94H380V197"/>
+  <polygon class="loop-head" points="380,203 383.5,195.8 376.5,195.8"/>
+  <path class="axis" d="M20 302L698 302"/>
+  <polygon class="axis-head" points="704,302 696.8,298.5 696.8,305.5"/>
+  <text x="704" y="319" class="note" text-anchor="end">time</text>
+</svg>

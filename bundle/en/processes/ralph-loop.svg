@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 462" data-pb-shows="time gate handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Ralph loop over four passes: each context starts empty, loads the plan and specifications, takes one task and is thrown away, while the files and commits stay</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="462"/>
+  <text x="20" y="24" class="strong">The context is thrown away after each task. The files stay.</text>
+  <text x="20" y="44" class="note">Schematic, sizes not measured. A thick bar is the fast checks.</text>
+  <path class="axis" d="M146 82L696 82"/>
+  <text x="696" y="75" class="note" text-anchor="end">context window full</text>
+  <path class="axis" d="M146 200L696 200"/>
+  <text x="20" y="140" class="strong">in the context</text>
+  <text x="20" y="158" class="strong">window</text>
+  <path class="work" d="M150 200L162 164.6L250 115.04H264"/>
+  <path class="ghost" d="M264 115.04V200"/>
+  <rect class="ink-fill" x="255" y="98.5" width="6" height="101.5"/>
+  <path class="work" d="M285 200L297 164.6L385 115.04H399"/>
+  <path class="ghost" d="M399 115.04V200"/>
+  <rect class="ink-fill" x="390" y="98.5" width="6" height="101.5"/>
+  <path class="work" d="M420 200L432 164.6L520 115.04H534"/>
+  <path class="ghost" d="M534 115.04V200"/>
+  <rect class="ink-fill" x="525" y="98.5" width="6" height="101.5"/>
+  <path class="work" d="M555 200L567 164.6L655 115.04H669"/>
+  <path class="ghost" d="M669 115.04V200"/>
+  <rect class="ink-fill" x="660" y="98.5" width="6" height="101.5"/>
+  <text x="168" y="193" class="note">load</text>
+  <text x="204" y="108" text-anchor="middle">task 1</text>
+  <text x="339" y="108" text-anchor="middle">task 2</text>
+  <text x="474" y="108" text-anchor="middle">task 3</text>
+  <text x="609" y="108" text-anchor="middle">task 4</text>
+  <text x="206" y="218" class="note" text-anchor="middle">pass 1</text>
+  <text x="341" y="218" class="note" text-anchor="middle">pass 2</text>
+  <text x="476" y="218" class="note" text-anchor="middle">pass 3</text>
+  <text x="611" y="218" class="note" text-anchor="middle">pass 4</text>
+  <path class="axis" d="M146 270L696 270"/>
+  <text x="20" y="268" class="strong">plan and specs</text>
+  <text x="20" y="286" class="note">read, then updated</text>
+  <path class="measure" d="M153 265L153 208"/>
+  <polygon class="ink-fill" points="153,202 149.5,209.2 156.5,209.2"/>
+  <path class="measure" d="M288 265L288 208"/>
+  <polygon class="ink-fill" points="288,202 284.5,209.2 291.5,209.2"/>
+  <path class="measure" d="M423 265L423 208"/>
+  <polygon class="ink-fill" points="423,202 419.5,209.2 426.5,209.2"/>
+  <path class="measure" d="M558 265L558 208"/>
+  <polygon class="ink-fill" points="558,202 554.5,209.2 561.5,209.2"/>
+  <path class="work" d="M146 320L696 320"/>
+  <text x="20" y="318" class="strong">commits</text>
+  <text x="20" y="336" class="note">when tests pass</text>
+  <path class="measure" d="M258 200L258 320"/>
+  <circle class="merge" cx="258" cy="270" r="6"/>
+  <circle class="commit" cx="258" cy="320" r="4.5"/>
+  <path class="measure" d="M393 200L393 320"/>
+  <circle class="merge" cx="393" cy="270" r="6"/>
+  <circle class="commit" cx="393" cy="320" r="4.5"/>
+  <path class="measure" d="M528 200L528 234"/>
+  <path class="reject" d="M522 237L534 249M522 249L534 237"/>
+  <path class="measure" d="M663 200L663 320"/>
+  <circle class="merge" cx="663" cy="270" r="6"/>
+  <circle class="commit" cx="663" cy="320" r="4.5"/>
+  <text x="520" y="247" class="note" text-anchor="end">rejected</text>
+  <path class="axis" d="M146 364L696 364"/>
+  <text x="20" y="362" class="strong">prompt file</text>
+  <text x="20" y="380" class="note">fed to every pass</text>
+  <circle class="commit" cx="555" cy="364" r="4.5"/>
+  <path class="measure" d="M555 394L555 378"/>
+  <polygon class="ink-fill" points="555,371 551.5,378.2 558.5,378.2"/>
+  <text x="696" y="410" class="note" text-anchor="end">a person watching the loop tunes the prompt</text>
+  <path class="axis" d="M146 434L698 434"/>
+  <polygon class="axis-head" points="704,434 696.8,430.5 696.8,437.5"/>
+  <text x="704" y="451" class="note" text-anchor="end">time</text>
+</svg>

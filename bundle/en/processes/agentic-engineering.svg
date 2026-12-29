@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" data-pb-shows="time handoff gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Agentic engineering: a person specifies, an agent writes and runs code in a loop, the person verifies, and lessons go into the instructions</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="450"/>
+  <text x="20" y="24" class="strong">The agent loops by itself; the person decides what counts as done.</text>
+  <text x="20" y="44" class="note">Schematic. Lengths are not measured. A bar is a check by the person.</text>
+  <text x="20" y="185" class="strong">person</text>
+  <text x="20" y="305" class="strong">agent</text>
+  <path class="ghost" d="M100 180L704 180"/>
+  <path class="ghost" d="M100 300L704 300"/>
+  <text x="120" y="140" text-anchor="middle">state the</text>
+  <text x="120" y="158" text-anchor="middle">problem</text>
+  <circle class="commit" cx="120" cy="180" r="4.5"/>
+  <path class="measure" d="M120 188L156 292"/>
+  <polygon class="ink-fill" points="156,292 156.9,284.1 150.4,286.3"/>
+  <circle class="commit" cx="170" cy="300" r="4.5"/>
+  <circle class="commit" cx="230" cy="300" r="4.5"/>
+  <path class="loop" d="M170 292C182 252.1 218 252.1 230 292"/>
+  <polygon class="loop-head" points="230,292 231.3,284.1 224.6,286.1"/>
+  <circle class="commit" cx="250" cy="300" r="4.5"/>
+  <circle class="commit" cx="310" cy="300" r="4.5"/>
+  <path class="loop" d="M250 292C262 252.1 298 252.1 310 292"/>
+  <polygon class="loop-head" points="310,292 311.3,284.1 304.6,286.1"/>
+  <circle class="commit" cx="330" cy="300" r="4.5"/>
+  <circle class="commit" cx="390" cy="300" r="4.5"/>
+  <path class="loop" d="M330 292C342 252.1 378 252.1 390 292"/>
+  <polygon class="loop-head" points="390,292 391.3,284.1 384.6,286.1"/>
+  <path class="work" d="M156 300L390 300"/>
+  <text x="280" y="328" class="on-work" text-anchor="middle">run tools in a loop: write, run, fix</text>
+  <path class="measure" d="M400 292L434 188"/>
+  <polygon class="ink-fill" points="434,188 428.5,193.8 435.1,195.9"/>
+  <rect class="ink-fill" x="437" y="162" width="6" height="36"/>
+  <text x="440" y="140" text-anchor="middle">read the diff,</text>
+  <text x="440" y="158" text-anchor="middle">run the tests</text>
+  <path class="measure" d="M452 188L476 292"/>
+  <polygon class="ink-fill" points="476,292 477.8,284.2 471,285.8"/>
+  <path class="work" d="M476 300L520 300"/>
+  <circle class="commit" cx="520" cy="300" r="4.5"/>
+  <text x="520" y="328" class="note" text-anchor="middle">fix</text>
+  <path class="measure" d="M528 292L552 188"/>
+  <polygon class="ink-fill" points="552,188 547,194.2 553.8,195.8"/>
+  <rect class="ink-fill" x="557" y="162" width="6" height="36"/>
+  <circle class="commit" cx="592" cy="180" r="4.5"/>
+  <text x="600" y="206" class="note">keep</text>
+  <path class="loop" d="M592 173V90M592 90H690V167"/>
+  <polygon class="loop-head" points="690,173 693.5,165.8 686.5,165.8"/>
+  <text x="704" y="80" class="on-loop" text-anchor="end">update instructions</text>
+  <text x="704" y="226" class="note" text-anchor="end">next task</text>
+  <path class="axis" d="M20 420L698 420"/>
+  <polygon class="axis-head" points="704,420 696.8,416.5 696.8,423.5"/>
+  <text x="704" y="437" class="note" text-anchor="end">time</text>
+</svg>

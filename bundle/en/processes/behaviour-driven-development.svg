@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" data-pb-shows="abstraction-level time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Behaviour-Driven Development: each example steps down from conversation to scenario to code, and goes back up when a question appears</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="370"/>
+  <text x="20" y="22" class="strong">One example at a time steps down three levels,</text>
+  <text x="20" y="40" class="strong">and back up when a question appears.</text>
+  <text x="20" y="56" class="note">Schematic. Lower levels are closer to running code.</text>
+  <rect class="period" x="170" y="76" width="530" height="56" rx="4"/>
+  <rect class="period" x="170" y="166" width="530" height="56" rx="4"/>
+  <rect class="period" x="170" y="256" width="530" height="56" rx="4"/>
+  <text x="20" y="100">Discovery</text>
+  <text x="20" y="118" class="note">talk it through</text>
+  <text x="20" y="190">Formulation</text>
+  <text x="20" y="208" class="note">write a scenario</text>
+  <text x="20" y="280">Automation</text>
+  <text x="20" y="298" class="note">test, then code</text>
+  <text x="186" y="73" class="note">example 1</text>
+  <polygon class="wait-fill" points="187,97 205,97 205,111 187,111"/>
+  <path class="work" d="M206 114L238 184"/>
+  <polygon class="commit" points="238,184 238.2,176 231.8,178.9"/>
+  <polygon class="wait-fill" points="237,187 255,187 255,201 237,201"/>
+  <path class="work" d="M254 204L282 274"/>
+  <polygon class="commit" points="282,274 282.6,266 276.1,268.6"/>
+  <polygon class="urgent-fill" points="288,276 296,284 288,292 280,284"/>
+  <path class="work" d="M298 284L318 284"/>
+  <polygon class="done-fill" points="319,277 333,277 333,291 319,291"/>
+  <path class="loop optional" d="M328 272L390 116"/>
+  <polygon class="loop-head" points="390,116 384.1,121.4 390.6,124"/>
+  <text x="370" y="73" class="note">a question: talk again</text>
+  <polygon class="wait-fill" points="391,97 409,97 409,111 391,111"/>
+  <path class="work" d="M410 114L442 184"/>
+  <polygon class="commit" points="442,184 442.2,176 435.8,178.9"/>
+  <polygon class="wait-fill" points="441,187 459,187 459,201 441,201"/>
+  <path class="work" d="M458 204L486 274"/>
+  <polygon class="commit" points="486,274 486.6,266 480.1,268.6"/>
+  <polygon class="urgent-fill" points="492,276 500,284 492,292 484,284"/>
+  <path class="work" d="M502 284L522 284"/>
+  <polygon class="done-fill" points="523,277 537,277 537,291 523,291"/>
+  <text x="548" y="73" class="note">next example</text>
+  <path class="ghost" d="M532 272L556 116"/>
+  <polygon class="axis-head" points="556,116 551.5,122.6 558.3,123.6"/>
+  <polygon class="wait-fill" points="551,97 569,97 569,111 551,111"/>
+  <path class="work" d="M570 114L602 184"/>
+  <polygon class="commit" points="602,184 602.2,176 595.8,178.9"/>
+  <polygon class="wait-fill" points="601,187 619,187 619,201 601,201"/>
+  <path class="work" d="M618 204L646 274"/>
+  <polygon class="commit" points="646,274 646.6,266 640.1,268.6"/>
+  <polygon class="urgent-fill" points="652,276 660,284 652,292 644,284"/>
+  <path class="work" d="M662 284L682 284"/>
+  <polygon class="done-fill" points="683,277 697,277 697,291 683,291"/>
+  <text x="284" y="328" class="on-urgent" text-anchor="middle">fails</text>
+  <text x="332" y="328" class="on-done" text-anchor="middle">passes</text>
+  <path class="axis" d="M170 346L694 346"/>
+  <polygon class="axis-head" points="700,346 692.8,342.5 692.8,349.5"/>
+  <text x="700" y="363" class="note" text-anchor="end">time</text>
+</svg>

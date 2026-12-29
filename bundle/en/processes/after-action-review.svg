@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>After action review: plan and action compared at once, with actions carried into the next plan</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="366"/>
+  <text x="20" y="24" class="strong">The review comes right after the action, and feeds the next plan.</text>
+  <text x="20" y="42" class="note">Schematic. The gap is what the group asks about.</text>
+  <circle class="ink-fill" cx="60" cy="200" r="6"/>
+  <path class="ghost" d="M60 200L340 200"/>
+  <path class="work" d="M60 200C200 200 200 264 340 264"/>
+  <path class="measure" d="M352 200L352 264"/>
+  <path class="measure" d="M346 200L358 200"/>
+  <path class="measure" d="M346 264L358 264"/>
+  <text x="200" y="188" text-anchor="middle">what was supposed to happen</text>
+  <text x="160" y="270" class="on-work" text-anchor="middle">what did happen</text>
+  <text x="372" y="232">the gap</text>
+  <text x="372" y="249" class="note">why?</text>
+  <circle class="ink-fill" cx="470" cy="200" r="6"/>
+  <text x="470" y="226" class="strong" text-anchor="middle">review</text>
+  <path class="ghost" d="M352 200L462 200"/>
+  <path class="loop" d="M478 200C520 200 540 150 580 150"/>
+  <path class="loop" d="M580 150L690 150"/>
+  <text x="690" y="138" class="on-loop" text-anchor="end">next plan</text>
+  <text x="690" y="170" class="note" text-anchor="end">repeat or change</text>
+  <path class="measure" d="M340 296H470M340 291V301M470 291V301"/>
+  <text x="405" y="318" class="note" text-anchor="middle">as short as possible</text>
+  <path class="axis" d="M20 342L698 342"/>
+  <polygon class="axis-head" points="704,342 696.8,338.5 696.8,345.5"/>
+  <text x="704" y="359" class="note" text-anchor="end">time</text>
+</svg>

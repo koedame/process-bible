@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" data-pb-shows="time gate handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Shape Up over two cycles: shaping runs beside building, a betting table in each cool-down decides what is built, and by default unfinished work gets no extension and returns to shaping</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="424"/>
+  <text x="20" y="24" class="strong">Work is shaped beside the building, then bet for one cycle.</text>
+  <text x="20" y="44" class="note">Schematic of two cycles. The projects and their number are illustrative.</text>
+  <text x="220" y="76" class="strong" text-anchor="middle">cycle 1</text>
+  <text x="364" y="76" class="strong" text-anchor="middle">cool-down</text>
+  <text x="508" y="76" class="strong" text-anchor="middle">cycle 2</text>
+  <text x="652" y="76" class="strong" text-anchor="middle">cool-down</text>
+  <rect class="period" x="113" y="204" width="214" height="112" rx="4"/>
+  <rect class="period" x="401" y="204" width="214" height="112" rx="4"/>
+  <text x="20" y="132">shaping</text>
+  <text x="20" y="150" class="note">senior group</text>
+  <text x="20" y="258">building</text>
+  <text x="20" y="276" class="note">small teams</text>
+  <path class="work" d="M116 130L350 130"/>
+  <text x="220" y="118" class="note" text-anchor="middle">shape possible bets</text>
+  <path class="work" d="M404 130L638 130"/>
+  <text x="548" y="118" class="note" text-anchor="middle">reshape, or shape anew</text>
+  <rect class="ink-fill" x="361" y="106" width="6" height="48"/>
+  <rect class="ink-fill" x="649" y="106" width="6" height="48"/>
+  <text x="364" y="98" class="note" text-anchor="middle">betting table</text>
+  <text x="652" y="98" class="note" text-anchor="middle">betting table</text>
+  <path class="measure" d="M368 138L403 233"/>
+  <polygon class="ink-fill" points="403,233 403.8,225 397.2,227.4"/>
+  <path class="work" d="M116 236L324 236"/>
+  <path class="done" d="M324 236L324 212"/>
+  <polygon class="done-fill" points="324,212 338,217 324,222"/>
+  <text x="220" y="224" class="note" text-anchor="middle">deployed by the end</text>
+  <path class="work" d="M404 236L612 236"/>
+  <path class="done" d="M612 236L612 212"/>
+  <polygon class="done-fill" points="612,212 626,217 612,222"/>
+  <path class="measure" d="M656 138L690 233"/>
+  <polygon class="ink-fill" points="690,233 690.8,225 684.3,227.4"/>
+  <path class="work" d="M116 290L320 290"/>
+  <path class="reject" d="M318 284L330 296M318 296L330 284"/>
+  <text x="220" y="309" class="note" text-anchor="middle">not finished: the circuit breaker</text>
+  <path class="measure" d="M330 284L470 137"/>
+  <polygon class="ink-fill" points="470,137 462.5,139.8 467.6,144.6"/>
+  <text x="452" y="172" class="note">no extension:</text>
+  <text x="452" y="189" class="note">back to shaping</text>
+  <path class="measure" d="M112 344H328M112 339V349M328 339V349"/>
+  <text x="220" y="366" class="note" text-anchor="middle">six weeks</text>
+  <path class="measure" d="M328 344H400M328 339V349M400 339V349"/>
+  <text x="364" y="366" class="note" text-anchor="middle">two weeks</text>
+  <text x="364" y="314" class="note" text-anchor="middle">bug fixes</text>
+  <text x="652" y="314" class="note" text-anchor="middle">bug fixes</text>
+  <text x="704" y="256" class="note" text-anchor="end">next cycle</text>
+  <path class="axis" d="M20 396L698 396"/>
+  <polygon class="axis-head" points="704,396 696.8,392.5 696.8,399.5"/>
+  <text x="704" y="413" class="note" text-anchor="end">time</text>
+</svg>

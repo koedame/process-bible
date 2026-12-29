@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" data-pb-shows="time abstraction-level handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>The 2012 Spotify description: squads in tribes, chapters and guilds cutting across them, and squads releasing on their own until a dependency makes one wait</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="530"/>
+  <text x="20" y="22" class="strong">Squads are built to release on their own;</text>
+  <text x="20" y="40" class="strong">chapters and guilds tie the same skills back together.</text>
+  <text x="20" y="58" class="note">Schematic of the 2012 description. Real squads, tribes and guilds differ in number and size.</text>
+  <polygon class="period" points="20,120 700,120 700,302 20,302"/>
+  <text x="28" y="131" class="note">Across the whole organization</text>
+  <polygon class="envelope" points="28,154 326,154 326,294 28,294"/>
+  <text x="40" y="284" class="strong">Tribe: squads in related areas</text>
+  <polygon class="card" points="44,178 124,178 124,256 44,256"/>
+  <text x="84" y="196" class="strong" text-anchor="middle">Squad</text>
+  <polygon class="card" points="138,178 218,178 218,256 138,256"/>
+  <text x="178" y="196" class="strong" text-anchor="middle">Squad</text>
+  <polygon class="card" points="232,178 312,178 312,256 232,256"/>
+  <text x="272" y="196" class="strong" text-anchor="middle">Squad</text>
+  <path class="loop" d="M84 232L178 232"/>
+  <circle class="commit" cx="84" cy="232" r="4.5"/>
+  <circle class="commit" cx="178" cy="232" r="4.5"/>
+  <polygon class="envelope" points="378,154 676,154 676,294 378,294"/>
+  <text x="390" y="284" class="strong">Another tribe</text>
+  <polygon class="card" points="394,178 474,178 474,256 394,256"/>
+  <text x="434" y="196" class="strong" text-anchor="middle">Squad</text>
+  <polygon class="card" points="488,178 568,178 568,256 488,256"/>
+  <text x="528" y="196" class="strong" text-anchor="middle">Squad</text>
+  <polygon class="card" points="582,178 662,178 662,256 582,256"/>
+  <text x="622" y="196" class="strong" text-anchor="middle">Squad</text>
+  <path class="loop" d="M434 232L622 232"/>
+  <circle class="commit" cx="434" cy="232" r="4.5"/>
+  <circle class="commit" cx="622" cy="232" r="4.5"/>
+  <text x="225" y="92" class="on-done" text-anchor="middle">Guild: anyone interested may join</text>
+  <path class="done" d="M84 138L622 138"/>
+  <path class="ghost" d="M84 138L84 178"/>
+  <circle class="commit" cx="84" cy="138" r="4.5"/>
+  <path class="ghost" d="M272 138L272 178"/>
+  <circle class="commit" cx="272" cy="138" r="4.5"/>
+  <path class="ghost" d="M434 138L434 178"/>
+  <circle class="commit" cx="434" cy="138" r="4.5"/>
+  <path class="ghost" d="M622 138L622 178"/>
+  <circle class="commit" cx="622" cy="138" r="4.5"/>
+  <text x="500" y="92" class="on-loop" text-anchor="middle">Chapter: one skill in one tribe</text>
+  <text x="500" y="108" class="note" text-anchor="middle">(its lead is line manager)</text>
+  <text x="20" y="326" class="strong">Over time: each squad releases when ready, unless it depends on another squad</text>
+  <text x="20" y="366">Squad A</text>
+  <path class="ghost" d="M92 362L692 362"/>
+  <text x="20" y="412">Squad B</text>
+  <path class="ghost" d="M92 408L692 408"/>
+  <text x="20" y="458">Squad C</text>
+  <path class="ghost" d="M92 454L692 454"/>
+  <path class="done" d="M150 362L150 340"/>
+  <polygon class="done-fill" points="150,340 164,345 150,350"/>
+  <path class="done" d="M260 362L260 340"/>
+  <polygon class="done-fill" points="260,340 274,345 260,350"/>
+  <path class="done" d="M395 362L395 340"/>
+  <polygon class="done-fill" points="395,340 409,345 395,350"/>
+  <path class="done" d="M520 362L520 340"/>
+  <polygon class="done-fill" points="520,340 534,345 520,350"/>
+  <path class="done" d="M640 362L640 340"/>
+  <polygon class="done-fill" points="640,340 654,345 640,350"/>
+  <path class="done" d="M200 408L200 386"/>
+  <polygon class="done-fill" points="200,386 214,391 200,396"/>
+  <path class="done" d="M340 408L340 386"/>
+  <polygon class="done-fill" points="340,386 354,391 340,396"/>
+  <path class="done" d="M600 408L600 386"/>
+  <polygon class="done-fill" points="600,386 614,391 600,396"/>
+  <path class="work" d="M130 454L270 454"/>
+  <path class="measure" d="M270 454L340 412"/>
+  <polygon class="ink-fill" points="340,412 332,412.7 335.6,418.7"/>
+  <text x="322" y="476" class="note" text-anchor="middle">needs a change from B</text>
+  <path class="wait" d="M270 454L540 454"/>
+  <text x="470" y="445" class="on-wait" text-anchor="middle">C waits</text>
+  <text x="540" y="476" class="note" text-anchor="middle">B delivers it</text>
+  <path class="measure" d="M520 412L540 451"/>
+  <polygon class="ink-fill" points="540,451 539.8,443 533.6,446.2"/>
+  <path class="done" d="M640 454L640 432"/>
+  <polygon class="done-fill" points="640,432 654,437 640,442"/>
+  <path class="axis" d="M92 496L694 496"/>
+  <polygon class="axis-head" points="700,496 692.8,492.5 692.8,499.5"/>
+  <text x="700" y="513" class="note" text-anchor="end">time</text>
+</svg>

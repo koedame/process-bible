@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" data-pb-shows="time handoff gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Vibe coding: every answer is run and accepted without reading it, compared with a loop where the change is read first</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="450"/>
+  <text x="20" y="24" class="strong">Look for the step where someone reads the change.</text>
+  <text x="20" y="44" class="note">Schematic. A dot is a change the model writes. Lengths are not measured.</text>
+  <text x="20" y="82" class="strong">Vibe coding: describe, accept all, run, paste errors back</text>
+  <text x="20" y="135">person</text>
+  <text x="20" y="205">model</text>
+  <path class="ghost" d="M90 130L700 130"/>
+  <path class="ghost" d="M90 200L700 200"/>
+  <path class="measure" d="M100 138L124 192"/>
+  <polygon class="ink-fill" points="124,192 124.3,184 117.9,186.8"/>
+  <circle class="commit" cx="132" cy="200" r="4.5"/>
+  <path class="measure" d="M140 192L164 138"/>
+  <polygon class="ink-fill" points="164,138 157.9,143.2 164.3,146"/>
+  <path class="measure" d="M220 138L244 192"/>
+  <polygon class="ink-fill" points="244,192 244.3,184 237.9,186.8"/>
+  <circle class="commit" cx="252" cy="200" r="4.5"/>
+  <path class="measure" d="M260 192L284 138"/>
+  <polygon class="ink-fill" points="284,138 277.9,143.2 284.3,146"/>
+  <path class="measure" d="M340 138L364 192"/>
+  <polygon class="ink-fill" points="364,192 364.3,184 357.9,186.8"/>
+  <circle class="commit" cx="372" cy="200" r="4.5"/>
+  <path class="measure" d="M380 192L404 138"/>
+  <polygon class="ink-fill" points="404,138 397.9,143.2 404.3,146"/>
+  <path class="measure" d="M460 138L484 192"/>
+  <polygon class="ink-fill" points="484,192 484.3,184 477.9,186.8"/>
+  <circle class="commit" cx="492" cy="200" r="4.5"/>
+  <path class="measure" d="M500 192L524 138"/>
+  <polygon class="ink-fill" points="524,138 517.9,143.2 524.3,146"/>
+  <path class="measure" d="M580 138L604 192"/>
+  <polygon class="ink-fill" points="604,192 604.3,184 597.9,186.8"/>
+  <circle class="commit" cx="612" cy="200" r="4.5"/>
+  <path class="measure" d="M620 192L644 138"/>
+  <polygon class="ink-fill" points="644,138 637.9,143.2 644.3,146"/>
+  <circle class="commit" cx="164" cy="130" r="4.5"/>
+  <circle class="commit" cx="284" cy="130" r="4.5"/>
+  <circle class="commit" cx="404" cy="130" r="4.5"/>
+  <circle class="commit" cx="524" cy="130" r="4.5"/>
+  <circle class="commit" cx="644" cy="130" r="4.5"/>
+  <text x="176" y="116" class="note">run it</text>
+  <text x="296" y="116" class="note">error back</text>
+  <text x="536" y="116" class="note">run it again</text>
+  <text x="20" y="262" class="strong">For comparison: each change is read and tested first</text>
+  <text x="20" y="315">person</text>
+  <text x="20" y="385">model</text>
+  <path class="ghost" d="M90 310L700 310"/>
+  <path class="ghost" d="M90 380L700 380"/>
+  <path class="measure" d="M100 318L124 372"/>
+  <polygon class="ink-fill" points="124,372 124.3,364 117.9,366.8"/>
+  <circle class="commit" cx="132" cy="380" r="4.5"/>
+  <path class="measure" d="M140 372L164 318"/>
+  <polygon class="ink-fill" points="164,318 157.9,323.2 164.3,326"/>
+  <rect class="ink-fill" x="187" y="294" width="6" height="32"/>
+  <circle class="commit" cx="220" cy="310" r="4.5"/>
+  <path class="measure" d="M260 318L284 372"/>
+  <polygon class="ink-fill" points="284,372 284.3,364 277.9,366.8"/>
+  <circle class="commit" cx="292" cy="380" r="4.5"/>
+  <path class="measure" d="M300 372L324 318"/>
+  <polygon class="ink-fill" points="324,318 317.9,323.2 324.3,326"/>
+  <rect class="ink-fill" x="347" y="294" width="6" height="32"/>
+  <path class="reject" d="M375.5 305.5L384.5 314.5M375.5 314.5L384.5 305.5"/>
+  <path class="measure" d="M420 318L444 372"/>
+  <polygon class="ink-fill" points="444,372 444.3,364 437.9,366.8"/>
+  <circle class="commit" cx="452" cy="380" r="4.5"/>
+  <path class="measure" d="M460 372L484 318"/>
+  <polygon class="ink-fill" points="484,318 477.9,323.2 484.3,326"/>
+  <rect class="ink-fill" x="507" y="294" width="6" height="32"/>
+  <circle class="commit" cx="540" cy="310" r="4.5"/>
+  <text x="190" y="286" class="note" text-anchor="middle">read</text>
+  <text x="350" y="286" class="note" text-anchor="middle">read: discard</text>
+  <text x="510" y="286" class="note" text-anchor="middle">read: keep</text>
+  <path class="axis" d="M20 420L698 420"/>
+  <polygon class="axis-head" points="704,420 696.8,416.5 696.8,423.5"/>
+  <text x="704" y="437" class="note" text-anchor="end">time in one session</text>
+</svg>

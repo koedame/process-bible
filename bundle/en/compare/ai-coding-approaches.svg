@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" data-pb-shows="time gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Vibe coding, spec-driven development and agentic engineering: what a person checks, and when, on the same change</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="510"/>
+  <text x="20" y="24" class="strong">Look at where a person first reads something, and how often after that.</text>
+  <text x="20" y="44" class="note">Schematic. One example change, the same writing in each row. A bar is a check by a person.</text>
+  <path class="measure" d="M140 86H324M140 81V91M324 81V91"/>
+  <text x="235" y="76" class="note" text-anchor="middle">before code exists</text>
+  <path class="measure" d="M330 86H570M330 81V91M570 81V91"/>
+  <text x="450" y="76" class="note" text-anchor="middle">the agent writes the code</text>
+  <text x="16" y="158" class="strong">Vibe coding</text>
+  <circle class="commit" cx="140" cy="160" r="4.5"/>
+  <path class="ghost" d="M140 160L330 160"/>
+  <path class="work" d="M330 160L570 160"/>
+  <path class="loop" d="M140 152C226 106.8 484 106.8 570 152"/>
+  <polygon class="loop-head" points="570,152 565.2,145.6 562,151.7"/>
+  <text x="360" y="110" class="on-loop" text-anchor="middle">first check: run the result</text>
+  <circle class="ink-fill" cx="570" cy="160" r="6"/>
+  <text x="570" y="194" class="note" text-anchor="middle">run, accept</text>
+  <text x="450" y="194" class="note" text-anchor="middle">no change is read</text>
+  <text x="16" y="288" class="strong">Spec-driven</text>
+  <text x="16" y="306" class="strong">development</text>
+  <circle class="commit" cx="140" cy="290" r="4.5"/>
+  <path class="ghost" d="M140 290L330 290"/>
+  <path class="work" d="M330 290L570 290"/>
+  <path class="loop" d="M140 270C149.6 243.4 178.4 243.4 188 270"/>
+  <polygon class="loop-head" points="188,270 188.8,262 182.3,264.4"/>
+  <text x="196" y="252" class="on-loop">first check</text>
+  <rect class="ink-fill" x="185" y="274" width="6" height="32"/>
+  <text x="188" y="324" class="note" text-anchor="middle">spec</text>
+  <rect class="ink-fill" x="235" y="274" width="6" height="32"/>
+  <text x="238" y="324" class="note" text-anchor="middle">plan</text>
+  <rect class="ink-fill" x="285" y="274" width="6" height="32"/>
+  <text x="288" y="324" class="note" text-anchor="middle">tasks</text>
+  <rect class="ink-fill" x="407" y="274" width="6" height="32"/>
+  <text x="410" y="324" class="note" text-anchor="middle">change 1</text>
+  <rect class="ink-fill" x="487" y="274" width="6" height="32"/>
+  <text x="490" y="324" class="note" text-anchor="middle">change 2</text>
+  <rect class="ink-fill" x="567" y="274" width="6" height="32"/>
+  <text x="570" y="324" class="note" text-anchor="middle">change 3</text>
+  <text x="16" y="418" class="strong">Agentic</text>
+  <text x="16" y="436" class="strong">engineering</text>
+  <circle class="commit" cx="140" cy="420" r="4.5"/>
+  <path class="ghost" d="M140 420L330 420"/>
+  <path class="work" d="M330 420L570 420"/>
+  <path class="loop" d="M140 400C169.6 368.1 258.4 368.1 288 400"/>
+  <polygon class="loop-head" points="288,400 285.7,392.4 280.6,397.1"/>
+  <text x="214" y="364" class="on-loop" text-anchor="middle">first check</text>
+  <rect class="ink-fill" x="285" y="404" width="6" height="32"/>
+  <text x="288" y="454" class="note" text-anchor="middle">plan</text>
+  <text x="450" y="454" class="note" text-anchor="middle">the agent runs and fixes</text>
+  <rect class="ink-fill" x="567" y="404" width="6" height="32"/>
+  <text x="570" y="454" class="note" text-anchor="middle">diff, tests</text>
+  <circle class="commit" cx="610" cy="420" r="4.5"/>
+  <path class="work" d="M570 420L610 420"/>
+  <path class="loop" d="M610 413V370M610 370H690V407"/>
+  <polygon class="loop-head" points="690,413 693.5,405.8 686.5,405.8"/>
+  <text x="704" y="360" class="on-loop" text-anchor="end">update instructions</text>
+  <text x="704" y="454" class="note" text-anchor="end">next task</text>
+  <path class="axis" d="M20 482L698 482"/>
+  <polygon class="axis-head" points="704,482 696.8,478.5 696.8,485.5"/>
+  <text x="704" y="499" class="note" text-anchor="end">one change, from request on</text>
+</svg>

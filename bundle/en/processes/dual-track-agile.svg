@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Dual-track agile: uneven discovery loops feed later delivery cycles, and releases feed later discovery</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="470"/>
+  <text x="20" y="24" class="strong">Two rhythms side by side: short, uneven loops above and regular cycles below.</text>
+  <text x="20" y="42" class="note">Schematic. One team does both kinds of work. Lengths and counts are not targets.</text>
+  <text x="20" y="80" class="strong">Discovery: each arc is one learning loop, ending in a decision</text>
+  <text x="20" y="98" class="note">a cross is an idea dropped or changed</text>
+  <path class="loop" d="M40 174C50.4 130.5 81.6 130.5 92 174"/>
+  <polygon class="loop-head" points="92,174 93.7,166.2 86.9,167.8"/>
+  <path class="reject" d="M87.5 182.5L96.5 191.5M87.5 191.5L96.5 182.5"/>
+  <path class="loop" d="M205 174C214.8 131.9 244.2 131.9 254 174"/>
+  <polygon class="loop-head" points="254,174 255.8,166.2 249,167.8"/>
+  <path class="reject" d="M249.5 182.5L258.5 191.5M249.5 191.5L258.5 182.5"/>
+  <path class="loop" d="M270 174C278 136.2 302 136.2 310 174"/>
+  <polygon class="loop-head" points="310,174 311.9,166.2 305.1,167.7"/>
+  <path class="reject" d="M305.5 182.5L314.5 191.5M305.5 191.5L314.5 182.5"/>
+  <path class="loop" d="M396 174C404 136.2 428 136.2 436 174"/>
+  <polygon class="loop-head" points="436,174 437.9,166.2 431.1,167.7"/>
+  <path class="reject" d="M431.5 182.5L440.5 191.5M431.5 191.5L440.5 182.5"/>
+  <path class="loop" d="M460 174C466.4 140.1 485.6 140.1 492 174"/>
+  <polygon class="loop-head" points="492,174 494.1,166.3 487.2,167.6"/>
+  <path class="reject" d="M487.5 182.5L496.5 191.5M487.5 191.5L496.5 182.5"/>
+  <path class="loop" d="M650 174C659.2 133.4 686.8 133.4 696 174"/>
+  <polygon class="loop-head" points="696,174 697.8,166.2 691,167.7"/>
+  <path class="reject" d="M691.5 182.5L700.5 191.5M691.5 191.5L700.5 182.5"/>
+  <path class="loop" d="M104 174C121.2 114.2 172.8 114.2 190 174"/>
+  <polygon class="loop-head" points="190,174 191.4,166.1 184.7,168"/>
+  <path class="loop" d="M190 181V218H230V315"/>
+  <polygon class="loop-head" points="230,321 233.5,313.8 226.5,313.8"/>
+  <circle class="ink-fill" cx="190" cy="174" r="6"/>
+  <path class="loop" d="M320 174C334 121.9 376 121.9 390 174"/>
+  <polygon class="loop-head" points="390,174 391.5,166.1 384.8,167.9"/>
+  <path class="loop" d="M390 181V218H420V315"/>
+  <polygon class="loop-head" points="420,321 423.5,313.8 416.5,313.8"/>
+  <circle class="ink-fill" cx="390" cy="174" r="6"/>
+  <path class="loop" d="M504 174C520 117.1 568 117.1 584 174"/>
+  <polygon class="loop-head" points="584,174 585.4,166.1 578.7,168"/>
+  <path class="loop" d="M584 181V218H610V315"/>
+  <polygon class="loop-head" points="610,321 613.5,313.8 606.5,313.8"/>
+  <circle class="ink-fill" cx="584" cy="174" r="6"/>
+  <path class="work" d="M40 326L696 326"/>
+  <path class="loop" d="M40 326C78 389.8 192 389.8 230 326"/>
+  <polygon class="loop-head" points="230,326 223.3,330.4 229.3,334"/>
+  <path class="loop" d="M230 326C268 389.8 382 389.8 420 326"/>
+  <polygon class="loop-head" points="420,326 413.3,330.4 419.3,334"/>
+  <path class="loop" d="M420 326C458 389.8 572 389.8 610 326"/>
+  <polygon class="loop-head" points="610,326 603.3,330.4 609.3,334"/>
+  <circle class="ink-fill" cx="230" cy="326" r="6"/>
+  <circle class="ink-fill" cx="420" cy="326" r="6"/>
+  <circle class="ink-fill" cx="610" cy="326" r="6"/>
+  <path class="done" d="M432 326L432 300"/>
+  <polygon class="done-fill" points="432,300 446,305 432,310"/>
+  <path class="done" d="M622 326L622 300"/>
+  <polygon class="done-fill" points="622,300 636,305 622,310"/>
+  <circle class="ink-fill" cx="40" cy="326" r="6"/>
+  <path class="loop" d="M460 326V183"/>
+  <polygon class="loop-head" points="460,177 456.5,184.2 463.5,184.2"/>
+  <path class="loop" d="M650 326V183"/>
+  <polygon class="loop-head" points="650,177 646.5,184.2 653.5,184.2"/>
+  <text x="222" y="244" class="on-loop" text-anchor="end">a tested idea</text>
+  <text x="222" y="261" class="on-loop" text-anchor="end">is built later</text>
+  <text x="468" y="262" class="on-loop">what shipped</text>
+  <text x="468" y="279" class="on-loop">raises questions</text>
+  <text x="20" y="412" class="strong">Delivery: each arc is one cycle; a flag is a release, which not every cycle has</text>
+  <path class="axis" d="M20 444L698 444"/>
+  <polygon class="axis-head" points="704,444 696.8,440.5 696.8,447.5"/>
+  <text x="704" y="461" class="note" text-anchor="end">time</text>
+</svg>

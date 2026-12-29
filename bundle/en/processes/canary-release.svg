@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Canary release: the share on the new version grows in checked steps and can return to zero</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="380"/>
+  <text x="20" y="24" class="strong">The new version earns more traffic one checked step at a time.</text>
+  <text x="20" y="44" class="note">Schematic. Bar height is the share of traffic on the new version.</text>
+  <path class="ghost" d="M100 100L690 100"/>
+  <text x="20" y="104" class="note">all traffic</text>
+  <text x="20" y="274" class="note">none</text>
+  <path class="axis" d="M100 270L690 270"/>
+  <polygon class="commit" points="110,270 110,256 220,256 220,270"/>
+  <text x="165" y="290" class="note" text-anchor="middle">a few</text>
+  <polygon class="commit" points="260,270 260,219 370,219 370,270"/>
+  <text x="315" y="290" class="note" text-anchor="middle">more</text>
+  <polygon class="commit" points="410,270 410,168 520,168 520,270"/>
+  <text x="465" y="290" class="note" text-anchor="middle">most</text>
+  <polygon class="commit" points="560,270 560,100 670,100 670,270"/>
+  <text x="615" y="290" class="note" text-anchor="middle">all</text>
+  <rect class="ink-fill" x="237" y="214" width="6" height="56"/>
+  <rect class="ink-fill" x="387" y="214" width="6" height="56"/>
+  <rect class="ink-fill" x="537" y="214" width="6" height="56"/>
+  <text x="240" y="204" class="note" text-anchor="middle">compare</text>
+  <path class="loop back" d="M390 298C321 343.2 114 327.2 45 282"/>
+  <polygon class="loop-head back" points="45,282 49.1,288.9 52.9,283"/>
+  <text x="400" y="326" class="note">a failed check sends all traffic back</text>
+  <path class="axis" d="M100 352L684 352"/>
+  <polygon class="axis-head" points="690,352 682.8,348.5 682.8,355.5"/>
+  <text x="690" y="369" class="note" text-anchor="end">time</text>
+</svg>

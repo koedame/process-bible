@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" data-pb-shows="time gate divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Stage-Gate®: stages grow costlier over time, and a gate before each one stops some work</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="450"/>
+  <text x="20" y="24" class="strong">Each gate decides whether to pay for a larger stage.</text>
+  <text x="20" y="44" class="note">Schematic. Block height stands for money at stake. A cross is work stopped at a gate.</text>
+  <rect class="period" x="126" y="270" width="102" height="30" rx="4"/>
+  <text x="177" y="322" class="note" text-anchor="middle">Concept</text>
+  <rect class="period" x="240" y="245" width="102" height="55" rx="4"/>
+  <text x="291" y="322" class="note" text-anchor="middle">Business case</text>
+  <rect class="period" x="354" y="200" width="102" height="100" rx="4"/>
+  <text x="405" y="322" class="note" text-anchor="middle">Development</text>
+  <rect class="period" x="468" y="160" width="102" height="140" rx="4"/>
+  <text x="519" y="322" class="note" text-anchor="middle">Testing</text>
+  <rect class="period" x="582" y="120" width="102" height="180" rx="4"/>
+  <text x="633" y="322" class="note" text-anchor="middle">Launch</text>
+  <rect class="ink-fill" x="117" y="262" width="6" height="38"/>
+  <text x="120" y="252" class="note" text-anchor="middle">gate 1</text>
+  <rect class="ink-fill" x="231" y="237" width="6" height="63"/>
+  <text x="234" y="227" class="note" text-anchor="middle">gate 2</text>
+  <rect class="ink-fill" x="345" y="192" width="6" height="108"/>
+  <text x="348" y="182" class="note" text-anchor="middle">gate 3</text>
+  <rect class="ink-fill" x="459" y="152" width="6" height="148"/>
+  <text x="462" y="142" class="note" text-anchor="middle">gate 4</text>
+  <rect class="ink-fill" x="573" y="112" width="6" height="188"/>
+  <text x="576" y="102" class="note" text-anchor="middle">gate 5</text>
+  <path class="reject" d="M115.5 307.5L124.5 316.5M115.5 316.5L124.5 307.5"/>
+  <path class="reject" d="M115.5 319.5L124.5 328.5M115.5 328.5L124.5 319.5"/>
+  <path class="reject" d="M115.5 331.5L124.5 340.5M115.5 340.5L124.5 331.5"/>
+  <path class="reject" d="M115.5 343.5L124.5 352.5M115.5 352.5L124.5 343.5"/>
+  <path class="reject" d="M229.5 307.5L238.5 316.5M229.5 316.5L238.5 307.5"/>
+  <path class="reject" d="M229.5 319.5L238.5 328.5M229.5 328.5L238.5 319.5"/>
+  <path class="reject" d="M229.5 331.5L238.5 340.5M229.5 340.5L238.5 331.5"/>
+  <path class="reject" d="M343.5 307.5L352.5 316.5M343.5 316.5L352.5 307.5"/>
+  <path class="reject" d="M343.5 319.5L352.5 328.5M343.5 328.5L352.5 319.5"/>
+  <path class="reject" d="M457.5 307.5L466.5 316.5M457.5 316.5L466.5 307.5"/>
+  <text x="20" y="200">many ideas,</text>
+  <text x="20" y="218">little money</text>
+  <text x="20" y="386" class="on-urgent">Stopped at gates: ideas first, projects later.</text>
+  <path class="axis" d="M20 408L698 408"/>
+  <polygon class="axis-head" points="704,408 696.8,404.5 696.8,411.5"/>
+  <text x="704" y="425" class="note" text-anchor="end">time</text>
+</svg>

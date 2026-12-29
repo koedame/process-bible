@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 396" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Earned value: planned value, earned value and actual cost compared at one date</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="396"/>
+  <text x="20" y="24" class="strong">At one date, three amounts of money give two gaps.</text>
+  <text x="20" y="42" class="note">Schematic. The curves and values are invented.</text>
+  <path class="axis" d="M60 338L60 70"/>
+  <text x="68" y="76" class="note">money</text>
+  <path class="loop" d="M60 338C220 320 320 230 430 190"/>
+  <path class="urgent" d="M60 338C200 310 300 170 430 130"/>
+  <path class="done" d="M60 338C230 330 330 290 430 250"/>
+  <path class="axis" d="M430 112L430 338"/>
+  <text x="430" y="102" text-anchor="middle">today</text>
+  <path class="measure" d="M416 130L416 250"/>
+  <path class="measure" d="M410 130L422 130"/>
+  <path class="measure" d="M410 250L422 250"/>
+  <text x="406" y="96" class="on-urgent" text-anchor="end">cost variance:</text>
+  <text x="406" y="113" class="note" text-anchor="end">earned minus spent</text>
+  <path class="measure" d="M444 190L444 250"/>
+  <path class="measure" d="M438 190L450 190"/>
+  <path class="measure" d="M438 250L450 250"/>
+  <text x="458" y="217" class="on-loop">schedule variance:</text>
+  <text x="458" y="234" class="note">earned minus planned</text>
+  <text x="250" y="130" class="on-urgent" text-anchor="end">actual cost</text>
+  <text x="458" y="192" class="on-loop">planned value</text>
+  <text x="458" y="259" class="on-done">earned value</text>
+  <path class="axis" d="M60 368L698 368"/>
+  <polygon class="axis-head" points="704,368 696.8,364.5 696.8,371.5"/>
+  <text x="704" y="385" class="note" text-anchor="end">time</text>
+</svg>

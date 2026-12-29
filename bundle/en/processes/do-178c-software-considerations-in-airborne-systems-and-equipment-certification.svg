@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>DO-178C: four reviews named by FAA Order 8110.49 (2003) look in as planning, development and verification data mature, and the objectives to satisfy grow from Level D to Level A</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="470"/>
+  <text x="20" y="24" class="strong">Reviews look in as data matures; the software level sets how much to show.</text>
+  <text x="20" y="44" class="note">Schematic time. Reviews: FAA Order 8110.49 (2003), for DO-178B;</text>
+  <text x="20" y="60" class="note">a project may combine them or need more.</text>
+  <path class="work" d="M130 88L215 88"/>
+  <text x="20" y="93">planning</text>
+  <path class="work" d="M215 122L465 122"/>
+  <text x="20" y="127">development</text>
+  <path class="work" d="M290 156L620 156"/>
+  <text x="20" y="161">verification</text>
+  <rect class="ink-fill" x="222" y="68" width="6" height="112"/>
+  <text x="225" y="198" class="strong" text-anchor="middle">SOI #1</text>
+  <text x="225" y="216" class="note" text-anchor="middle">plans mostly</text>
+  <text x="225" y="232" class="note" text-anchor="middle">complete</text>
+  <rect class="ink-fill" x="357" y="68" width="6" height="112"/>
+  <text x="360" y="198" class="strong" text-anchor="middle">SOI #2</text>
+  <text x="360" y="216" class="note" text-anchor="middle">≥50% of development</text>
+  <text x="360" y="232" class="note" text-anchor="middle">data (typical)</text>
+  <rect class="ink-fill" x="505" y="68" width="6" height="112"/>
+  <text x="508" y="198" class="strong" text-anchor="middle">SOI #3</text>
+  <text x="508" y="216" class="note" text-anchor="middle">≥50% of verification</text>
+  <text x="508" y="232" class="note" text-anchor="middle">data (typical)</text>
+  <rect class="ink-fill" x="647" y="68" width="6" height="112"/>
+  <text x="650" y="198" class="strong" text-anchor="middle">SOI #4</text>
+  <text x="650" y="216" class="note" text-anchor="middle">final build</text>
+  <text x="650" y="232" class="note" text-anchor="middle">verified</text>
+  <path class="axis" d="M130 250L698 250"/>
+  <polygon class="axis-head" points="704,250 696.8,246.5 696.8,253.5"/>
+  <text x="704" y="267" class="note" text-anchor="end">time</text>
+  <text x="20" y="292" class="strong">DO-178C objectives by level, as a 2025 preprint counts them</text>
+  <text x="20" y="327">Level D</text>
+  <text x="20" y="343" class="note">minor</text>
+  <path class="measure" d="M150 322H228M150 317V327M228 317V327"/>
+  <text x="240" y="327" class="strong">26</text>
+  <text x="150" y="343" class="note">code tested against high-level requirements</text>
+  <text x="20" y="365">Level C</text>
+  <text x="20" y="381" class="note">major</text>
+  <path class="measure" d="M150 360H336M150 355V365M336 355V365"/>
+  <text x="348" y="365" class="strong">62</text>
+  <text x="150" y="381" class="note">+ low-level requirements, statement coverage</text>
+  <text x="20" y="403">Level B</text>
+  <text x="20" y="419" class="note">hazardous</text>
+  <path class="measure" d="M150 398H357M150 393V403M357 393V403"/>
+  <text x="369" y="403" class="strong">69</text>
+  <text x="150" y="419" class="note">+ decision coverage, more independence</text>
+  <text x="20" y="441">Level A</text>
+  <text x="20" y="457" class="note">catastrophic</text>
+  <path class="measure" d="M150 436H363M150 431V441M363 431V441"/>
+  <text x="375" y="441" class="strong">71</text>
+  <text x="150" y="457" class="note">+ MC/DC coverage</text>
+  <text x="700" y="327" class="note" text-anchor="end">Level E: none</text>
+</svg>

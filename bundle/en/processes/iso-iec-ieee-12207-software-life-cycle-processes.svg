@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Editions of ISO/IEC/IEEE 15288 and 12207 on one time axis, linked at 2008 and from 15288 of 2015 to 12207 of 2017</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="316"/>
+  <text x="20" y="24" class="strong">The software standard and the system standard were brought into line.</text>
+  <text x="20" y="44" class="note">Editions only. The 2002 and 2004 amendments to 12207 are not shown.</text>
+  <text x="20" y="110">15288</text>
+  <text x="20" y="127" class="note">for systems</text>
+  <text x="20" y="220">12207</text>
+  <text x="20" y="237" class="note">for software</text>
+  <path class="work" d="M275.5 112L700 112"/>
+  <path class="work" d="M160 222L700 222"/>
+  <circle class="commit" cx="275.5" cy="112" r="4.5"/>
+  <text x="275.5" y="98" text-anchor="middle">2002</text>
+  <circle class="commit" cx="374.5" cy="112" r="4.5"/>
+  <text x="374.5" y="98" text-anchor="middle">2008</text>
+  <circle class="commit" cx="490" cy="112" r="4.5"/>
+  <text x="490" y="98" text-anchor="middle">2015</text>
+  <circle class="commit" cx="622" cy="112" r="4.5"/>
+  <text x="622" y="98" text-anchor="middle">2023</text>
+  <circle class="commit" cx="160" cy="222" r="4.5"/>
+  <text x="160" y="248" text-anchor="middle">1995</text>
+  <circle class="commit" cx="374.5" cy="222" r="4.5"/>
+  <text x="374.5" y="248" text-anchor="middle">2008</text>
+  <circle class="commit" cx="523" cy="222" r="4.5"/>
+  <text x="523" y="248" text-anchor="middle">2017</text>
+  <circle class="commit" cx="671.5" cy="222" r="4.5"/>
+  <text x="671.5" y="248" text-anchor="middle">2026</text>
+  <path class="measure" d="M374.5 119L374.5 215"/>
+  <text x="364.5" y="163" text-anchor="end">harmonized for</text>
+  <text x="364.5" y="180" text-anchor="end">concurrent use</text>
+  <path class="measure" d="M490 118L520 214"/>
+  <polygon class="ink-fill" points="520,214 521.2,206.1 514.5,208.2"/>
+  <text x="531" y="155">12207:2017 has the</text>
+  <text x="531" y="172">same process structure</text>
+  <text x="531" y="189">as 15288:2015</text>
+  <path class="axis" d="M20 292L698 292"/>
+  <polygon class="axis-head" points="704,292 696.8,288.5 696.8,295.5"/>
+  <text x="704" y="309" class="note" text-anchor="end">time</text>
+</svg>

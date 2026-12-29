@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" data-pb-shows="time handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>ResearchOps: studies start and end, while participants, rules and past findings stay and pass from one study to the next</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="428"/>
+  <text x="20" y="24" class="strong">Studies start and end. What ResearchOps keeps is there for the next one.</text>
+  <text x="20" y="43" class="note">Schematic. Two studies stand for many; widths are not durations.</text>
+  <text x="20" y="135">Research</text>
+  <rect class="period" x="100" y="84" width="220" height="72" rx="4"/>
+  <text x="108" y="102" class="note">study 1</text>
+  <path class="work" d="M114 130L306 130"/>
+  <circle class="ink-fill" cx="126" cy="130" r="6"/>
+  <text x="126" y="151" class="note" text-anchor="middle">plan</text>
+  <circle class="ink-fill" cx="202" cy="130" r="6"/>
+  <text x="202" y="151" class="note" text-anchor="middle">sessions</text>
+  <circle class="ink-fill" cx="284" cy="130" r="6"/>
+  <text x="284" y="151" class="note" text-anchor="middle">findings</text>
+  <rect class="period" x="430" y="84" width="220" height="72" rx="4"/>
+  <text x="438" y="102" class="note">study 2</text>
+  <path class="work" d="M444 130L636 130"/>
+  <circle class="ink-fill" cx="456" cy="130" r="6"/>
+  <text x="456" y="151" class="note" text-anchor="middle">plan</text>
+  <circle class="ink-fill" cx="532" cy="130" r="6"/>
+  <text x="532" y="151" class="note" text-anchor="middle">sessions</text>
+  <circle class="ink-fill" cx="614" cy="130" r="6"/>
+  <text x="614" y="151" class="note" text-anchor="middle">findings</text>
+  <text x="20" y="305">ResearchOps</text>
+  <path class="done" d="M120 278L690 278"/>
+  <text x="402" y="302" class="on-done">panel, consent, tools</text>
+  <path class="done" d="M120 334L690 334"/>
+  <text x="690" y="356" class="on-done" text-anchor="end">research library, with a named owner</text>
+  <path class="measure" d="M202 274L202 162"/>
+  <polygon class="ink-fill" points="202,162 198.5,169.2 205.5,169.2"/>
+  <path class="measure" d="M532 274L532 162"/>
+  <polygon class="ink-fill" points="532,162 528.5,169.2 535.5,169.2"/>
+  <text x="192" y="214" class="note" text-anchor="end">people, consent form</text>
+  <text x="522" y="214" class="note" text-anchor="end">the same again</text>
+  <path class="measure" d="M284 162L284 328"/>
+  <polygon class="ink-fill" points="284,328 287.5,320.8 280.5,320.8"/>
+  <rect class="card" x="294" y="330" width="20" height="14" rx="3"/>
+  <rect class="card" x="297" y="325" width="20" height="14" rx="3"/>
+  <path class="measure" d="M614 162L614 328"/>
+  <polygon class="ink-fill" points="614,328 617.5,320.8 610.5,320.8"/>
+  <path class="measure" d="M330 328L452 162"/>
+  <polygon class="ink-fill" points="452,162 444.9,165.7 450.5,169.9"/>
+  <text x="340" y="184" class="note">what study 1</text>
+  <text x="340" y="200" class="note">found</text>
+  <path class="axis" d="M20 400L698 400"/>
+  <polygon class="axis-head" points="704,400 696.8,396.5 696.8,403.5"/>
+  <text x="704" y="417" class="note" text-anchor="end">time</text>
+</svg>

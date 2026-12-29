@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 424" data-pb-shows="time feedback-delay gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Lean UX: hypotheses are sorted by risk and value, and the risky, valuable ones go through short test cycles</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="424"/>
+  <text x="20" y="24" class="strong">Only a risky, valuable idea goes to a test, and each wait for an answer is short.</text>
+  <text x="20" y="42" class="note">Schematic. Sorting: 2021 canvas post. Weekly testing, the ideal in the 2011 article.</text>
+  <rect class="period" x="206" y="178" width="122" height="100" rx="4"/>
+  <text x="267" y="316" class="note" text-anchor="middle">week 1</text>
+  <rect class="period" x="334" y="178" width="122" height="100" rx="4"/>
+  <text x="395" y="316" class="note" text-anchor="middle">week 2</text>
+  <rect class="period" x="462" y="178" width="122" height="100" rx="4"/>
+  <text x="523" y="316" class="note" text-anchor="middle">week 3</text>
+  <rect class="card" x="36" y="238" width="62" height="22" rx="3"/>
+  <rect class="card" x="39" y="233" width="62" height="22" rx="3"/>
+  <rect class="card" x="42" y="228" width="62" height="22" rx="3"/>
+  <rect class="card" x="45" y="223" width="62" height="22" rx="3"/>
+  <text x="20" y="280" class="on-wait">hypotheses</text>
+  <path class="work" d="M112 244L176 244"/>
+  <rect class="ink-fill" x="173" y="102" width="6" height="276"/>
+  <text x="176" y="72" text-anchor="middle">sort by</text>
+  <text x="176" y="89" text-anchor="middle">risk and value</text>
+  <path class="work" d="M176 132L400 132"/>
+  <path class="done" d="M400 132L400 98"/>
+  <polygon class="done-fill" points="400,98 414,103 400,108"/>
+  <text x="200" y="122">high value, low risk</text>
+  <text x="424" y="122">build, ship and measure</text>
+  <path class="work" d="M176 244L562 244"/>
+  <text x="214" y="267">high risk, high value</text>
+  <circle class="ink-fill" cx="218" cy="244" r="6"/>
+  <path class="loop" d="M218 237C235.6 189.1 288.4 189.1 306 237"/>
+  <polygon class="loop-head" points="306,237 306.8,229 300.2,231.4"/>
+  <circle class="ink-fill" cx="306" cy="244" r="6"/>
+  <circle class="ink-fill" cx="346" cy="244" r="6"/>
+  <path class="loop" d="M346 237C363.6 189.1 416.4 189.1 434 237"/>
+  <polygon class="loop-head" points="434,237 434.8,229 428.2,231.4"/>
+  <circle class="ink-fill" cx="434" cy="244" r="6"/>
+  <circle class="ink-fill" cx="474" cy="244" r="6"/>
+  <path class="loop" d="M474 237C491.6 189.1 544.4 189.1 562 237"/>
+  <polygon class="loop-head" points="562,237 562.8,229 556.2,231.4"/>
+  <circle class="ink-fill" cx="562" cy="244" r="6"/>
+  <path class="loop" d="M306 237V188M306 188H346V231"/>
+  <polygon class="loop-head" points="346,237 349.5,229.8 342.5,229.8"/>
+  <path class="loop" d="M434 237V188M434 188H474V231"/>
+  <polygon class="loop-head" points="474,237 477.5,229.8 470.5,229.8"/>
+  <text x="214" y="294" class="note">prototype</text>
+  <text x="286" y="294" class="note">customers try it</text>
+  <text x="360" y="174" class="on-loop">what was learned shapes the next one</text>
+  <text x="700" y="214" text-anchor="end">holds: next risk</text>
+  <text x="700" y="280" text-anchor="end">fails: pivot or kill</text>
+  <path class="ghost" d="M176 356L300 356"/>
+  <path class="reject" d="M301.5 351.5L310.5 360.5M301.5 360.5L310.5 351.5"/>
+  <text x="200" y="346">low value</text>
+  <text x="322" y="361" class="note">not tested</text>
+  <path class="axis" d="M20 392L698 392"/>
+  <polygon class="axis-head" points="704,392 696.8,388.5 696.8,395.5"/>
+  <text x="704" y="409" class="note" text-anchor="end">time</text>
+</svg>

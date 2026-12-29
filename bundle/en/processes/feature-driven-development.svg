@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" data-pb-shows="time gate branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Feature-Driven Development: three processes first, then feature teams design and build small sets of features past two inspections</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="484"/>
+  <text x="20" y="24" class="strong">Model, list and plan first; then each set of features passes two inspections.</text>
+  <text x="20" y="44" class="note">Schematic: durations are illustrative. Two feature teams are shown.</text>
+  <rect class="period" x="20" y="132" width="70" height="268" rx="4"/>
+  <rect class="period" x="92" y="132" width="66" height="268" rx="4"/>
+  <rect class="period" x="160" y="132" width="64" height="268" rx="4"/>
+  <text x="55" y="152" class="note" text-anchor="middle">1</text>
+  <text x="55" y="169" class="note" text-anchor="middle">overall</text>
+  <text x="55" y="186" class="note" text-anchor="middle">model</text>
+  <text x="125" y="152" class="note" text-anchor="middle">2</text>
+  <text x="125" y="169" class="note" text-anchor="middle">features</text>
+  <text x="125" y="186" class="note" text-anchor="middle">list</text>
+  <text x="192" y="152" class="note" text-anchor="middle">3</text>
+  <text x="192" y="169" class="note" text-anchor="middle">plan by</text>
+  <text x="192" y="186" class="note" text-anchor="middle">feature</text>
+  <text x="20" y="422" class="note">at the start of the project</text>
+  <text x="232" y="82" class="on-work">object model: designs keep adding content</text>
+  <path class="work" d="M55 112L700 112"/>
+  <circle class="ink-fill" cx="55" cy="112" r="6"/>
+  <path class="measure" d="M312 200L312 119"/>
+  <polygon class="ink-fill" points="312,119 308.5,126.2 315.5,126.2"/>
+  <path class="measure" d="M528 200L528 119"/>
+  <polygon class="ink-fill" points="528,119 524.5,126.2 531.5,126.2"/>
+  <text x="326" y="142" class="note">design by feature,</text>
+  <text x="326" y="159" class="note">then build by feature</text>
+  <text x="322" y="184" class="note">design inspection</text>
+  <text x="402" y="236" class="note" text-anchor="end">code inspection</text>
+  <text x="246" y="204" class="note">team A</text>
+  <text x="246" y="272" class="note">team B</text>
+  <circle class="ink-fill" cx="240" cy="214" r="6"/>
+  <path class="work" d="M240 214L400 214"/>
+  <rect class="ink-fill" x="309" y="202" width="6" height="24"/>
+  <rect class="ink-fill" x="397" y="202" width="6" height="24"/>
+  <path class="work" d="M400 214C420 214 420 346 440 346"/>
+  <circle class="merge" cx="440" cy="346" r="6"/>
+  <circle class="ink-fill" cx="470" cy="214" r="6"/>
+  <path class="work" d="M470 214L612 214"/>
+  <rect class="ink-fill" x="525" y="202" width="6" height="24"/>
+  <rect class="ink-fill" x="609" y="202" width="6" height="24"/>
+  <path class="work" d="M612 214C632 214 632 346 652 346"/>
+  <circle class="merge" cx="652" cy="346" r="6"/>
+  <circle class="ink-fill" cx="240" cy="282" r="6"/>
+  <path class="work" d="M240 282L356 282"/>
+  <rect class="ink-fill" x="303" y="270" width="6" height="24"/>
+  <rect class="ink-fill" x="353" y="270" width="6" height="24"/>
+  <path class="work" d="M356 282C372 282 372 346 388 346"/>
+  <circle class="merge" cx="388" cy="346" r="6"/>
+  <circle class="ink-fill" cx="448" cy="282" r="6"/>
+  <path class="work" d="M448 282L580 282"/>
+  <rect class="ink-fill" x="503" y="270" width="6" height="24"/>
+  <rect class="ink-fill" x="577" y="270" width="6" height="24"/>
+  <path class="work" d="M580 282C599 282 599 346 618 346"/>
+  <circle class="merge" cx="618" cy="346" r="6"/>
+  <path class="done" d="M240 346L700 346"/>
+  <text x="700" y="366" class="on-done" text-anchor="end">main build</text>
+  <circle class="ink-fill" cx="270" cy="388" r="6"/>
+  <circle class="ink-fill" cx="350" cy="388" r="6"/>
+  <circle class="ink-fill" cx="430" cy="388" r="6"/>
+  <circle class="ink-fill" cx="510" cy="388" r="6"/>
+  <circle class="ink-fill" cx="590" cy="388" r="6"/>
+  <circle class="ink-fill" cx="670" cy="388" r="6"/>
+  <text x="700" y="412" class="note" text-anchor="end">weekly release meeting</text>
+  <path class="measure" d="M240 424H400M240 419V429M400 419V429"/>
+  <text x="410" y="428" class="note">a feature takes 2 weeks at most</text>
+  <path class="axis" d="M20 454L698 454"/>
+  <polygon class="axis-head" points="704,454 696.8,450.5 696.8,457.5"/>
+  <text x="704" y="471" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { catalog, layerGroups, problemGroups } from '../lib/catalog.js';
+import { websiteData } from '../lib/jsonld.js';
+import { MORE_SECTIONS, SITE_NAME } from '../lib/urls.js';
+import { TYPES } from '../../../tools/lib/schema.js';
+
+const data = catalog();
+const count = (n, one) => `${n} ${one}${n === 1 ? '' : one.endsWith('s') ? 'es' : 's'}`;
+---
+<Base title={SITE_NAME} description={data.description} path="/" jsonLd={[websiteData(data.description)]}>
+  <div class="hero">
+    <h1>{SITE_NAME}</h1>
+    <p class="lede">{data.description}</p>
+    <p>Each claim cites a public source or says that it is our reading.</p>
+  </div>
+  <section aria-labelledby="choose">
+    <h2 id="choose">Choose for your situation</h2>
+    <p><a href="/choose/">Say what is going wrong and what your work is like</a>. The processes that speak to it are listed with their reasons and sources.</p>
+  </section>
+  <section aria-labelledby="with-agent">
+    <h2 id="with-agent">Ask through your AI agent</h2>
+    <p>An agent connected to the catalog can look up a process, compare several and fetch a starter kit. In Claude Code:</p>
+    <pre><code>claude mcp add --transport http process-bible https://process-bible.koeda.me/mcp</code></pre>
+    <p>Or <a href="/skill/process-bible.zip">download the skill</a>. <a href="/for-agents/">Other agents, the tools and the Markdown pages</a>.</p>
+  </section>
+  <section aria-labelledby="going-wrong">
+    <h2 id="going-wrong">What is going wrong?</h2>
+    <p>Start from the problem. Each group lists situations in the words teams use, and the processes that answer them.</p>
+    <ul class="index-list two">
+      {problemGroups(data).filter((g) => g.pages.length).map((group) => (
+        <li><a href={`/problems/#${group.key}`}>{group.title}</a> <span class="meta">{count(group.pages.length, 'problem')}</span></li>
+      ))}
+    </ul>
+  </section>
+  <section aria-labelledby="by-layer">
+    <h2 id="by-layer">Browse by layer</h2>
+    <p>A layer is the part of the work a process organizes.</p>
+    <ul class="index-list two">
+      {layerGroups(data).filter((g) => g.pages.length).map((group) => (
+        <li><a href={`/processes/?layer=${group.key}`}>{group.title}</a> <span class="meta">{count(group.pages.length, 'process')}</span></li>
+      ))}
+    </ul>
+  </section>
+  {MORE_SECTIONS.filter(([section]) => data.sections[section].length).map(([section, title]) => (
+    <section aria-labelledby={`more-${section}`}>
+      <h2 id={`more-${section}`}>{title}</h2>
+      <p>{TYPES[section].description}</p>
+      <ul class="index-list two">{data.sections[section].map((page) => <li><a href={`/${section}/${page.id}/`}>{page.title}</a></li>)}</ul>
+    </section>
+  ))}
+  <section aria-labelledby="own-ai">
+    <h2 id="own-ai">Use it from your own AI</h2>
+    <p>Every page has a Markdown version, and <a href="/llms.txt">llms.txt</a> lists them. <a href="/for-agents/">How to use the catalog with an agent</a>.</p>
+  </section>
+</Base>

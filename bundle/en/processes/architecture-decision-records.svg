@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time relation" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Architecture decision records: a superseded record stays beside the one that replaces it, unlike a page edited in place</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">A reversed decision is marked, not erased, so a newcomer sees why.</text>
+  <text x="20" y="44" class="note">Schematic. The records, their number and the newcomer are invented.</text>
+  <text x="20" y="84" class="strong">One record per decision</text>
+  <text x="20" y="135">ADR 1</text>
+  <text x="20" y="185">ADR 2</text>
+  <text x="20" y="235">ADR 3</text>
+  <path class="work" d="M180 130L440 130"/>
+  <path class="ghost" d="M440 130L690 130"/>
+  <path class="work" d="M290 180L690 180"/>
+  <path class="work" d="M440 230L690 230"/>
+  <circle class="ink-fill" cx="180" cy="130" r="6"/>
+  <circle class="ink-fill" cx="290" cy="180" r="6"/>
+  <circle class="ink-fill" cx="440" cy="230" r="6"/>
+  <path class="measure" d="M440 222L440 134"/>
+  <polygon class="ink-fill" points="440,134 436.5,141.2 443.5,141.2"/>
+  <text x="192" y="118" class="note">in force</text>
+  <text x="452" y="118" class="note">superseded by ADR 3, still there</text>
+  <text x="452" y="218" class="note">the new decision</text>
+  <circle class="ink-fill" cx="640" cy="130" r="6"/>
+  <circle class="ink-fill" cx="640" cy="180" r="6"/>
+  <circle class="ink-fill" cx="640" cy="230" r="6"/>
+  <text x="700" y="258" text-anchor="end">newcomer reads all three</text>
+  <text x="20" y="304" class="strong">One page edited in place</text>
+  <path class="work" d="M180 340L440 340"/>
+  <path class="work" d="M440 340L690 340"/>
+  <circle class="ink-fill" cx="180" cy="340" r="6"/>
+  <path class="reject" d="M433 333L447 347M433 347L447 333"/>
+  <circle class="ink-fill" cx="640" cy="340" r="6"/>
+  <text x="440" y="368" text-anchor="middle">old choice and reason overwritten</text>
+  <text x="640" y="326" text-anchor="middle">why this?</text>
+  <path class="axis" d="M20 408L698 408"/>
+  <polygon class="axis-head" points="704,408 696.8,404.5 696.8,411.5"/>
+  <text x="704" y="425" class="note" text-anchor="end">time in the project</text>
+</svg>

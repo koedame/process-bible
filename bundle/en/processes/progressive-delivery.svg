@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 394" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Progressive delivery: a change widens from a small audience to everyone through checks</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="394"/>
+  <text x="20" y="24" class="strong">The audience for a change widens only after a check.</text>
+  <text x="20" y="44" class="note">Schematic. Block height stands for the number of users who get the new version.</text>
+  <polygon class="commit" points="90,165 200,165 200,195 90,195"/>
+  <text x="145" y="296" class="note" text-anchor="middle">internal users</text>
+  <polygon class="commit" points="250,140 360,140 360,220 250,220"/>
+  <text x="305" y="296" class="note" text-anchor="middle">one region</text>
+  <polygon class="commit" points="410,115 520,115 520,245 410,245"/>
+  <text x="465" y="296" class="note" text-anchor="middle">more regions</text>
+  <polygon class="commit" points="570,90 680,90 680,270 570,270"/>
+  <text x="625" y="296" class="note" text-anchor="middle">everyone</text>
+  <path class="measure" d="M200 180L250 180"/>
+  <rect class="ink-fill" x="222" y="156" width="6" height="48"/>
+  <path class="measure" d="M360 180L410 180"/>
+  <rect class="ink-fill" x="382" y="156" width="6" height="48"/>
+  <path class="measure" d="M520 180L570 180"/>
+  <rect class="ink-fill" x="542" y="156" width="6" height="48"/>
+  <text x="225" y="146" class="note" text-anchor="middle">check</text>
+  <path class="loop back" d="M385 308C317 353.2 113 353.2 45 308"/>
+  <polygon class="loop-head back" points="45,308 49.1,314.9 52.9,309.1"/>
+  <text x="45" y="296" class="note" text-anchor="middle">old version</text>
+  <text x="395" y="338" class="note">a poor result returns users to the old version</text>
+  <path class="axis" d="M90 370L684 370"/>
+  <polygon class="axis-head" points="690,370 682.8,366.5 682.8,373.5"/>
+  <text x="690" y="387" class="note" text-anchor="end">time</text>
+</svg>

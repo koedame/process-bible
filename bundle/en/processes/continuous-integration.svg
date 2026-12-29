@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 376" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Continuous Integration: daily merges compared with one long branch</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="376"/>
+  <text x="20" y="24" class="strong">Merging daily keeps each piece of integration small.</text>
+  <text x="20" y="44" class="note">Schematic. The same days in both rows.</text>
+  <text x="20" y="84">developer A</text>
+  <text x="20" y="124">mainline</text>
+  <text x="20" y="164">developer B</text>
+  <path class="work" d="M130 120L700 120"/>
+  <path class="work" d="M140 120C155 120 155 80 170 80"/>
+  <path class="work" d="M170 80L210 80"/>
+  <path class="work" d="M210 80C225 80 225 120 240 120"/>
+  <circle class="merge" cx="240" cy="120" r="6"/>
+  <path class="work" d="M280 120C295 120 295 80 310 80"/>
+  <path class="work" d="M310 80L350 80"/>
+  <path class="work" d="M350 80C365 80 365 120 380 120"/>
+  <circle class="merge" cx="380" cy="120" r="6"/>
+  <path class="work" d="M420 120C435 120 435 80 450 80"/>
+  <path class="work" d="M450 80L490 80"/>
+  <path class="work" d="M490 80C505 80 505 120 520 120"/>
+  <circle class="merge" cx="520" cy="120" r="6"/>
+  <path class="work" d="M560 120C575 120 575 80 590 80"/>
+  <path class="work" d="M590 80L630 80"/>
+  <path class="work" d="M630 80C645 80 645 120 660 120"/>
+  <circle class="merge" cx="660" cy="120" r="6"/>
+  <path class="work" d="M200 120C215 120 215 160 230 160"/>
+  <path class="work" d="M230 160L270 160"/>
+  <path class="work" d="M270 160C285 160 285 120 300 120"/>
+  <circle class="merge" cx="300" cy="120" r="6"/>
+  <path class="work" d="M340 120C355 120 355 160 370 160"/>
+  <path class="work" d="M370 160L410 160"/>
+  <path class="work" d="M410 160C425 160 425 120 440 120"/>
+  <circle class="merge" cx="440" cy="120" r="6"/>
+  <path class="work" d="M480 120C495 120 495 160 510 160"/>
+  <path class="work" d="M510 160L550 160"/>
+  <path class="work" d="M550 160C565 160 565 120 580 120"/>
+  <circle class="merge" cx="580" cy="120" r="6"/>
+  <text x="130" y="190" class="note">each merge to mainline is built and tested</text>
+  <text x="20" y="254">mainline</text>
+  <text x="20" y="300">long branch</text>
+  <path class="work" d="M130 250L700 250"/>
+  <path class="work" d="M140 250C160 250 160 296 180 296"/>
+  <path class="work" d="M180 296L500 296"/>
+  <path class="work" d="M500 296C520 296 520 250 540 250"/>
+  <circle class="merge" cx="540" cy="250" r="6"/>
+  <text x="340" y="286" class="note" text-anchor="middle">nothing combined yet</text>
+  <path class="loop" d="M556 234L562 230L566 238L570 230L574 238L578 230L582 238L586 230L590 238L594 230L598 238L602 230L606 238L610 230L614 238L618 230L622 238L626 230L630 238L634 230L638 238L642 230L646 238L650 230L654 238L658 230L662 238L666 230L670 238L674 230L678 238L690 234"/>
+  <path class="measure" d="M540 272H696M540 267V277M696 267V277"/>
+  <text x="618" y="294" class="on-loop" text-anchor="middle">integration at the end</text>
+  <path class="axis" d="M130 340L694 340"/>
+  <polygon class="axis-head" points="700,340 692.8,336.5 692.8,343.5"/>
+  <text x="700" y="357" class="note" text-anchor="end">time</text>
+</svg>

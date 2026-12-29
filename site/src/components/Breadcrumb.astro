@@ -1,0 +1,8 @@
+---
+const { trail } = Astro.props;
+---
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol>
+    {trail.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+  </ol>
+</nav>

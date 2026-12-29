@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Manifesto for Agile Software Development: working software delivered often is judged soon, delivered once it is judged late</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">Delivering working software often shortens the wait before anyone can judge it.</text>
+  <text x="20" y="44" class="note">Schematic. The same stretch of time, with two ways of delivering.</text>
+  <text x="40" y="76" class="on-loop strong">Delivered once, at the end</text>
+  <path class="work" d="M40 190L680 190"/>
+  <path class="loop" d="M40 182C168 99.5 552 99.5 680 182"/>
+  <polygon class="loop-head" points="680,182 675.8,175.2 672.1,181"/>
+  <text x="360" y="144" class="on-loop" text-anchor="middle">one long wait</text>
+  <circle class="ink-fill" cx="40" cy="190" r="6"/>
+  <path class="done" d="M680 190L680 152"/>
+  <polygon class="done-fill" points="680,152 694,157 680,162"/>
+  <circle class="ink-fill" cx="200" cy="190" r="6"/>
+  <circle class="ink-fill" cx="360" cy="190" r="6"/>
+  <circle class="ink-fill" cx="520" cy="190" r="6"/>
+  <text x="120" y="214" class="note" text-anchor="middle">requirements</text>
+  <text x="280" y="214" class="note" text-anchor="middle">design</text>
+  <text x="440" y="214" class="note" text-anchor="middle">code</text>
+  <text x="600" y="214" class="note" text-anchor="middle">test</text>
+  <text x="40" y="248" class="on-loop strong">Delivered every couple of weeks to months, as the principles ask</text>
+  <path class="work" d="M40 338L680 338"/>
+  <path class="loop" d="M40 330C56 282.1 104 282.1 120 330"/>
+  <polygon class="loop-head" points="120,330 121,322.1 114.4,324.3"/>
+  <path class="loop" d="M120 330C136 282.1 184 282.1 200 330"/>
+  <polygon class="loop-head" points="200,330 201,322.1 194.4,324.3"/>
+  <path class="loop" d="M200 330C216 282.1 264 282.1 280 330"/>
+  <polygon class="loop-head" points="280,330 281,322.1 274.4,324.3"/>
+  <path class="loop" d="M280 330C296 282.1 344 282.1 360 330"/>
+  <polygon class="loop-head" points="360,330 361,322.1 354.4,324.3"/>
+  <path class="loop" d="M360 330C376 282.1 424 282.1 440 330"/>
+  <polygon class="loop-head" points="440,330 441,322.1 434.4,324.3"/>
+  <path class="loop" d="M440 330C456 282.1 504 282.1 520 330"/>
+  <polygon class="loop-head" points="520,330 521,322.1 514.4,324.3"/>
+  <path class="loop" d="M520 330C536 282.1 584 282.1 600 330"/>
+  <polygon class="loop-head" points="600,330 601,322.1 594.4,324.3"/>
+  <path class="loop" d="M600 330C616 282.1 664 282.1 680 330"/>
+  <polygon class="loop-head" points="680,330 681,322.1 674.4,324.3"/>
+  <circle class="ink-fill" cx="40" cy="338" r="6"/>
+  <path class="done" d="M120 338L120 308"/>
+  <polygon class="done-fill" points="120,308 134,313 120,318"/>
+  <path class="done" d="M200 338L200 308"/>
+  <polygon class="done-fill" points="200,308 214,313 200,318"/>
+  <path class="done" d="M280 338L280 308"/>
+  <polygon class="done-fill" points="280,308 294,313 280,318"/>
+  <path class="done" d="M360 338L360 308"/>
+  <polygon class="done-fill" points="360,308 374,313 360,318"/>
+  <path class="done" d="M440 338L440 308"/>
+  <polygon class="done-fill" points="440,308 454,313 440,318"/>
+  <path class="done" d="M520 338L520 308"/>
+  <polygon class="done-fill" points="520,308 534,313 520,318"/>
+  <path class="done" d="M600 338L600 308"/>
+  <polygon class="done-fill" points="600,308 614,313 600,318"/>
+  <path class="done" d="M680 338L680 308"/>
+  <polygon class="done-fill" points="680,308 694,313 680,318"/>
+  <text x="40" y="362" class="note">each delivery is judged when it arrives, and a changed requirement goes into the next</text>
+  <path class="measure" d="M120 388H200M120 383V393M200 383V393"/>
+  <text x="210" y="392" class="note">shorter is preferred</text>
+  <path class="axis" d="M20 414L698 414"/>
+  <polygon class="axis-head" points="704,414 696.8,410.5 696.8,417.5"/>
+  <text x="704" y="431" class="note" text-anchor="end">time</text>
+</svg>

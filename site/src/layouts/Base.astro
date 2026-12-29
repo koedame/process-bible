@@ -1,0 +1,100 @@
+---
+import '@fontsource-variable/source-serif-4/wght.css';
+import '../styles/global.css';
+import 'virtual:figures.css';
+import { absolute, markdownUrl, SITE_NAME } from '../lib/urls.js';
+
+const { title, description, path, markdown = true, jsonLd = [], noindex = false } = Astro.props;
+const fullTitle = path === '/' ? `${SITE_NAME}: ways of working, what they solve and what they do not` : `${title} · ${SITE_NAME}`;
+const image = absolute('/og.png');
+const nav = [
+  ['/choose/', 'Choose'],
+  ['/processes/', 'Processes'],
+  ['/problems/', 'Problems'],
+  ['/ai/', 'AI era'],
+  ['/map/', 'Map'],
+  ['/for-agents/', 'For agents'],
+  ['/about/', 'About'],
+];
+const report = 'https://github.com/koedame/security/security/advisories/new';
+const reportError = 'https://github.com/koedame/process-bible/issues/new/choose';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={absolute(path)} />}
+    {markdown && <link rel="alternate" type="text/markdown" href={markdownUrl(path)} />}
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={path === '/' ? SITE_NAME : title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={absolute(path)} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Process Bible: an arc from the point where work is planned to the point where it is judged" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {jsonLd.map((data) => <script is:inline type="application/ld+json" set:html={JSON.stringify(data).replaceAll('<', '\\u003c')} />)}
+    <script is:inline src="/search.js" defer></script>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-current={path === '/' ? 'page' : undefined}>
+          <svg viewBox="0 0 32 20" width="32" height="20" aria-hidden="true" focusable="false">
+            <path d="M4 16C8 1 22 1 27 13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="4" cy="16" r="3" fill="currentColor" />
+            <path d="M28 11l4 5-4 4-4-4z" fill="currentColor" />
+          </svg>
+          {SITE_NAME}
+        </a>
+        <nav aria-label="Main">
+          <ul>
+            {nav.map(([href, label]) => (
+              <li><a href={href} aria-current={path === href ? 'page' : path.startsWith(href) ? 'true' : undefined}>{label}</a></li>
+            ))}
+          </ul>
+        </nav>
+        <button type="button" class="search-open" data-search-open hidden>Search</button>
+      </div>
+    </header>
+    <main id="content" class="wrap" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <ul>
+          <li><a href={reportError}>Report an error</a></li>
+          <li><a href={report}>Report a security issue</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/THIRD-PARTY-NOTICES.txt">Third-party notices</a></li>
+          <li>Text and figures: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></li>
+        </ul>
+        <p>Not affiliated with or endorsed by the owners of the methods and products named here. Their names may be trademarks: see the <a href="/about/#trademarks">trademark notices</a>.</p>
+      </div>
+    </footer>
+    <dialog class="search" data-search aria-labelledby="search-title">
+      <div class="search-head">
+        <h2 id="search-title">Search</h2>
+        <button type="button" data-search-close>Close</button>
+      </div>
+      <label for="search-input">A process, another name for it, or what is going wrong</label>
+      <input id="search-input" type="search" autocomplete="off" spellcheck="false" />
+      <p class="search-status" role="status"></p>
+      <ul class="search-results"></ul>
+    </dialog>
+  </body>
+</html>

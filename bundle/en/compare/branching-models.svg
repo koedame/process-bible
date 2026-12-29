@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 648" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Four branching models with the same three changes and the same two release days: the places each change passes on the way to users</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="648"/>
+  <text x="20" y="24" class="strong">The same work and the same release days. What differs is the way to users.</text>
+  <text x="20" y="44" class="note">Schematic, invented days. A, B and C are ready on days 1.5, 3 and 7.</text>
+  <text x="20" y="62" class="note">Upright lines: the release days, 5 and 10. Flags: users get the changes.</text>
+  <text x="20" y="92" class="strong">Trunk-Based Development</text>
+  <text x="250" y="92" class="note">B: one merge into the trunk, then a release branch is cut</text>
+  <path class="axis" d="M410 102L410 184"/>
+  <path class="axis" d="M670 102L670 184"/>
+  <text x="20" y="126" class="note">release</text>
+  <text x="20" y="158" class="note">trunk</text>
+  <path class="work" d="M150 154L670 154"/>
+  <text x="20" y="188" class="note">branches</text>
+  <path class="work" d="M170.8 154C180.8 154 180.8 184 190.8 184"/>
+  <path class="work" d="M190.8 184L208 184"/>
+  <path class="work" d="M208 184C218 184 218 154 228 154"/>
+  <circle class="commit" cx="199.4" cy="184" r="4.5"/>
+  <circle class="merge" cx="228" cy="154" r="6"/>
+  <text x="199.4" y="204" class="note" text-anchor="middle">A</text>
+  <path class="work" d="M243.6 154C253.6 154 253.6 184 263.6 184"/>
+  <path class="work" d="M263.6 184L286 184"/>
+  <path class="work" d="M286 184C296 184 296 154 306 154"/>
+  <circle class="commit" cx="274.8" cy="184" r="4.5"/>
+  <circle class="merge" cx="306" cy="154" r="6"/>
+  <text x="274.8" y="204" class="strong" text-anchor="middle">B</text>
+  <path class="work" d="M441.2 154C451.2 154 451.2 184 461.2 184"/>
+  <path class="work" d="M461.2 184L494 184"/>
+  <path class="work" d="M494 184C504 184 504 154 514 154"/>
+  <circle class="commit" cx="477.6" cy="184" r="4.5"/>
+  <circle class="merge" cx="514" cy="154" r="6"/>
+  <text x="477.6" y="204" class="note" text-anchor="middle">C</text>
+  <path class="work" d="M358 154C368 154 368 122 378 122"/>
+  <path class="work" d="M378 122L410 122"/>
+  <path class="done" d="M410 116L410 98"/>
+  <polygon class="done-fill" points="410,98 424,103 410,108"/>
+  <path class="work" d="M618 154C628 154 628 122 638 122"/>
+  <path class="work" d="M638 122L670 122"/>
+  <path class="done" d="M670 116L670 98"/>
+  <polygon class="done-fill" points="670,98 684,103 670,108"/>
+  <path class="wait" d="M306 144H358L378 113H407"/>
+  <text x="312" y="131" class="on-wait">B waits</text>
+  <text x="20" y="228" class="strong">GitHub Flow</text>
+  <text x="250" y="228" class="note">B: one merge, deployed at once. The release days do not hold it.</text>
+  <path class="ghost" d="M410 238L410 292"/>
+  <path class="ghost" d="M670 238L670 292"/>
+  <text x="20" y="266" class="note">main</text>
+  <path class="work" d="M150 262L670 262"/>
+  <text x="20" y="296" class="note">branches</text>
+  <path class="work" d="M170.8 262C180.8 262 180.8 292 190.8 292"/>
+  <path class="work" d="M190.8 292L208 292"/>
+  <path class="work" d="M208 292C218 292 218 262 228 262"/>
+  <circle class="commit" cx="199.4" cy="292" r="4.5"/>
+  <circle class="merge" cx="228" cy="262" r="6"/>
+  <text x="199.4" y="312" class="note" text-anchor="middle">A</text>
+  <path class="work" d="M243.6 262C253.6 262 253.6 292 263.6 292"/>
+  <path class="work" d="M263.6 292L286 292"/>
+  <path class="work" d="M286 292C296 292 296 262 306 262"/>
+  <circle class="commit" cx="274.8" cy="292" r="4.5"/>
+  <circle class="merge" cx="306" cy="262" r="6"/>
+  <text x="274.8" y="312" class="strong" text-anchor="middle">B</text>
+  <path class="work" d="M441.2 262C451.2 262 451.2 292 461.2 292"/>
+  <path class="work" d="M461.2 292L494 292"/>
+  <path class="work" d="M494 292C504 292 504 262 514 262"/>
+  <circle class="commit" cx="477.6" cy="292" r="4.5"/>
+  <circle class="merge" cx="514" cy="262" r="6"/>
+  <text x="477.6" y="312" class="note" text-anchor="middle">C</text>
+  <path class="done" d="M228 256L228 238"/>
+  <polygon class="done-fill" points="228,238 242,243 228,248"/>
+  <path class="done" d="M306 256L306 238"/>
+  <polygon class="done-fill" points="306,238 320,243 306,248"/>
+  <path class="done" d="M514 256L514 238"/>
+  <polygon class="done-fill" points="514,238 528,243 514,248"/>
+  <text x="20" y="336" class="strong">GitLab Flow, production branch</text>
+  <text x="284" y="336" class="note">B: merged into main, later merged into production</text>
+  <path class="axis" d="M410 346L410 428"/>
+  <path class="axis" d="M670 346L670 428"/>
+  <text x="20" y="370" class="note">production</text>
+  <path class="work" d="M150 366L670 366"/>
+  <text x="20" y="402" class="note">main</text>
+  <path class="work" d="M150 398L670 398"/>
+  <text x="20" y="432" class="note">branches</text>
+  <path class="work" d="M170.8 398C180.8 398 180.8 428 190.8 428"/>
+  <path class="work" d="M190.8 428L208 428"/>
+  <path class="work" d="M208 428C218 428 218 398 228 398"/>
+  <circle class="commit" cx="199.4" cy="428" r="4.5"/>
+  <circle class="merge" cx="228" cy="398" r="6"/>
+  <text x="199.4" y="448" class="note" text-anchor="middle">A</text>
+  <path class="work" d="M243.6 398C253.6 398 253.6 428 263.6 428"/>
+  <path class="work" d="M263.6 428L286 428"/>
+  <path class="work" d="M286 428C296 428 296 398 306 398"/>
+  <circle class="commit" cx="274.8" cy="428" r="4.5"/>
+  <circle class="merge" cx="306" cy="398" r="6"/>
+  <text x="274.8" y="448" class="strong" text-anchor="middle">B</text>
+  <path class="work" d="M441.2 398C451.2 398 451.2 428 461.2 428"/>
+  <path class="work" d="M461.2 428L494 428"/>
+  <path class="work" d="M494 428C504 428 504 398 514 398"/>
+  <circle class="commit" cx="477.6" cy="428" r="4.5"/>
+  <circle class="merge" cx="514" cy="398" r="6"/>
+  <text x="477.6" y="448" class="note" text-anchor="middle">C</text>
+  <path class="work" d="M380 398C395 398 395 366 410 366"/>
+  <circle class="merge" cx="410" cy="366" r="6"/>
+  <path class="done" d="M410 359L410 341"/>
+  <polygon class="done-fill" points="410,341 424,346 410,351"/>
+  <path class="work" d="M640 398C655 398 655 366 670 366"/>
+  <circle class="merge" cx="670" cy="366" r="6"/>
+  <path class="done" d="M670 359L670 341"/>
+  <polygon class="done-fill" points="670,341 684,346 670,351"/>
+  <path class="wait" d="M306 388H380L404 373"/>
+  <text x="312" y="382" class="on-wait">B waits</text>
+  <text x="20" y="472" class="strong">Git Flow</text>
+  <text x="250" y="472" class="note">B: into develop, a release branch, then master (and back to develop)</text>
+  <path class="axis" d="M410 482L410 596"/>
+  <path class="axis" d="M670 482L670 596"/>
+  <text x="20" y="506" class="note">master</text>
+  <path class="work" d="M150 502L670 502"/>
+  <text x="20" y="538" class="note">release</text>
+  <text x="20" y="570" class="note">develop</text>
+  <path class="work" d="M150 566L670 566"/>
+  <text x="20" y="600" class="note">features</text>
+  <path class="work" d="M170.8 566C180.8 566 180.8 596 190.8 596"/>
+  <path class="work" d="M190.8 596L208 596"/>
+  <path class="work" d="M208 596C218 596 218 566 228 566"/>
+  <circle class="commit" cx="199.4" cy="596" r="4.5"/>
+  <circle class="merge" cx="228" cy="566" r="6"/>
+  <text x="199.4" y="616" class="note" text-anchor="middle">A</text>
+  <path class="work" d="M243.6 566C253.6 566 253.6 596 263.6 596"/>
+  <path class="work" d="M263.6 596L286 596"/>
+  <path class="work" d="M286 596C296 596 296 566 306 566"/>
+  <circle class="commit" cx="274.8" cy="596" r="4.5"/>
+  <circle class="merge" cx="306" cy="566" r="6"/>
+  <text x="274.8" y="616" class="strong" text-anchor="middle">B</text>
+  <path class="work" d="M441.2 566C451.2 566 451.2 596 461.2 596"/>
+  <path class="work" d="M461.2 596L494 596"/>
+  <path class="work" d="M494 596C504 596 504 566 514 566"/>
+  <circle class="commit" cx="477.6" cy="596" r="4.5"/>
+  <circle class="merge" cx="514" cy="566" r="6"/>
+  <text x="477.6" y="616" class="note" text-anchor="middle">C</text>
+  <path class="work" d="M358 566C368 566 368 534 378 534"/>
+  <path class="work" d="M378 534L390 534"/>
+  <path class="work" d="M390 534C400 534 400 502 410 502"/>
+  <path class="work" d="M390 534C404 534 404 566 418 566"/>
+  <circle class="merge" cx="410" cy="502" r="6"/>
+  <circle class="merge" cx="418" cy="566" r="6"/>
+  <path class="done" d="M410 495L410 477"/>
+  <polygon class="done-fill" points="410,477 424,482 410,487"/>
+  <path class="work" d="M618 566C628 566 628 534 638 534"/>
+  <path class="work" d="M638 534L650 534"/>
+  <path class="work" d="M650 534C660 534 660 502 670 502"/>
+  <path class="work" d="M650 534C664 534 664 566 678 566"/>
+  <circle class="merge" cx="670" cy="502" r="6"/>
+  <circle class="merge" cx="678" cy="566" r="6"/>
+  <path class="done" d="M670 495L670 477"/>
+  <polygon class="done-fill" points="670,477 684,482 670,487"/>
+  <path class="wait" d="M306 556H358L378 525H390L406 509"/>
+  <text x="312" y="543" class="on-wait">B waits</text>
+  <path class="axis" d="M150 620L698 620"/>
+  <polygon class="axis-head" points="704,620 696.8,616.5 696.8,623.5"/>
+  <text x="704" y="637" class="note" text-anchor="end"></text>
+  <text x="150" y="636" class="note">day 0</text>
+  <text x="306" y="636" class="note" text-anchor="middle">day 3</text>
+  <text x="410" y="636" class="note" text-anchor="middle">day 5</text>
+  <text x="514" y="636" class="note" text-anchor="middle">day 7</text>
+  <text x="670" y="636" class="note" text-anchor="middle">day 10</text>
+</svg>

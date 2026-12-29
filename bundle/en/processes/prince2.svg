@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" data-pb-shows="time gate handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>PRINCE2: the board decides at stage boundaries and is otherwise called only by exception</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="430"/>
+  <text x="20" y="24" class="strong">The board acts at boundaries, and inside a stage only by exception.</text>
+  <text x="20" y="44" class="note">Schematic. A bar is a board decision to continue or stop.</text>
+  <text x="20" y="88" class="strong">Project board</text>
+  <path class="axis" d="M20 100L700 100"/>
+  <text x="84" y="240" class="strong">Project manager</text>
+  <path class="work" d="M70 310L640 310"/>
+  <rect class="period" x="76" y="276" width="178" height="56" rx="4"/>
+  <text x="86" y="327" class="note">stage 1</text>
+  <rect class="period" x="266" y="276" width="178" height="56" rx="4"/>
+  <text x="276" y="327" class="note">stage 2</text>
+  <rect class="period" x="456" y="276" width="178" height="56" rx="4"/>
+  <text x="466" y="327" class="note">stage 3</text>
+  <rect class="ink-fill" x="67" y="92" width="6" height="230"/>
+  <circle class="ink-fill" cx="70" cy="100" r="6"/>
+  <rect class="ink-fill" x="257" y="92" width="6" height="230"/>
+  <circle class="ink-fill" cx="260" cy="100" r="6"/>
+  <rect class="ink-fill" x="447" y="92" width="6" height="230"/>
+  <circle class="ink-fill" cx="450" cy="100" r="6"/>
+  <rect class="ink-fill" x="637" y="92" width="6" height="230"/>
+  <circle class="ink-fill" cx="640" cy="100" r="6"/>
+  <text x="84" y="120" class="note">authorize</text>
+  <text x="274" y="120" class="note">continue?</text>
+  <text x="464" y="120" class="note">continue?</text>
+  <text x="626" y="120" class="note" text-anchor="end">close</text>
+  <circle class="ink-fill" cx="420" cy="310" r="6"/>
+  <path class="measure" d="M420 302L420 108"/>
+  <polygon class="ink-fill" points="420,108 416.5,115.2 423.5,115.2"/>
+  <text x="410" y="170" class="on-urgent" text-anchor="end">exception: a</text>
+  <text x="410" y="187" class="on-urgent" text-anchor="end">tolerance limit</text>
+  <text x="410" y="204" class="on-urgent" text-anchor="end">is reached</text>
+  <path class="loop" d="M84 302C116.4 254.1 213.6 254.1 246 302"/>
+  <polygon class="loop-head" points="246,302 244.8,294.1 239.1,298"/>
+  <text x="165" y="186" class="on-loop" text-anchor="middle">stage plan judged</text>
+  <text x="165" y="356" class="note" text-anchor="middle">the board steps in</text>
+  <text x="165" y="373" class="note" text-anchor="middle">only by exception</text>
+  <path class="axis" d="M20 396L698 396"/>
+  <polygon class="axis-head" points="704,396 696.8,392.5 696.8,399.5"/>
+  <text x="704" y="413" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 394" data-pb-shows="time branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Branch by abstraction: two implementations swap behind a layer while the trunk stays ready</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="394"/>
+  <text x="20" y="24" class="strong">The replacement happens on the trunk, behind a layer.</text>
+  <text x="20" y="44" class="note">Schematic. Solid line: code in use. Dashed line: code in the trunk, not in use.</text>
+  <rect class="period" x="176" y="66" width="444" height="124" rx="4"/>
+  <text x="398" y="84" class="note" text-anchor="middle">abstraction in place</text>
+  <text x="20" y="126">old code</text>
+  <text x="20" y="170">new code</text>
+  <text x="20" y="246">trunk</text>
+  <path class="work" d="M108 122L448 122"/>
+  <path class="ghost" d="M448 122L540 122"/>
+  <text x="546" y="112" class="note" text-anchor="middle">deleted</text>
+  <path class="measure" d="M540 116L540 128"/>
+  <path class="ghost" d="M250 166L448 166"/>
+  <path class="work" d="M448 166L700 166"/>
+  <text x="250" y="156" class="note">written, switched off</text>
+  <path class="measure" d="M448 122L448 242"/>
+  <circle class="ink-fill" cx="448" cy="242" r="6"/>
+  <text x="456" y="206">switch on</text>
+  <path class="work" d="M108 242L700 242"/>
+  <circle class="commit" cx="176" cy="242" r="4.5"/>
+  <circle class="commit" cx="214" cy="242" r="4.5"/>
+  <circle class="commit" cx="250" cy="242" r="4.5"/>
+  <circle class="commit" cx="290" cy="242" r="4.5"/>
+  <circle class="commit" cx="330" cy="242" r="4.5"/>
+  <circle class="commit" cx="370" cy="242" r="4.5"/>
+  <circle class="commit" cx="410" cy="242" r="4.5"/>
+  <circle class="commit" cx="494" cy="242" r="4.5"/>
+  <circle class="commit" cx="540" cy="242" r="4.5"/>
+  <circle class="commit" cx="580" cy="242" r="4.5"/>
+  <circle class="commit" cx="620" cy="242" r="4.5"/>
+  <text x="176" y="232" class="note" text-anchor="middle">add layer</text>
+  <text x="620" y="232" class="note" text-anchor="middle">remove layer</text>
+  <text x="404" y="266" class="on-done" text-anchor="middle">every commit must leave the trunk able to go live</text>
+  <text x="20" y="294" class="note">What it replaces</text>
+  <text x="20" y="322">branch</text>
+  <path class="wait" d="M128 242C152 242 152 318 176 318"/>
+  <path class="wait" d="M176 318L620 318"/>
+  <path class="wait" d="M620 318C644 318 644 242 668 242"/>
+  <circle class="merge" cx="668" cy="242" r="6"/>
+  <text x="378" y="308" class="on-wait" text-anchor="middle">apart from everyone else until it is merged back</text>
+  <path class="axis" d="M108 352L698 352"/>
+  <polygon class="axis-head" points="704,352 696.8,348.5 696.8,355.5"/>
+  <text x="704" y="369" class="note" text-anchor="end">time</text>
+</svg>

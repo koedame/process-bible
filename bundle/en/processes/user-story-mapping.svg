@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" data-pb-shows="time abstraction-level" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>User story map: user tasks in story order along a backbone, stories hanging below by priority, cut across into releases</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="450"/>
+  <text x="20" y="24" class="strong">Read across for the user’s story, down for detail. Each release cuts across it.</text>
+  <text x="20" y="42" class="note">Schematic. An invented class-booking product.</text>
+  <path class="measure" d="M36 86H186M36 81V91M186 81V91"/>
+  <text x="111" y="74" class="strong" text-anchor="middle">Find a class</text>
+  <path class="measure" d="M216 86H456M216 81V91M456 81V91"/>
+  <text x="336" y="74" class="strong" text-anchor="middle">Book a place</text>
+  <path class="measure" d="M486 86H636M486 81V91M636 81V91"/>
+  <text x="561" y="74" class="strong" text-anchor="middle">Attend</text>
+  <text x="20" y="112" class="note">activities and tasks: the backbone</text>
+  <path class="work" d="M36 130L646 130"/>
+  <path class="axis" d="M66 130L66 295"/>
+  <circle class="ink-fill" cx="66" cy="130" r="6"/>
+  <rect class="card" x="49" y="165" width="34" height="22" rx="3"/>
+  <rect class="card" x="49" y="257" width="34" height="22" rx="3"/>
+  <rect class="card" x="49" y="295" width="34" height="22" rx="3"/>
+  <path class="axis" d="M156 130L156 295"/>
+  <circle class="ink-fill" cx="156" cy="130" r="6"/>
+  <rect class="card" x="139" y="165" width="34" height="22" rx="3"/>
+  <rect class="card" x="139" y="295" width="34" height="22" rx="3"/>
+  <path class="axis" d="M246 130L246 347"/>
+  <circle class="ink-fill" cx="246" cy="130" r="6"/>
+  <rect class="card" x="229" y="165" width="34" height="22" rx="3"/>
+  <rect class="card" x="229" y="203" width="34" height="22" rx="3"/>
+  <rect class="card" x="229" y="257" width="34" height="22" rx="3"/>
+  <rect class="card" x="229" y="347" width="34" height="22" rx="3"/>
+  <path class="axis" d="M336 130L336 347"/>
+  <circle class="ink-fill" cx="336" cy="130" r="6"/>
+  <rect class="card" x="319" y="165" width="34" height="22" rx="3"/>
+  <rect class="card" x="319" y="347" width="34" height="22" rx="3"/>
+  <path class="axis" d="M426 130L426 295"/>
+  <circle class="ink-fill" cx="426" cy="130" r="6"/>
+  <rect class="card" x="409" y="165" width="34" height="22" rx="3"/>
+  <rect class="card" x="409" y="257" width="34" height="22" rx="3"/>
+  <rect class="card" x="409" y="295" width="34" height="22" rx="3"/>
+  <path class="axis" d="M516 130L516 203"/>
+  <circle class="ink-fill" cx="516" cy="130" r="6"/>
+  <rect class="card" x="499" y="165" width="34" height="22" rx="3"/>
+  <rect class="card" x="499" y="203" width="34" height="22" rx="3"/>
+  <path class="axis" d="M606 130L606 347"/>
+  <circle class="ink-fill" cx="606" cy="130" r="6"/>
+  <rect class="card" x="589" y="165" width="34" height="22" rx="3"/>
+  <rect class="card" x="589" y="295" width="34" height="22" rx="3"/>
+  <rect class="card" x="589" y="347" width="34" height="22" rx="3"/>
+  <path class="done" d="M83 176H589"/>
+  <text x="646" y="112" class="on-done" text-anchor="end">green: thinnest path from end to end</text>
+  <path class="measure" d="M20 244L640 244"/>
+  <path class="measure" d="M20 334L640 334"/>
+  <path class="done" d="M652 244L652 214"/>
+  <polygon class="done-fill" points="652,214 666,219 652,224"/>
+  <path class="done" d="M652 334L652 304"/>
+  <polygon class="done-fill" points="652,304 666,309 652,314"/>
+  <text x="712" y="204" text-anchor="end">release 1</text>
+  <text x="712" y="294" text-anchor="end">release 2</text>
+  <text x="712" y="363" class="note" text-anchor="end">later</text>
+  <text x="20" y="394" class="note">lower in a column: less necessary</text>
+  <path class="axis" d="M20 416L698 416"/>
+  <polygon class="axis-head" points="704,416 696.8,412.5 696.8,419.5"/>
+  <text x="704" y="433" class="note" text-anchor="end">order in which the story is told</text>
+</svg>

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-pb-shows="time handoff gate branch-merge" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Pull request review: a change passes between author and reviewer before it merges</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="400"/>
+  <text x="20" y="24" class="strong">The change crosses to a second person and back before it merges.</text>
+  <text x="20" y="44" class="note">Schematic. One round of requested changes, approval required.</text>
+  <text x="20" y="104">main</text>
+  <text x="20" y="186">author</text>
+  <text x="20" y="304">reviewer</text>
+  <path class="work" d="M92 100L700 100"/>
+  <path class="ghost" d="M92 300L700 300"/>
+  <path class="work" d="M100 100C125 100 125 182 150 182"/>
+  <path class="work" d="M150 182L600 182"/>
+  <path class="work" d="M600 182C630 182 630 100 660 100"/>
+  <circle class="commit" cx="152" cy="182" r="4.5"/>
+  <circle class="commit" cx="190" cy="182" r="4.5"/>
+  <text x="214" y="170" class="note" text-anchor="middle">pull request opened</text>
+  <path class="measure" d="M214 188L244 292"/>
+  <polygon class="ink-fill" points="244,292 245.3,284.1 238.7,286"/>
+  <path class="measure" d="M246 282H326M246 277V287M326 277V287"/>
+  <text x="286" y="270" class="on-wait" text-anchor="middle">waits</text>
+  <circle class="ink-fill" cx="330" cy="300" r="6"/>
+  <text x="330" y="324" text-anchor="middle">requests changes</text>
+  <path class="measure" d="M340 292L372 190"/>
+  <polygon class="ink-fill" points="372,190 366.5,195.8 373.2,197.9"/>
+  <circle class="commit" cx="388" cy="182" r="4.5"/>
+  <circle class="commit" cx="420" cy="182" r="4.5"/>
+  <path class="loop back" d="M420 174C413.6 147.4 394.4 147.4 388 174"/>
+  <polygon class="loop-head back" points="388,174 393.1,167.8 386.3,166.2"/>
+  <text x="404" y="142" class="on-loop" text-anchor="middle">rework</text>
+  <path class="measure" d="M434 188L462 292"/>
+  <polygon class="ink-fill" points="462,292 463.5,284.1 456.8,285.9"/>
+  <path class="measure" d="M464 282H522M464 277V287M522 277V287"/>
+  <text x="493" y="270" class="on-wait" text-anchor="middle">waits</text>
+  <circle class="ink-fill" cx="526" cy="300" r="6"/>
+  <text x="526" y="324" text-anchor="middle">approves</text>
+  <path class="measure" d="M536 292L570 190"/>
+  <polygon class="ink-fill" points="570,190 564.4,195.7 571,197.9"/>
+  <rect class="ink-fill" x="583" y="164" width="6" height="36"/>
+  <text x="598" y="216" class="note">required approval</text>
+  <circle class="commit" cx="360" cy="100" r="4.5"/>
+  <text x="360" y="86" class="note" text-anchor="middle">others merge meanwhile</text>
+  <circle class="merge" cx="660" cy="100" r="6"/>
+  <text x="660" y="86" class="on-done" text-anchor="middle">merged</text>
+  <path class="axis" d="M92 362L698 362"/>
+  <polygon class="axis-head" points="704,362 696.8,358.5 696.8,365.5"/>
+  <text x="704" y="379" class="note" text-anchor="end">time</text>
+</svg>

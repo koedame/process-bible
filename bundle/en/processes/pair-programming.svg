@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time feedback-delay handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Pair programming: two developers review each line while it is typed, against one review after a solo author has finished</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">In a pair, code is reviewed as it is typed, and the keyboard changes hands.</text>
+  <text x="20" y="44" class="note">Schematic, not to scale. Thick line: who types. Dashed line: who navigates.</text>
+  <text x="20" y="116">developer A</text>
+  <text x="20" y="182">developer B</text>
+  <path class="work" d="M130 112L265 112"/>
+  <path class="ghost" d="M130 178L265 178"/>
+  <path class="loop" d="M138 107C144.4 89.7 163.6 89.7 170 107"/>
+  <polygon class="loop-head" points="170,107 170.8,99 164.2,101.5"/>
+  <path class="loop" d="M178 107C184.4 89.7 203.6 89.7 210 107"/>
+  <polygon class="loop-head" points="210,107 210.8,99 204.2,101.5"/>
+  <path class="loop" d="M218 107C224.4 89.7 243.6 89.7 250 107"/>
+  <polygon class="loop-head" points="250,107 250.8,99 244.2,101.5"/>
+  <path class="work" d="M265 178L400 178"/>
+  <path class="ghost" d="M265 112L400 112"/>
+  <path class="loop" d="M273 173C279.4 155.7 298.6 155.7 305 173"/>
+  <polygon class="loop-head" points="305,173 305.8,165 299.2,167.5"/>
+  <path class="loop" d="M313 173C319.4 155.7 338.6 155.7 345 173"/>
+  <polygon class="loop-head" points="345,173 345.8,165 339.2,167.5"/>
+  <path class="loop" d="M353 173C359.4 155.7 378.6 155.7 385 173"/>
+  <polygon class="loop-head" points="385,173 385.8,165 379.2,167.5"/>
+  <path class="work" d="M400 112L535 112"/>
+  <path class="ghost" d="M400 178L535 178"/>
+  <path class="loop" d="M408 107C414.4 89.7 433.6 89.7 440 107"/>
+  <polygon class="loop-head" points="440,107 440.8,99 434.2,101.5"/>
+  <path class="loop" d="M448 107C454.4 89.7 473.6 89.7 480 107"/>
+  <polygon class="loop-head" points="480,107 480.8,99 474.2,101.5"/>
+  <path class="loop" d="M488 107C494.4 89.7 513.6 89.7 520 107"/>
+  <polygon class="loop-head" points="520,107 520.8,99 514.2,101.5"/>
+  <path class="work" d="M535 178L670 178"/>
+  <path class="ghost" d="M535 112L670 112"/>
+  <path class="loop" d="M543 173C549.4 155.7 568.6 155.7 575 173"/>
+  <polygon class="loop-head" points="575,173 575.8,165 569.2,167.5"/>
+  <path class="loop" d="M583 173C589.4 155.7 608.6 155.7 615 173"/>
+  <polygon class="loop-head" points="615,173 615.8,165 609.2,167.5"/>
+  <path class="loop" d="M623 173C629.4 155.7 648.6 155.7 655 173"/>
+  <polygon class="loop-head" points="655,173 655.8,165 649.2,167.5"/>
+  <path class="measure" d="M265 116L265 173"/>
+  <polygon class="ink-fill" points="265,173 268.5,165.8 261.5,165.8"/>
+  <path class="measure" d="M400 174L400 117"/>
+  <polygon class="ink-fill" points="400,117 396.5,124.2 403.5,124.2"/>
+  <path class="measure" d="M535 116L535 173"/>
+  <polygon class="ink-fill" points="535,173 538.5,165.8 531.5,165.8"/>
+  <text x="197.5" y="200" class="note" text-anchor="middle">navigates</text>
+  <text x="332.5" y="200" class="note" text-anchor="middle">types</text>
+  <text x="265" y="78" class="note" text-anchor="middle">swap</text>
+  <text x="467.5" y="78" class="on-loop" text-anchor="middle">review as you type</text>
+  <text x="20" y="244" class="strong">Same stretch of work, written alone and reviewed afterward (our comparison)</text>
+  <text x="20" y="346">author</text>
+  <path class="work" d="M130 342L590 342"/>
+  <path class="measure" d="M594 342H662M594 337V347M662 337V347"/>
+  <text x="628" y="366" class="on-wait" text-anchor="middle">waits</text>
+  <circle class="ink-fill" cx="670" cy="342" r="6"/>
+  <text x="670" y="366" text-anchor="middle">review</text>
+  <path class="loop" d="M130 334C238 259.5 562 259.5 670 334"/>
+  <polygon class="loop-head" points="670,334 666,327 662.1,332.8"/>
+  <text x="400" y="272" class="on-loop" text-anchor="middle">first comment on the first line</text>
+  <path class="axis" d="M130 402L698 402"/>
+  <polygon class="axis-head" points="704,402 696.8,398.5 696.8,405.5"/>
+  <text x="704" y="419" class="note" text-anchor="end">time</text>
+</svg>

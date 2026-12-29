@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 532" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Jobs to Be Done: a buyer switching solutions, and one job split into steps with desired outcomes</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="532"/>
+  <text x="20" y="24" class="strong">Two ways to study a job: one buyer’s switch, or every step of the job.</text>
+  <text x="20" y="42" class="note">Schematic. The number of outcomes and which are marked are invented.</text>
+  <text x="20" y="72" class="strong">Moesta: the switch</text>
+  <text x="20" y="130">new solution</text>
+  <text x="20" y="210">old solution</text>
+  <path class="work" d="M120 206L330 206"/>
+  <path class="work" d="M330 206C380 206 380 126 430 126"/>
+  <path class="work" d="M430 126L690 126"/>
+  <path class="ghost" d="M330 206H370"/>
+  <path class="reject" d="M371.5 201.5L380.5 210.5M371.5 210.5L380.5 201.5"/>
+  <text x="388" y="211" class="note">old one fired</text>
+  <circle class="ink-fill" cx="430" cy="126" r="6"/>
+  <circle class="ink-fill" cx="500" cy="126" r="6"/>
+  <circle class="ink-fill" cx="555" cy="126" r="6"/>
+  <circle class="ink-fill" cx="610" cy="126" r="6"/>
+  <circle class="ink-fill" cx="665" cy="126" r="6"/>
+  <text x="430" y="112" text-anchor="middle">big hire</text>
+  <text x="582" y="112" text-anchor="middle">little hires: each use</text>
+  <path class="measure" d="M310 188L310 144"/>
+  <polygon class="ink-fill" points="310,144 306.5,151.2 313.5,151.2"/>
+  <text x="302" y="160" text-anchor="end">push and pull</text>
+  <path class="measure" d="M446 158L446 198"/>
+  <polygon class="ink-fill" points="446,198 449.5,190.8 442.5,190.8"/>
+  <text x="456" y="176">anxiety and habit</text>
+  <text x="456" y="192" class="note">holding back: our reading</text>
+  <path class="measure" d="M150 232H430M150 227V237M430 227V237"/>
+  <text x="290" y="251" class="note" text-anchor="middle">what the interview reconstructs afterwards</text>
+  <path class="axis" d="M120 268L698 268"/>
+  <polygon class="axis-head" points="704,268 696.8,264.5 696.8,271.5"/>
+  <text x="704" y="285" class="note" text-anchor="end">time</text>
+  <text x="20" y="320" class="strong">Ulwick: the job in steps</text>
+  <text x="700" y="320" class="note" text-anchor="end">products change, the job stays</text>
+  <path class="work" d="M62 378L657 378"/>
+  <circle class="ink-fill" cx="62" cy="378" r="6"/>
+  <text x="62" y="364" text-anchor="middle">define</text>
+  <path class="axis" d="M45 418L79 418"/>
+  <path class="axis" d="M45 434L79 434"/>
+  <path class="axis" d="M45 450L79 450"/>
+  <circle class="ink-fill" cx="147" cy="378" r="6"/>
+  <text x="147" y="364" text-anchor="middle">locate</text>
+  <path class="axis" d="M130 418L164 418"/>
+  <path class="urgent" d="M130 434L164 434"/>
+  <path class="axis" d="M130 450L164 450"/>
+  <circle class="ink-fill" cx="232" cy="378" r="6"/>
+  <text x="232" y="364" text-anchor="middle">prepare</text>
+  <path class="axis" d="M215 418L249 418"/>
+  <path class="axis" d="M215 434L249 434"/>
+  <path class="axis" d="M215 450L249 450"/>
+  <circle class="ink-fill" cx="317" cy="378" r="6"/>
+  <text x="317" y="364" text-anchor="middle">confirm</text>
+  <path class="axis" d="M300 418L334 418"/>
+  <path class="axis" d="M300 434L334 434"/>
+  <path class="axis" d="M300 450L334 450"/>
+  <circle class="ink-fill" cx="402" cy="378" r="6"/>
+  <text x="402" y="364" text-anchor="middle">execute</text>
+  <path class="urgent" d="M385 418L419 418"/>
+  <path class="axis" d="M385 434L419 434"/>
+  <path class="urgent" d="M385 450L419 450"/>
+  <circle class="ink-fill" cx="487" cy="378" r="6"/>
+  <text x="487" y="364" text-anchor="middle">monitor</text>
+  <path class="axis" d="M470 418L504 418"/>
+  <path class="axis" d="M470 434L504 434"/>
+  <path class="axis" d="M470 450L504 450"/>
+  <circle class="ink-fill" cx="572" cy="378" r="6"/>
+  <text x="572" y="364" text-anchor="middle">modify</text>
+  <path class="axis" d="M555 418L589 418"/>
+  <path class="urgent" d="M555 434L589 434"/>
+  <path class="axis" d="M555 450L589 450"/>
+  <circle class="ink-fill" cx="657" cy="378" r="6"/>
+  <text x="657" y="364" text-anchor="middle">conclude</text>
+  <path class="axis" d="M640 418L674 418"/>
+  <path class="axis" d="M640 434L674 434"/>
+  <path class="axis" d="M640 450L674 450"/>
+  <path class="urgent" d="M20 478L44 478"/>
+  <text x="52" y="483" class="on-urgent">outcome rated important and poorly served</text>
+  <path class="axis" d="M20 506L698 506"/>
+  <polygon class="axis-head" points="704,506 696.8,502.5 696.8,509.5"/>
+  <text x="704" y="523" class="note" text-anchor="end">order of the steps</text>
+</svg>

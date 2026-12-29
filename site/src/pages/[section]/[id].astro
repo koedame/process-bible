@@ -1,0 +1,57 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import Sources from '../../components/Sources.astro';
+import { catalog, coveredBy, membersOf } from '../../lib/catalog.js';
+import { longDate, pageData } from '../../lib/jsonld.js';
+import { renderPage } from '../../lib/render.js';
+import { OPTIONAL_SECTIONS } from '../../lib/urls.js';
+import { TYPES } from '../../../../tools/lib/schema.js';
+
+export function getStaticPaths() {
+  return OPTIONAL_SECTIONS.flatMap((section) => catalog().sections[section].map((page) => ({ params: { section, id: page.id } })));
+}
+
+const data = catalog();
+const { section, id } = Astro.params;
+const page = data.find(section, id);
+const path = `/${section}/${id}/`;
+const trail = [[TYPES[section].title, `/${section}/`]];
+const { intro, sections, cites } = renderPage(page, data);
+const reviewed = String(page.data['x-pb-reviewed']).slice(0, 10);
+const members = membersOf(page).map((member) => data.find('processes', member)).filter(Boolean);
+const verdict = { 'works-together': 'These work together.', clashes: 'These pull against each other.' }[page.data['x-pb-verdict']];
+const covered = section === 'start' ? coveredBy(data, id) : [];
+const templates = [...data.templates].filter((file) => section === 'start' && file.startsWith(`start/${id}/`)).sort();
+---
+<Base title={page.title} description={page.description} path={path} jsonLd={pageData({ title: page.title, description: page.description, path, modified: reviewed, trail })}>
+  <Breadcrumb trail={trail} />
+  <h1>{page.title}</h1>
+  <p class="lede">{page.description}</p>
+  <div class="prose">
+    {verdict && <p><strong>{verdict}</strong></p>}
+    {members.length > 0 && <p class="meta">Processes: {members.map((m, i) => <Fragment>{i > 0 && ', '}<a href={`/processes/${m.id}/`}>{m.title}</a></Fragment>)}</p>}
+    <p class="meta">Checked against its sources on <time datetime={reviewed}>{longDate(reviewed)}</time></p>
+    <Fragment set:html={intro} />
+    {sections.map((part) => (
+      <section aria-labelledby={part.id}>
+        <h2 id={part.id}>{part.title}</h2>
+        <Fragment set:html={part.html} />
+      </section>
+    ))}
+    {covered.length > 0 && (
+      <section aria-labelledby="covered">
+        <h2 id="covered">Also covered by this kit</h2>
+        <ul>{covered.map((p) => <li><a href={`/processes/${p.id}/`}>{p.title}</a></li>)}</ul>
+      </section>
+    )}
+    {templates.length > 0 && (
+      <section aria-labelledby="files">
+        <h2 id="files">Files</h2>
+        <ul>{templates.map((file) => <li><a href={`/${file}`}>{file.split('/').at(-1)}</a></li>)}</ul>
+      </section>
+    )}
+    <Sources cites={cites} />
+    <p><a href={`/${section}/${id}.md`}>This page as Markdown</a></p>
+  </div>
+</Base>

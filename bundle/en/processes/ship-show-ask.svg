@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" data-pb-shows="time feedback-delay branch-merge gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Ship, Show and Ask: when each change goes live and when feedback on it arrives</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="500"/>
+  <text x="20" y="24" class="strong">Only Ask holds the change back until people have answered.</text>
+  <text x="20" y="44" class="note">Schematic. The same change by each of the three routes. Deployment time is not drawn.</text>
+  <text x="20" y="116">Ship</text>
+  <text x="20" y="192">Show</text>
+  <text x="20" y="364">Ask</text>
+  <path class="work" d="M84 112L700 112"/>
+  <path class="work" d="M84 188L700 188"/>
+  <path class="work" d="M84 360L700 360"/>
+  <circle class="commit" cx="132" cy="112" r="4.5"/>
+  <path class="done" d="M132 106L132 84"/>
+  <polygon class="done-fill" points="132,84 146,89 132,94"/>
+  <text x="154" y="98" class="on-done">no review, no waiting: goes live</text>
+  <text x="154" y="136" class="note">the usual Continuous Integration techniques make it safe</text>
+  <path class="work" d="M92 188C112 188 112 230 132 230"/>
+  <path class="work" d="M132 230L196 230"/>
+  <path class="work" d="M196 230C224 230 224 188 252 188"/>
+  <circle class="commit" cx="132" cy="230" r="4.5"/>
+  <rect class="ink-fill" x="181" y="216" width="6" height="28"/>
+  <text x="184" y="264" class="note" text-anchor="middle">automated checks</text>
+  <circle class="merge" cx="252" cy="188" r="6"/>
+  <path class="done" d="M252 181L252 159"/>
+  <polygon class="done-fill" points="252,159 266,164 252,169"/>
+  <text x="274" y="174" class="on-done">merged, goes live</text>
+  <path class="loop" d="M252 188C295.6 246.5 426.4 246.5 470 188"/>
+  <polygon class="loop-head" points="470,188 462.9,191.7 468.5,195.9"/>
+  <circle class="ink-fill" cx="470" cy="188" r="6"/>
+  <text x="361" y="250" class="on-loop" text-anchor="middle">comments arrive afterwards</text>
+  <path class="loop" d="M470 181V158M470 158H620V175"/>
+  <polygon class="loop-head" points="620,181 623.5,173.8 616.5,173.8"/>
+  <circle class="commit" cx="620" cy="188" r="4.5"/>
+  <text x="620" y="212" class="note" text-anchor="middle">a later change</text>
+  <path class="work" d="M92 360C112 360 112 424 132 424"/>
+  <path class="work" d="M132 424L508 424"/>
+  <path class="work" d="M508 424C536 424 536 360 564 360"/>
+  <circle class="commit" cx="132" cy="424" r="4.5"/>
+  <path class="loop" d="M132 424C195.2 370.8 384.8 370.8 448 424"/>
+  <polygon class="loop-head" points="448,424 444.7,416.7 440.2,422"/>
+  <circle class="ink-fill" cx="448" cy="424" r="6"/>
+  <circle class="commit" cx="492" cy="424" r="4.5"/>
+  <circle class="merge" cx="564" cy="360" r="6"/>
+  <path class="done" d="M564 353L564 331"/>
+  <polygon class="done-fill" points="564,331 578,336 564,341"/>
+  <text x="586" y="346" class="on-done">goes live</text>
+  <text x="290" y="378" class="on-loop" text-anchor="middle">open pull request, discuss</text>
+  <path class="measure" d="M132 446H448M132 441V451M448 441V451"/>
+  <text x="290" y="466" class="on-wait" text-anchor="middle">waits for feedback</text>
+  <text x="700" y="452" class="note" text-anchor="end">the article names no check here</text>
+  <path class="axis" d="M84 478L698 478"/>
+  <polygon class="axis-head" points="704,478 696.8,474.5 696.8,481.5"/>
+  <text x="704" y="495" class="note" text-anchor="end">time</text>
+</svg>

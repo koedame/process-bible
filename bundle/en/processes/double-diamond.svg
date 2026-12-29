@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 466" data-pb-shows="time divergence-convergence" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Double Diamond: the range of open options widening and narrowing twice</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="466"/>
+  <text x="20" y="24" class="strong">Height is the range of options still open: wide, narrow, wide, narrow.</text>
+  <text x="20" y="42" class="note">Schematic. The number of lines is not a target.</text>
+  <text x="118" y="62" class="strong" text-anchor="middle">Discover</text>
+  <text x="118" y="79" class="note" text-anchor="middle">open up</text>
+  <text x="278" y="62" class="strong" text-anchor="middle">Define</text>
+  <text x="278" y="79" class="note" text-anchor="middle">close down</text>
+  <text x="440" y="62" class="strong" text-anchor="middle">Develop</text>
+  <text x="440" y="79" class="note" text-anchor="middle">open up</text>
+  <text x="596" y="62" class="strong" text-anchor="middle">Deliver</text>
+  <text x="596" y="79" class="note" text-anchor="middle">close down</text>
+  <polygon class="envelope" points="40,212 196,84 360,212 196,340"/>
+  <polygon class="envelope" points="360,212 520,84 672,212 520,340"/>
+  <path class="work" d="M40 212C118 212 118 112 196 112"/>
+  <path class="work" d="M40 212C118 212 118 150 196 150"/>
+  <path class="work" d="M40 212C118 212 118 190 196 190"/>
+  <path class="work" d="M40 212C118 212 118 234 196 234"/>
+  <path class="work" d="M40 212C118 212 118 274 196 274"/>
+  <path class="work" d="M40 212C118 212 118 312 196 312"/>
+  <path class="work" d="M196 150C278 150 278 212 360 212"/>
+  <path class="work" d="M196 190C278 190 278 212 360 212"/>
+  <path class="work" d="M196 274C278 274 278 212 360 212"/>
+  <path class="ghost" d="M196 112C214 112 214 122 232 122"/>
+  <path class="reject" d="M232.5 117.5L241.5 126.5M232.5 126.5L241.5 117.5"/>
+  <path class="ghost" d="M196 234C214 234 214 242 232 242"/>
+  <path class="reject" d="M232.5 237.5L241.5 246.5M232.5 246.5L241.5 237.5"/>
+  <path class="ghost" d="M196 312C214 312 214 300 232 300"/>
+  <path class="reject" d="M232.5 295.5L241.5 304.5M232.5 304.5L241.5 295.5"/>
+  <path class="work" d="M360 212C440 212 440 118 520 118"/>
+  <path class="work" d="M360 212C440 212 440 165 520 165"/>
+  <path class="work" d="M360 212C440 212 440 212 520 212"/>
+  <path class="work" d="M360 212C440 212 440 259 520 259"/>
+  <path class="work" d="M360 212C440 212 440 306 520 306"/>
+  <path class="work" d="M520 165C564 165 564 212 608 212"/>
+  <path class="work" d="M520 259C564 259 564 212 608 212"/>
+  <path class="work" d="M608 212L672 212"/>
+  <path class="ghost" d="M520 118C538 118 538 128 556 128"/>
+  <path class="reject" d="M556.5 123.5L565.5 132.5M556.5 132.5L565.5 123.5"/>
+  <path class="ghost" d="M520 212C538 212 538 210 556 210"/>
+  <path class="reject" d="M556.5 205.5L565.5 214.5M556.5 214.5L565.5 205.5"/>
+  <path class="ghost" d="M520 306C538 306 538 288 556 288"/>
+  <path class="reject" d="M556.5 283.5L565.5 292.5M556.5 292.5L565.5 283.5"/>
+  <circle class="ink-fill" cx="40" cy="212" r="6"/>
+  <circle class="ink-fill" cx="360" cy="212" r="6"/>
+  <path class="done" d="M672 212L672 168"/>
+  <polygon class="done-fill" points="672,168 686,173 672,178"/>
+  <text x="360" y="318" text-anchor="middle">one brief:</text>
+  <text x="360" y="335" class="note" text-anchor="middle">the problem to solve</text>
+  <path class="axis" d="M360 220L360 300"/>
+  <text x="706" y="148" text-anchor="end">one solution</text>
+  <path class="loop back optional" d="M624 220C507.2 439.5 156.8 439.5 40 220"/>
+  <polygon class="loop-head back" points="40,220 40.3,228 46.5,224.7"/>
+  <text x="360" y="416" class="on-loop" text-anchor="middle">what the team learns can send it back to the start</text>
+  <path class="axis" d="M20 438L698 438"/>
+  <polygon class="axis-head" points="704,438 696.8,434.5 696.8,441.5"/>
+  <text x="704" y="455" class="note" text-anchor="end">time</text>
+</svg>

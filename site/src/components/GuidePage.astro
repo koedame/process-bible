@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumb from './Breadcrumb.astro';
+import Sources from './Sources.astro';
+import { catalog } from '../lib/catalog.js';
+import { pageData } from '../lib/jsonld.js';
+import { renderBody } from '../lib/render.js';
+import { markdownUrl } from '../lib/urls.js';
+
+const { id, path } = Astro.props;
+const data = catalog();
+const guide = data.find('guides', id);
+const { html, cites } = renderBody(guide, data);
+---
+<Base title={guide.title} description={guide.description} path={path} jsonLd={pageData({ title: guide.title, description: guide.description, path, trail: [] })}>
+  <Breadcrumb trail={[['Home', '/']]} />
+  <h1>{guide.title}</h1>
+  <p class="lede">{guide.description}</p>
+  <div class="prose">
+    <Fragment set:html={html} />
+    <slot />
+    <Sources cites={cites} />
+    <p><a href={markdownUrl(path)}>This page as Markdown</a></p>
+  </div>
+</Base>

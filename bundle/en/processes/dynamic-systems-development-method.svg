@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>DSDM: five phases as in a 1997 book, and one timebox where lower priorities are withdrawn to hold the end date</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="540"/>
+  <text x="20" y="24" class="strong">The end date holds. What gets delivered can shrink.</text>
+  <text x="20" y="44" class="note">Schematic. Widths are not durations.</text>
+  <text x="20" y="76" class="strong">Five phases, as in a 1997 book</text>
+  <text x="20" y="100" class="note">done once</text>
+  <text x="246" y="100" class="note">iterative and incremental, in timeboxes</text>
+  <rect class="period" x="20" y="138" width="106" height="68" rx="4"/>
+  <rect class="period" x="130" y="138" width="106" height="68" rx="4"/>
+  <rect class="period" x="246" y="138" width="140" height="68" rx="4"/>
+  <rect class="period" x="390" y="138" width="180" height="68" rx="4"/>
+  <rect class="period" x="574" y="138" width="130" height="68" rx="4"/>
+  <rect class="period" x="254" y="158" width="60" height="28" rx="4"/>
+  <rect class="period" x="318" y="158" width="60" height="28" rx="4"/>
+  <rect class="period" x="398" y="158" width="52" height="28" rx="4"/>
+  <rect class="period" x="454" y="158" width="52" height="28" rx="4"/>
+  <rect class="period" x="510" y="158" width="52" height="28" rx="4"/>
+  <rect class="period" x="582" y="158" width="112" height="28" rx="4"/>
+  <text x="26" y="132" class="note">Feasibility</text>
+  <text x="136" y="132" class="note">Business study</text>
+  <text x="252" y="132" class="note">Functional model</text>
+  <text x="396" y="132" class="note">Design and build</text>
+  <text x="580" y="132" class="note">Implementation</text>
+  <path class="work" d="M20 172L690 172"/>
+  <circle class="ink-fill" cx="20" cy="172" r="6"/>
+  <circle class="ink-fill" cx="130" cy="172" r="6"/>
+  <circle class="ink-fill" cx="246" cy="172" r="6"/>
+  <circle class="ink-fill" cx="390" cy="172" r="6"/>
+  <circle class="ink-fill" cx="574" cy="172" r="6"/>
+  <path class="done" d="M690 172L690 142"/>
+  <polygon class="done-fill" points="690,142 704,147 690,152"/>
+  <path class="loop back optional" d="M690 180C630.8 219.9 453.2 219.9 394 180"/>
+  <polygon class="loop-head back" points="394,180 398,186.9 401.9,181.1"/>
+  <path class="loop back optional" d="M690 180C602 275.8 338 275.8 250 180"/>
+  <polygon class="loop-head back" points="250,180 252.3,187.7 257.4,182.9"/>
+  <path class="loop back optional" d="M690 180C556.8 336.9 157.2 336.9 24 180"/>
+  <polygon class="loop-head back" points="24,180 26,187.7 31.3,183.2"/>
+  <text x="490" y="232" class="on-loop" text-anchor="middle">no time for technical issues</text>
+  <text x="370" y="276" class="on-loop" text-anchor="middle">some less-critical functions left out</text>
+  <text x="357" y="332" class="on-loop" text-anchor="middle">many requirements left out: the whole process may run again</text>
+  <text x="20" y="384" class="strong">One timebox, short of time</text>
+  <rect class="period" x="190" y="392" width="370" height="96" rx="4"/>
+  <text x="20" y="413">Must have</text>
+  <text x="20" y="443">Should have</text>
+  <text x="20" y="473">Could have</text>
+  <path class="work" d="M190 408L538 408"/>
+  <path class="done" d="M538 408L538 390"/>
+  <polygon class="done-fill" points="538,390 552,395 538,400"/>
+  <path class="ghost" d="M190 438L420 438"/>
+  <path class="reject" d="M423.5 433.5L432.5 442.5M423.5 442.5L432.5 433.5"/>
+  <path class="ghost" d="M190 468L340 468"/>
+  <path class="reject" d="M343.5 463.5L352.5 472.5M343.5 472.5L352.5 463.5"/>
+  <text x="440" y="443" class="note">withdrawn</text>
+  <text x="360" y="473" class="note">withdrawn</text>
+  <rect class="ink-fill" x="557" y="392" width="6" height="96"/>
+  <text x="572" y="408" class="note">planned end</text>
+  <text x="572" y="425" class="note">does not move</text>
+  <path class="axis" d="M20 510L698 510"/>
+  <polygon class="axis-head" points="704,510 696.8,506.5 696.8,513.5"/>
+  <text x="704" y="527" class="note" text-anchor="end">time</text>
+</svg>

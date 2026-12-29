@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 428" data-pb-shows="time abstraction-level handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Sociocracy: two circles joined by a double link, with an objection discussed before consent</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="428"/>
+  <text x="20" y="24" class="strong">At least two people carry each link: leader down, delegate up.</text>
+  <text x="20" y="42" class="note">Schematic of two levels. Height is the level of the circle; a box is a circle meeting.</text>
+  <text x="20" y="100" class="strong">higher circle</text>
+  <rect class="period" x="100" y="110" width="80" height="40" rx="4"/>
+  <rect class="period" x="430" y="110" width="80" height="40" rx="4"/>
+  <path class="work" d="M20 130L700 130"/>
+  <text x="20" y="340" class="strong">circle</text>
+  <rect class="period" x="250" y="280" width="80" height="40" rx="4"/>
+  <rect class="period" x="580" y="280" width="80" height="40" rx="4"/>
+  <path class="work" d="M20 300L700 300"/>
+  <path class="measure" d="M170 138L260 278"/>
+  <polygon class="ink-fill" points="260,278 259,270.1 253.2,273.8"/>
+  <text x="196" y="212" text-anchor="end">leader brings</text>
+  <text x="196" y="230" text-anchor="end">the aims down</text>
+  <path class="measure" d="M320 278L440 152"/>
+  <polygon class="ink-fill" points="440,152 432.5,154.8 437.6,159.6"/>
+  <text x="400" y="212">elected delegate</text>
+  <text x="400" y="230">takes reports up</text>
+  <path class="measure" d="M500 138L590 278"/>
+  <polygon class="ink-fill" points="590,278 589,270.1 583.2,273.8"/>
+  <path class="loop back" d="M650 322C640 361.9 610 361.9 600 322"/>
+  <polygon class="loop-head back" points="600,322 598.4,329.8 605.1,328.1"/>
+  <text x="700" y="372" class="on-loop" text-anchor="end">objection: discuss, may amend</text>
+  <text x="330" y="340" text-anchor="middle">no objection: consent</text>
+  <path class="axis" d="M20 400L698 400"/>
+  <polygon class="axis-head" points="704,400 696.8,396.5 696.8,403.5"/>
+  <text x="704" y="417" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 466" data-pb-shows="time gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>DevSecOps: with one late security review findings travel far back, and with a check at each stage and in production they travel a short way</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="466"/>
+  <text x="20" y="24" class="strong">Check at every stage and a finding has a short way back.</text>
+  <text x="20" y="44" class="note">Schematic. The flaws and where they appear are invented.</text>
+  <polygon class="urgent-fill" points="30,54 38,62 30,70 22,62"/>
+  <text x="46" y="67" class="note">a flaw appears</text>
+  <rect class="ink-fill" x="175" y="53" width="6" height="18"/>
+  <text x="188" y="67" class="note">a security check</text>
+  <text x="20" y="96" class="strong">One security review before release</text>
+  <path class="work" d="M70 210L690 210"/>
+  <polygon class="urgent-fill" points="100,188 108,196 100,204 92,196"/>
+  <path class="loop back" d="M450 194C380 90.3 170 80.3 100 184"/>
+  <polygon class="loop-head back" points="100,184 106.9,180 101.1,176.1"/>
+  <polygon class="urgent-fill" points="210,188 218,196 210,204 202,196"/>
+  <path class="loop back" d="M450 194C402 116.9 258 106.9 210 184"/>
+  <polygon class="loop-head back" points="210,184 216.8,179.7 210.9,176"/>
+  <polygon class="urgent-fill" points="320,188 328,196 320,204 312,196"/>
+  <path class="loop back" d="M450 194C424 146.1 346 136.1 320 184"/>
+  <polygon class="loop-head back" points="320,184 326.5,179.3 320.4,176"/>
+  <rect class="ink-fill" x="447" y="196" width="6" height="28"/>
+  <polygon class="urgent-fill" points="550,188 558,196 550,204 542,196"/>
+  <text x="590" y="176" class="note" text-anchor="middle">no check while running</text>
+  <text x="100" y="236" text-anchor="middle">code</text>
+  <text x="210" y="236" text-anchor="middle">build</text>
+  <text x="320" y="236" text-anchor="middle">test</text>
+  <text x="450" y="236" text-anchor="middle">release</text>
+  <text x="590" y="236" text-anchor="middle">run</text>
+  <text x="20" y="282" class="strong">DevSecOps</text>
+  <path class="work" d="M70 380L690 380"/>
+  <polygon class="urgent-fill" points="100,358 108,366 100,374 92,366"/>
+  <path class="loop back" d="M160 364C148 318.8 112 308.8 100 354"/>
+  <polygon class="loop-head back" points="100,354 105.2,347.9 98.5,346.1"/>
+  <rect class="ink-fill" x="157" y="366" width="6" height="28"/>
+  <polygon class="urgent-fill" points="210,358 218,366 210,374 202,366"/>
+  <path class="loop back" d="M270 364C258 318.8 222 308.8 210 354"/>
+  <polygon class="loop-head back" points="210,354 215.2,347.9 208.5,346.1"/>
+  <rect class="ink-fill" x="267" y="366" width="6" height="28"/>
+  <polygon class="urgent-fill" points="320,358 328,366 320,374 312,366"/>
+  <path class="loop back" d="M380 364C368 318.8 332 308.8 320 354"/>
+  <polygon class="loop-head back" points="320,354 325.2,347.9 318.5,346.1"/>
+  <rect class="ink-fill" x="377" y="366" width="6" height="28"/>
+  <rect class="ink-fill" x="447" y="366" width="6" height="28"/>
+  <polygon class="urgent-fill" points="550,358 558,366 550,374 542,366"/>
+  <path class="loop back" d="M620 364C606 318.8 564 308.8 550 354"/>
+  <polygon class="loop-head back" points="550,354 555.5,348.1 548.8,346.1"/>
+  <rect class="ink-fill" x="617" y="366" width="6" height="28"/>
+  <text x="630" y="334" class="note">monitoring</text>
+  <text x="100" y="406" text-anchor="middle">code</text>
+  <text x="210" y="406" text-anchor="middle">build</text>
+  <text x="320" y="406" text-anchor="middle">test</text>
+  <text x="450" y="406" text-anchor="middle">release</text>
+  <text x="590" y="406" text-anchor="middle">run</text>
+  <path class="axis" d="M20 444L698 444"/>
+  <polygon class="axis-head" points="704,444 696.8,440.5 696.8,447.5"/>
+  <text x="704" y="461" class="note" text-anchor="end">time</text>
+</svg>

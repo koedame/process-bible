@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" data-pb-shows="time feedback-delay gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>A flaw in a recovery step that waits for a real outage to be found, compared with the same flaw found in an approved drill and then fixed</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="430"/>
+  <text x="20" y="24" class="strong">A drill moves the discovery of a broken recovery step to a day the team chose.</text>
+  <text x="20" y="42" class="note">Schematic, not to scale. Positions show order, not measured durations.</text>
+  <text x="20" y="76" class="strong">Waiting for a real outage</text>
+  <text x="20" y="164">Service</text>
+  <path class="ghost" d="M160 160L696 160"/>
+  <path class="wait" d="M176 160L560 160"/>
+  <circle class="ink-fill" cx="176" cy="160" r="6"/>
+  <text x="176" y="184" class="note" text-anchor="middle">flaw appears</text>
+  <path class="reject" d="M552 152L568 168M552 168L568 152"/>
+  <text x="560" y="184" class="note" text-anchor="middle">real outage</text>
+  <path class="loop" d="M176 148C252 89.5 480 89.5 556 148"/>
+  <polygon class="loop-head" points="556,148 552.4,140.8 548.2,146.4"/>
+  <text x="368" y="94" class="note" text-anchor="middle">unseen until the outage</text>
+  <text x="20" y="228" class="strong">Running drills</text>
+  <text x="20" y="300">Service</text>
+  <path class="ghost" d="M160 296L696 296"/>
+  <path class="wait" d="M176 296L300 296"/>
+  <circle class="ink-fill" cx="176" cy="296" r="6"/>
+  <text x="176" y="320" class="note" text-anchor="middle">flaw appears</text>
+  <rect class="ink-fill" x="265" y="274" width="6" height="44"/>
+  <text x="262" y="264" class="note" text-anchor="middle">plan approved</text>
+  <path class="reject" d="M292 288L308 304M292 304L308 288"/>
+  <text x="322" y="340" class="note" text-anchor="middle">drill breaks it</text>
+  <path class="work" d="M308 296L416 296"/>
+  <circle class="ink-fill" cx="416" cy="296" r="6"/>
+  <text x="416" y="320" class="note" text-anchor="middle">fixed</text>
+  <path class="done" d="M416 296L680 296"/>
+  <circle class="ink-fill" cx="516" cy="296" r="6"/>
+  <text x="516" y="320" class="note" text-anchor="middle">retested</text>
+  <circle class="ink-fill" cx="640" cy="296" r="6"/>
+  <text x="640" y="320" class="note" text-anchor="middle">real outage</text>
+  <path class="measure" d="M300 360H416M300 355V365M416 355V365"/>
+  <text x="358" y="378" class="note" text-anchor="middle">found on a chosen day, then fixed</text>
+  <path class="axis" d="M160 400L690 400"/>
+  <polygon class="axis-head" points="696,400 688.8,396.5 688.8,403.5"/>
+  <text x="696" y="417" class="note" text-anchor="end">time</text>
+</svg>

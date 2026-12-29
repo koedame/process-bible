@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { catalog } from '../../lib/catalog.js';
+import { pageData } from '../../lib/jsonld.js';
+import { OPTIONAL_SECTIONS } from '../../lib/urls.js';
+import { TYPES } from '../../../../tools/lib/schema.js';
+
+export function getStaticPaths() {
+  return OPTIONAL_SECTIONS.filter((dir) => catalog().sections[dir].length).map((section) => ({ params: { section } }));
+}
+
+const { section } = Astro.params;
+const { title, description } = TYPES[section];
+const path = `/${section}/`;
+---
+<Base title={title} description={description} path={path} jsonLd={pageData({ title, description, path, trail: [] })}>
+  <Breadcrumb trail={[['Home', '/']]} />
+  <h1>{title}</h1>
+  <p class="lede">{description}</p>
+  <ul class="rows">
+    {catalog().sections[section].map((page) => (
+      <li><a href={`${path}${page.id}/`}>{page.title}</a><div><p>{page.description}</p></div></li>
+    ))}
+  </ul>
+</Base>

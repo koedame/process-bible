@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Rolling deployment: instances are replaced one at a time while old and new versions both serve</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="372"/>
+  <text x="20" y="24" class="strong">Old and new versions serve side by side until the last instance changes.</text>
+  <text x="20" y="44" class="note">Schematic. Four instances, one extra allowed during the update.</text>
+  <text x="20" y="82" class="note">instances</text>
+  <polygon class="commit" points="170,96 198,96 198,124 170,124"/>
+  <polygon class="commit" points="170,134 198,134 198,162 170,162"/>
+  <polygon class="commit" points="170,172 198,172 198,200 170,200"/>
+  <polygon class="commit" points="170,210 198,210 198,238 170,238"/>
+  <polygon class="done-fill" points="270,96 298,96 298,124 270,124"/>
+  <polygon class="commit" points="270,134 298,134 298,162 270,162"/>
+  <polygon class="commit" points="270,172 298,172 298,200 270,200"/>
+  <polygon class="commit" points="270,210 298,210 298,238 270,238"/>
+  <polygon class="ghost" points="270,248 298,248 298,276 270,276"/>
+  <polygon class="done-fill" points="370,96 398,96 398,124 370,124"/>
+  <polygon class="done-fill" points="370,134 398,134 398,162 370,162"/>
+  <polygon class="commit" points="370,172 398,172 398,200 370,200"/>
+  <polygon class="commit" points="370,210 398,210 398,238 370,238"/>
+  <polygon class="ghost" points="370,248 398,248 398,276 370,276"/>
+  <polygon class="done-fill" points="470,96 498,96 498,124 470,124"/>
+  <polygon class="done-fill" points="470,134 498,134 498,162 470,162"/>
+  <polygon class="done-fill" points="470,172 498,172 498,200 470,200"/>
+  <polygon class="commit" points="470,210 498,210 498,238 470,238"/>
+  <polygon class="ghost" points="470,248 498,248 498,276 470,276"/>
+  <polygon class="done-fill" points="570,96 598,96 598,124 570,124"/>
+  <polygon class="done-fill" points="570,134 598,134 598,162 570,162"/>
+  <polygon class="done-fill" points="570,172 598,172 598,200 570,200"/>
+  <polygon class="done-fill" points="570,210 598,210 598,238 570,238"/>
+  <polygon class="commit" points="20,120 48,120 48,148 20,148"/>
+  <text x="56" y="139" class="note">old</text>
+  <polygon class="done-fill" points="20,160 48,160 48,188 20,188"/>
+  <text x="56" y="179" class="note">new</text>
+  <polygon class="ghost" points="20,248 48,248 48,276 20,276"/>
+  <text x="56" y="267" class="note">starting</text>
+  <text x="184" y="302" class="note" text-anchor="middle">start</text>
+  <text x="384" y="302" class="on-wait" text-anchor="middle">both versions in service</text>
+  <text x="584" y="302" class="note" text-anchor="middle">done</text>
+  <path class="axis" d="M150 340L684 340"/>
+  <polygon class="axis-head" points="690,340 682.8,336.5 682.8,343.5"/>
+  <text x="690" y="357" class="note" text-anchor="end">time</text>
+</svg>

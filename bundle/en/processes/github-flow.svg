@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 476" data-pb-shows="time branch-merge gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>GitHub Flow: one branch per change, and three accounts of where the deploy goes</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="476"/>
+  <text x="20" y="24" class="strong">One branch per change. The deploy moves around the merge.</text>
+  <text x="20" y="44" class="note">Schematic. One change, drawn three times. Lengths are not measured.</text>
+  <text x="20" y="74" class="strong">Chacon, 2011: merge, then deploy</text>
+  <text x="20" y="106">main</text>
+  <text x="20" y="152">branch</text>
+  <path class="work" d="M100 102L700 102"/>
+  <path class="work" d="M120 102C145 102 145 148 170 148"/>
+  <circle class="commit" cx="200" cy="148" r="4.5"/>
+  <circle class="commit" cx="240" cy="148" r="4.5"/>
+  <circle class="commit" cx="280" cy="148" r="4.5"/>
+  <path class="work" d="M170 148L390 148"/>
+  <path class="work" d="M390 148C420 148 420 102 450 102"/>
+  <rect class="ink-fill" x="367" y="136" width="6" height="24"/>
+  <text x="370" y="177" class="note" text-anchor="middle">sign-off and CI</text>
+  <circle class="merge" cx="450" cy="102" r="6"/>
+  <path class="done" d="M490 96L490 74"/>
+  <polygon class="done-fill" points="490,74 504,79 490,84"/>
+  <text x="512" y="92" class="on-done">deploy at once</text>
+  <text x="20" y="200" class="strong">GitHub.com, 2015: deploy the branch, then merge</text>
+  <text x="20" y="232">main</text>
+  <text x="20" y="278">branch</text>
+  <path class="work" d="M100 228L700 228"/>
+  <path class="work" d="M120 228C145 228 145 274 170 274"/>
+  <circle class="commit" cx="200" cy="274" r="4.5"/>
+  <circle class="commit" cx="240" cy="274" r="4.5"/>
+  <circle class="commit" cx="280" cy="274" r="4.5"/>
+  <path class="work" d="M170 274L540 274"/>
+  <path class="work" d="M540 274C570 274 570 228 600 228"/>
+  <rect class="ink-fill" x="317" y="262" width="6" height="24"/>
+  <text x="320" y="303" class="note" text-anchor="middle">CI, review, staging</text>
+  <path class="done" d="M390 268L390 246"/>
+  <polygon class="done-fill" points="390,246 404,251 390,256"/>
+  <text x="412" y="264" class="on-done">deploy</text>
+  <path class="measure" d="M390 288H540M390 283V293M540 283V293"/>
+  <text x="465" y="308" class="note" text-anchor="middle">confirmed in production</text>
+  <circle class="merge" cx="600" cy="228" r="6"/>
+  <text x="20" y="326" class="strong">GitHub Docs, read in 2026: approve, merge, delete the branch</text>
+  <text x="20" y="358">main</text>
+  <text x="20" y="404">branch</text>
+  <path class="work" d="M100 354L700 354"/>
+  <path class="work" d="M120 354C145 354 145 400 170 400"/>
+  <circle class="commit" cx="200" cy="400" r="4.5"/>
+  <circle class="commit" cx="240" cy="400" r="4.5"/>
+  <circle class="commit" cx="280" cy="400" r="4.5"/>
+  <path class="work" d="M170 400L390 400"/>
+  <path class="work" d="M390 400C420 400 420 354 450 354"/>
+  <rect class="ink-fill" x="367" y="388" width="6" height="24"/>
+  <text x="370" y="429" class="note" text-anchor="middle">approval</text>
+  <circle class="merge" cx="450" cy="354" r="6"/>
+  <text x="470" y="404" class="note">branch deleted</text>
+  <text x="470" y="344" class="note">no deploy step listed</text>
+  <path class="axis" d="M100 444L698 444"/>
+  <polygon class="axis-head" points="704,444 696.8,440.5 696.8,447.5"/>
+  <text x="704" y="461" class="note" text-anchor="end">time</text>
+</svg>

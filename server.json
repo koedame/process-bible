@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.koedame/process-bible",
+  "title": "Process Bible",
+  "description": "Ways of working in software, product and design: what each solves, when it fits, and sources.",
+  "version": "1.0.0",
+  "websiteUrl": "https://process-bible.koeda.me/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://process-bible.koeda.me/mcp"
+    }
+  ]
+}

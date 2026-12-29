@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time feedback-delay handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>W-model in Spillner's 2002 form: development and testing run side by side, and each test is prepared early and run after programming</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">Each test is designed early and waits until after coding to run.</text>
+  <text x="20" y="44" class="note">Schematic, after Spillner (2002). An arc is a designed test waiting to run. Widths are not durations.</text>
+  <text x="20" y="72" class="on-work strong">Development</text>
+  <path class="work" d="M20 128L699 128"/>
+  <circle class="ink-fill" cx="68.5" cy="128" r="6"/>
+  <text x="68.5" y="94" text-anchor="middle">Require-</text>
+  <text x="68.5" y="111" text-anchor="middle">ments</text>
+  <circle class="ink-fill" cx="165.5" cy="128" r="6"/>
+  <text x="165.5" y="94" text-anchor="middle">System</text>
+  <text x="165.5" y="111" text-anchor="middle">design</text>
+  <circle class="ink-fill" cx="262.5" cy="128" r="6"/>
+  <text x="262.5" y="94" text-anchor="middle">Component</text>
+  <text x="262.5" y="111" text-anchor="middle">spec</text>
+  <circle class="ink-fill" cx="359.5" cy="128" r="6"/>
+  <text x="359.5" y="94" text-anchor="middle">Program-</text>
+  <text x="359.5" y="111" text-anchor="middle">ming</text>
+  <circle class="ink-fill" cx="456.5" cy="128" r="6"/>
+  <text x="456.5" y="94" text-anchor="middle">Debug and</text>
+  <text x="456.5" y="111" text-anchor="middle">change</text>
+  <circle class="ink-fill" cx="553.5" cy="128" r="6"/>
+  <text x="553.5" y="94" text-anchor="middle">Debug and</text>
+  <text x="553.5" y="111" text-anchor="middle">change</text>
+  <circle class="ink-fill" cx="650.5" cy="128" r="6"/>
+  <text x="650.5" y="94" text-anchor="middle">Debug and</text>
+  <text x="650.5" y="111" text-anchor="middle">change</text>
+  <text x="80.5" y="206" class="on-work strong">Testing</text>
+  <path class="work" d="M20 218L699 218"/>
+  <circle class="ink-fill" cx="68.5" cy="218" r="6"/>
+  <text x="68.5" y="240" text-anchor="middle">Prepare</text>
+  <text x="68.5" y="257" text-anchor="middle">system test</text>
+  <circle class="ink-fill" cx="165.5" cy="218" r="6"/>
+  <text x="165.5" y="240" text-anchor="middle">Prepare integ-</text>
+  <text x="165.5" y="257" text-anchor="middle">ration test</text>
+  <circle class="ink-fill" cx="262.5" cy="218" r="6"/>
+  <text x="262.5" y="240" text-anchor="middle">Prepare com-</text>
+  <text x="262.5" y="257" text-anchor="middle">ponent test</text>
+  <circle class="ink-fill" cx="456.5" cy="218" r="6"/>
+  <text x="456.5" y="240" text-anchor="middle">Run com-</text>
+  <text x="456.5" y="257" text-anchor="middle">ponent test</text>
+  <circle class="ink-fill" cx="553.5" cy="218" r="6"/>
+  <text x="553.5" y="240" text-anchor="middle">Run integ-</text>
+  <text x="553.5" y="257" text-anchor="middle">ration test</text>
+  <circle class="ink-fill" cx="650.5" cy="218" r="6"/>
+  <text x="650.5" y="240" text-anchor="middle">Run</text>
+  <text x="650.5" y="257" text-anchor="middle">system test</text>
+  <path class="measure" d="M68.5 137L68.5 209"/>
+  <polygon class="ink-fill" points="68.5,209 72,201.8 65,201.8"/>
+  <path class="measure" d="M165.5 137L165.5 209"/>
+  <polygon class="ink-fill" points="165.5,209 169,201.8 162,201.8"/>
+  <path class="measure" d="M262.5 137L262.5 209"/>
+  <polygon class="ink-fill" points="262.5,209 266,201.8 259,201.8"/>
+  <text x="272.5" y="170" class="note">reviewed</text>
+  <text x="272.5" y="187" class="note">documents</text>
+  <path class="measure" d="M456.5 209L456.5 137"/>
+  <polygon class="ink-fill" points="456.5,137 453,144.2 460,144.2"/>
+  <path class="measure" d="M553.5 209L553.5 137"/>
+  <polygon class="ink-fill" points="553.5,137 550,144.2 557,144.2"/>
+  <path class="measure" d="M650.5 209L650.5 137"/>
+  <polygon class="ink-fill" points="650.5,137 647,144.2 654,144.2"/>
+  <text x="446.5" y="170" class="note" text-anchor="end">failures</text>
+  <text x="446.5" y="187" class="note" text-anchor="end">found</text>
+  <path class="loop" d="M262.5 264C301.3 290.6 417.7 290.6 456.5 264"/>
+  <polygon class="loop-head" points="456.5,264 448.6,265.2 452.5,270.9"/>
+  <path class="loop" d="M165.5 264C243.1 359.8 475.9 359.8 553.5 264"/>
+  <polygon class="loop-head" points="553.5,264 546.3,267.4 551.7,271.8"/>
+  <path class="loop" d="M68.5 264C184.9 434.2 534.1 434.2 650.5 264"/>
+  <polygon class="loop-head" points="650.5,264 643.6,268 649.3,271.9"/>
+  <text x="359.5" y="276" class="on-loop" text-anchor="middle">component</text>
+  <text x="359.5" y="325" class="on-loop" text-anchor="middle">integration</text>
+  <text x="359.5" y="373" class="on-loop strong" text-anchor="middle">system test: the longest wait</text>
+  <path class="axis" d="M20 408L694 408"/>
+  <polygon class="axis-head" points="700,408 692.8,404.5 692.8,411.5"/>
+  <text x="700" y="425" class="note" text-anchor="end">time</text>
+</svg>

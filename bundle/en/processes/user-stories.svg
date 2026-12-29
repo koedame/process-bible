@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" data-pb-shows="time abstraction-level" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>User stories: a short card gains detail in two main conversations and ends in acceptance tests</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="420"/>
+  <text x="20" y="24" class="strong">The card stays short. The detail is added by talking, late, and ends as tests.</text>
+  <text x="20" y="44" class="note">Schematic. Each line is one detail of the story that has been settled.</text>
+  <rect class="period" x="190" y="74" width="110" height="290" rx="4"/>
+  <rect class="period" x="390" y="74" width="110" height="290" rx="4"/>
+  <text x="245" y="94" class="note" text-anchor="middle">release planning</text>
+  <text x="245" y="111" class="note" text-anchor="middle">talk, estimate</text>
+  <text x="445" y="94" class="note" text-anchor="middle">iteration planning</text>
+  <text x="445" y="111" class="note" text-anchor="middle">talk, define tests</text>
+  <rect class="card" x="40" y="214" width="90" height="36" rx="4"/>
+  <text x="85" y="237" class="on-wait" text-anchor="middle">card</text>
+  <path class="work" d="M130 232L220 210"/>
+  <path class="work" d="M130 232L220 232"/>
+  <path class="work" d="M130 232L220 254"/>
+  <path class="work" d="M220 210L390 210"/>
+  <path class="work" d="M220 232L390 232"/>
+  <path class="work" d="M220 254L390 254"/>
+  <path class="work" d="M390 210L430 164"/>
+  <path class="work" d="M390 210L430 181"/>
+  <path class="work" d="M390 210L430 198"/>
+  <path class="work" d="M390 232L430 215"/>
+  <path class="work" d="M390 232L430 232"/>
+  <path class="work" d="M390 232L430 249"/>
+  <path class="work" d="M390 254L430 266"/>
+  <path class="work" d="M390 254L430 283"/>
+  <path class="work" d="M390 254L430 300"/>
+  <path class="work" d="M430 164L590 164"/>
+  <path class="work" d="M430 181L590 181"/>
+  <path class="work" d="M430 198L590 198"/>
+  <path class="work" d="M430 215L590 215"/>
+  <path class="work" d="M430 232L590 232"/>
+  <path class="work" d="M430 249L590 249"/>
+  <path class="work" d="M430 266L590 266"/>
+  <path class="work" d="M430 283L590 283"/>
+  <path class="work" d="M430 300L590 300"/>
+  <path class="work" d="M590 164L640 232"/>
+  <path class="work" d="M590 181L640 232"/>
+  <path class="work" d="M590 198L640 232"/>
+  <path class="work" d="M590 215L640 232"/>
+  <path class="work" d="M590 232L640 232"/>
+  <path class="work" d="M590 249L640 232"/>
+  <path class="work" d="M590 266L640 232"/>
+  <path class="work" d="M590 283L640 232"/>
+  <path class="work" d="M590 300L640 232"/>
+  <rect class="ink-fill" x="637" y="196" width="6" height="72"/>
+  <circle class="ink-fill" cx="640" cy="232" r="6"/>
+  <text x="640" y="180" class="on-done" text-anchor="middle">tests run</text>
+  <text x="648" y="344" class="note" text-anchor="middle">end of iteration</text>
+  <path class="axis" d="M20 386L698 386"/>
+  <polygon class="axis-head" points="704,386 696.8,382.5 696.8,389.5"/>
+  <text x="704" y="403" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,38 @@
+#!/usr/bin/env node
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { checkSkill } from './lib/skill.js';
+
+const USAGE = `Usage: check-skill [--catalog <file>] [<repository dir>]
+
+Puts the agent skill of <repository dir> (default: the repository that holds this script) together in memory, the
+hand-written files in skills/process-bible/ and the catalog made from bundle/, and prints one line per problem:
+  <file>: <how to fix>
+
+It fails when SKILL.md has bad frontmatter, when a link points to a file the skill does not hold, when a process page
+gets no card, when a Markdown template does not end with a newline, when the skill's LICENSE differs from the
+repository's and when the skill is over 5 MB unpacked or over 512 files.
+
+  --catalog <file>  list of the processes the site will cover (default: ./catalog.json)
+
+Exit status: 0 clean, 1 problems found, 2 usage error.`;
+
+const here = (path) => fileURLToPath(new URL(path, import.meta.url));
+const args = process.argv.slice(2);
+if (args.includes('--help')) {
+  console.log(USAGE);
+  process.exit(0);
+}
+let catalogFile = here('./catalog.json');
+if (args[0] === '--catalog' && args[1]) catalogFile = args.splice(0, 2)[1];
+if (args.length > 1 || args[0]?.startsWith('-')) {
+  console.error(USAGE);
+  process.exit(2);
+}
+const repo = resolve(args[0] ?? here('..'));
+const listed = JSON.parse(readFileSync(catalogFile, 'utf8'));
+const { findings, files } = checkSkill(repo, listed);
+for (const f of findings) console.log(`${f.path}: ${f.message}`);
+console.log(`${files} skill file${files === 1 ? '' : 's'} checked, ${findings.length} problem${findings.length === 1 ? '' : 's'}`);
+process.exit(findings.length ? 1 : 0);

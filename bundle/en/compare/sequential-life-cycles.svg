@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 596" data-pb-shows="time feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Waterfall, V-model, W-model and Spiral: when test work starts, and how long two mistakes made in the requirements stay hidden</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="596"/>
+  <text x="20" y="24" class="strong">Earlier test work finds vague wording sooner. A wrong need takes users to find.</text>
+  <text x="20" y="44" class="note">Schematic, on one scale. Blue: test work. Dot: a test run. Red diamond: the mistake is found.</text>
+  <text x="190.6" y="70" class="note" text-anchor="middle">requirements</text>
+  <text x="303.8" y="70" class="note" text-anchor="middle">design</text>
+  <text x="417" y="70" class="note" text-anchor="middle">programming</text>
+  <text x="558.5" y="70" class="note" text-anchor="middle">testing</text>
+  <text x="671.7" y="70" class="note" text-anchor="middle">users</text>
+  <path class="ghost" d="M247.2 58L247.2 78"/>
+  <path class="ghost" d="M247.2 118L247.2 178"/>
+  <path class="ghost" d="M247.2 218L247.2 278"/>
+  <path class="ghost" d="M247.2 318L247.2 378"/>
+  <path class="ghost" d="M247.2 418L247.2 472"/>
+  <path class="ghost" d="M360.4 58L360.4 78"/>
+  <path class="ghost" d="M360.4 118L360.4 178"/>
+  <path class="ghost" d="M360.4 218L360.4 278"/>
+  <path class="ghost" d="M360.4 318L360.4 378"/>
+  <path class="ghost" d="M360.4 418L360.4 472"/>
+  <path class="ghost" d="M473.6 58L473.6 78"/>
+  <path class="ghost" d="M473.6 118L473.6 178"/>
+  <path class="ghost" d="M473.6 218L473.6 278"/>
+  <path class="ghost" d="M473.6 318L473.6 378"/>
+  <path class="ghost" d="M473.6 418L473.6 472"/>
+  <path class="ghost" d="M643.4 58L643.4 78"/>
+  <path class="ghost" d="M643.4 118L643.4 178"/>
+  <path class="ghost" d="M643.4 218L643.4 278"/>
+  <path class="ghost" d="M643.4 318L643.4 378"/>
+  <path class="ghost" d="M643.4 418L643.4 472"/>
+  <path class="axis" d="M16 80L704 80"/>
+  <text x="16" y="108" class="strong">Waterfall</text>
+  <text x="16" y="125" class="note">one pass</text>
+  <path class="work" d="M473.6 110L643.4 110"/>
+  <text x="475.6" y="103" class="on-work">tests written and run</text>
+  <circle class="ink-fill" cx="643.4" cy="110" r="6"/>
+  <path class="wait" d="M156.6 142L609.1 142"/>
+  <polygon class="urgent-fill" points="615.1,135 621.1,142 615.1,149 609.1,142"/>
+  <text x="141.7" y="136" class="on-wait">vague wording</text>
+  <path class="wait" d="M156.6 166L688.3 166"/>
+  <polygon class="urgent-fill" points="694.3,159 700.3,166 694.3,173 688.3,166"/>
+  <text x="141.7" y="160" class="on-wait">wrong need</text>
+  <path class="axis" d="M16 180L704 180"/>
+  <text x="16" y="208" class="strong">V-model</text>
+  <text x="16" y="225" class="note">check plans</text>
+  <path class="work" d="M139.7 210L360.4 210"/>
+  <text x="141.7" y="203" class="on-work">how to check each level is planned</text>
+  <circle class="ink-fill" cx="513.2" cy="210" r="6"/>
+  <circle class="ink-fill" cx="569.8" cy="210" r="6"/>
+  <circle class="ink-fill" cx="626.4" cy="210" r="6"/>
+  <circle class="ink-fill" cx="677.4" cy="210" r="6"/>
+  <path class="wait" d="M156.6 242L184.6 242"/>
+  <polygon class="urgent-fill" points="190.6,235 196.6,242 190.6,249 184.6,242"/>
+  <text x="141.7" y="236" class="on-wait">vague</text>
+  <path class="wait" d="M156.6 266L688.3 266"/>
+  <polygon class="urgent-fill" points="694.3,259 700.3,266 694.3,273 688.3,266"/>
+  <text x="141.7" y="260" class="on-wait">wrong need</text>
+  <path class="axis" d="M16 280L704 280"/>
+  <text x="16" y="308" class="strong">W-model</text>
+  <text x="16" y="325" class="note">testers beside</text>
+  <path class="work" d="M139.7 310L473.6 310"/>
+  <text x="141.7" y="303" class="on-work">testers review documents and write test cases</text>
+  <circle class="ink-fill" cx="513.2" cy="310" r="6"/>
+  <circle class="ink-fill" cx="569.8" cy="310" r="6"/>
+  <circle class="ink-fill" cx="626.4" cy="310" r="6"/>
+  <path class="wait" d="M156.6 342L229.9 342"/>
+  <polygon class="urgent-fill" points="235.9,335 241.9,342 235.9,349 229.9,342"/>
+  <text x="141.7" y="336" class="on-wait">vague</text>
+  <path class="wait" d="M156.6 366L688.3 366"/>
+  <polygon class="urgent-fill" points="694.3,359 700.3,366 694.3,373 688.3,366"/>
+  <text x="141.7" y="360" class="on-wait">wrong need</text>
+  <path class="axis" d="M16 380L704 380"/>
+  <text x="16" y="408" class="strong">Spiral</text>
+  <text x="16" y="425" class="note">risk first</text>
+  <path class="work" d="M139.7 410L247.2 410"/>
+  <text x="141.7" y="403" class="on-work">prototype</text>
+  <text x="481.6" y="414" class="note">risk sets test effort</text>
+  <circle class="ink-fill" cx="626.4" cy="410" r="6"/>
+  <path class="wait" d="M156.6 442L224.2 442"/>
+  <polygon class="urgent-fill" points="230.2,435 236.2,442 230.2,449 224.2,442"/>
+  <text x="141.7" y="436" class="on-wait">vague</text>
+  <path class="wait" d="M156.6 466L224.2 466"/>
+  <polygon class="urgent-fill" points="230.2,459 236.2,466 230.2,473 224.2,466"/>
+  <text x="141.7" y="460" class="on-wait">wrong need</text>
+  <path class="ghost" d="M236.2 488L688.3 488"/>
+  <polygon class="urgent-fill" points="694.3,481 700.3,488 694.3,495 688.3,488"/>
+  <text x="635.4" y="482" class="note" text-anchor="end">if nobody names it a risk</text>
+  <path class="axis" d="M16 504L704 504"/>
+  <text x="253.2" y="525" class="note">V: the user validates last. W: its tests come from the same documents.</text>
+  <path class="axis" d="M134 546L698 546"/>
+  <polygon class="axis-head" points="704,546 696.8,542.5 696.8,549.5"/>
+  <text x="704" y="563" class="note" text-anchor="end">time</text>
+</svg>

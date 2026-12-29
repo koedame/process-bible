@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" data-pb-shows="time" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Editions of ISO/IEC 12207 and of Common Frame on one time axis, with each Common Frame edition linked to the standard it is built on</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="322"/>
+  <text x="20" y="24" class="strong">Common Frame editions followed the standard until 2013.</text>
+  <text x="20" y="44" class="note">The 2009 second edition of the 2007 version is not shown.</text>
+  <text x="20" y="112">12207</text>
+  <text x="20" y="129" class="note">the standard</text>
+  <text x="20" y="220">Common Frame</text>
+  <text x="20" y="237" class="note">in Japan</text>
+  <path class="work" d="M170 114L700 114"/>
+  <path class="work" d="M218 222L458 222"/>
+  <circle class="commit" cx="170" cy="114" r="4.5"/>
+  <text x="170" y="100" text-anchor="middle">1995</text>
+  <circle class="commit" cx="378" cy="114" r="4.5"/>
+  <text x="378" y="100" text-anchor="middle">2008</text>
+  <circle class="commit" cx="522" cy="114" r="4.5"/>
+  <text x="522" y="100" text-anchor="middle">2017</text>
+  <circle class="commit" cx="666" cy="114" r="4.5"/>
+  <text x="666" y="100" text-anchor="middle">2026</text>
+  <circle class="commit" cx="282" cy="114" r="4.5"/>
+  <circle class="commit" cx="314" cy="114" r="4.5"/>
+  <text x="298" y="100" class="note" text-anchor="middle">amendments</text>
+  <circle class="commit" cx="218" cy="222" r="4.5"/>
+  <text x="218" y="248" text-anchor="middle">1998</text>
+  <circle class="commit" cx="362" cy="222" r="4.5"/>
+  <text x="362" y="248" text-anchor="middle">2007</text>
+  <circle class="commit" cx="458" cy="222" r="4.5"/>
+  <text x="458" y="248" text-anchor="middle">2013</text>
+  <path class="measure" d="M170 121L218 214"/>
+  <polygon class="ink-fill" points="218,214 217.8,206 211.6,209.2"/>
+  <path class="measure" d="M314 121L362 214"/>
+  <polygon class="ink-fill" points="362,214 361.8,206 355.6,209.2"/>
+  <path class="measure" d="M378 121L458 214"/>
+  <polygon class="ink-fill" points="458,214 455.9,206.3 450.7,210.8"/>
+  <text x="514" y="218">no edition for</text>
+  <text x="514" y="235">2017 or later</text>
+  <path class="axis" d="M20 298L698 298"/>
+  <polygon class="axis-head" points="704,298 696.8,294.5 696.8,301.5"/>
+  <text x="704" y="315" class="note" text-anchor="end">time</text>
+</svg>

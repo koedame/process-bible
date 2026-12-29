@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" data-pb-shows="time feedback-delay handoff gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>DevOps: across a wall a change waits and production is heard late, and on a shared path each change is released and heard from soon</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="470"/>
+  <text x="20" y="24" class="strong">Without the wall, a team learns sooner what its change does.</text>
+  <text x="20" y="44" class="note">Schematic. The number of changes and the lengths of the waits are invented.</text>
+  <circle class="commit" cx="28" cy="62" r="4.5"/>
+  <text x="40" y="67" class="note">a change</text>
+  <path class="done" d="M134 70L134 52"/>
+  <polygon class="done-fill" points="134,52 148,57 134,62"/>
+  <text x="154" y="67" class="note">released to production</text>
+  <circle class="ink-fill" cx="346" cy="62" r="6"/>
+  <text x="360" y="67" class="note">developers hear what production shows</text>
+  <text x="20" y="100" class="strong">Developers and operators apart</text>
+  <text x="20" y="165">developers</text>
+  <text x="20" y="229">operators</text>
+  <path class="work" d="M150 160L310 160"/>
+  <circle class="commit" cx="180" cy="160" r="4.5"/>
+  <circle class="commit" cx="225" cy="160" r="4.5"/>
+  <circle class="commit" cx="270" cy="160" r="4.5"/>
+  <rect class="ink-fill" x="337" y="136" width="6" height="112"/>
+  <path class="measure" d="M310 160L370 224"/>
+  <polygon class="ink-fill" points="370,224 367.6,216.4 362.5,221.1"/>
+  <text x="340" y="266" class="note" text-anchor="middle">ticket over the wall</text>
+  <path class="wait" d="M370 224H500"/>
+  <text x="435" y="214" class="on-wait" text-anchor="middle">waits</text>
+  <path class="work" d="M500 224L690 224"/>
+  <path class="done" d="M510 224L510 202"/>
+  <polygon class="done-fill" points="510,202 524,207 510,212"/>
+  <path class="loop" d="M180 150C272 75.5 548 139.5 640 214"/>
+  <polygon class="loop-head" points="640,214 636.6,206.8 632.2,212.2"/>
+  <text x="470" y="100" class="on-loop" text-anchor="middle">until developers hear from production</text>
+  <circle class="ink-fill" cx="640" cy="224" r="6"/>
+  <text x="20" y="310" class="strong">Shared responsibility</text>
+  <text x="20" y="360">developers and</text>
+  <text x="20" y="387">operators</text>
+  <path class="work" d="M150 370L690 370"/>
+  <circle class="commit" cx="180" cy="370" r="4.5"/>
+  <path class="done" d="M216 370L216 348"/>
+  <polygon class="done-fill" points="216,348 230,353 216,358"/>
+  <path class="loop" d="M180 362C196 316.8 244 316.8 260 362"/>
+  <polygon class="loop-head" points="260,362 260.9,354 254.3,356.4"/>
+  <circle class="ink-fill" cx="260" cy="370" r="6"/>
+  <circle class="commit" cx="300" cy="370" r="4.5"/>
+  <path class="done" d="M336 370L336 348"/>
+  <polygon class="done-fill" points="336,348 350,353 336,358"/>
+  <path class="loop" d="M300 362C316 316.8 364 316.8 380 362"/>
+  <polygon class="loop-head" points="380,362 380.9,354 374.3,356.4"/>
+  <circle class="ink-fill" cx="380" cy="370" r="6"/>
+  <circle class="commit" cx="420" cy="370" r="4.5"/>
+  <path class="done" d="M456 370L456 348"/>
+  <polygon class="done-fill" points="456,348 470,353 456,358"/>
+  <path class="loop" d="M420 362C436 316.8 484 316.8 500 362"/>
+  <polygon class="loop-head" points="500,362 500.9,354 494.3,356.4"/>
+  <circle class="ink-fill" cx="500" cy="370" r="6"/>
+  <circle class="commit" cx="540" cy="370" r="4.5"/>
+  <path class="done" d="M576 370L576 348"/>
+  <polygon class="done-fill" points="576,348 590,353 576,358"/>
+  <path class="loop" d="M540 362C556 316.8 604 316.8 620 362"/>
+  <polygon class="loop-head" points="620,362 620.9,354 614.3,356.4"/>
+  <circle class="ink-fill" cx="620" cy="370" r="6"/>
+  <text x="440" y="310" class="on-loop" text-anchor="middle">production is heard from after each release</text>
+  <path class="axis" d="M20 436L698 436"/>
+  <polygon class="axis-head" points="704,436 696.8,432.5 696.8,439.5"/>
+  <text x="704" y="453" class="note" text-anchor="end">time</text>
+</svg>

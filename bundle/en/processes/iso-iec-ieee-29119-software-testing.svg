@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-pb-shows="time abstraction-level handoff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>The three layers of test processes on one time axis: organizational policy and strategy, a project that plans and controls, and repeated dynamic test cycles</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="440"/>
+  <text x="20" y="24" class="strong">Policy comes down from the organization. Measures and feedback go back up.</text>
+  <text x="20" y="44" class="note">Schematic, after Reid's account of ISO/IEC/IEEE 29119-2:2013. Widths are not durations.</text>
+  <text x="20" y="110" class="strong">Organization</text>
+  <text x="20" y="128" class="note">one process</text>
+  <text x="20" y="212" class="strong">Project</text>
+  <text x="20" y="230" class="note">test management</text>
+  <text x="20" y="324" class="strong">Testing</text>
+  <text x="20" y="342" class="note">dynamic processes</text>
+  <text x="170" y="94">test policy and test strategy, shared across projects</text>
+  <path class="work" d="M170 112L700 112"/>
+  <circle class="commit" cx="170" cy="112" r="4.5"/>
+  <rect class="period" x="270" y="304" width="92" height="44" rx="4"/>
+  <rect class="period" x="404" y="304" width="92" height="44" rx="4"/>
+  <rect class="period" x="538" y="304" width="92" height="44" rx="4"/>
+  <path class="work" d="M230 214L640 214"/>
+  <circle class="ink-fill" cx="230" cy="214" r="6"/>
+  <circle class="ink-fill" cx="640" cy="214" r="6"/>
+  <text x="222" y="200" text-anchor="end">test plan</text>
+  <text x="436" y="200" text-anchor="middle">monitor and control</text>
+  <text x="640" y="200" text-anchor="middle">completion report</text>
+  <path class="measure" d="M230 120L230 206"/>
+  <polygon class="ink-fill" points="230,206 233.5,198.8 226.5,198.8"/>
+  <text x="240" y="168">policy, strategy</text>
+  <path class="measure" d="M540 206L540 120"/>
+  <polygon class="ink-fill" points="540,120 536.5,127.2 543.5,127.2"/>
+  <text x="530" y="168" text-anchor="end">feedback</text>
+  <path class="work" d="M270 326L362 326"/>
+  <circle class="ink-fill" cx="270" cy="326" r="6"/>
+  <path class="measure" d="M290 222L290 318"/>
+  <polygon class="ink-fill" points="290,318 293.5,310.8 286.5,310.8"/>
+  <path class="measure" d="M342 318L342 222"/>
+  <polygon class="ink-fill" points="342,222 338.5,229.2 345.5,229.2"/>
+  <path class="work" d="M404 326L496 326"/>
+  <circle class="ink-fill" cx="404" cy="326" r="6"/>
+  <path class="measure" d="M424 222L424 318"/>
+  <polygon class="ink-fill" points="424,318 427.5,310.8 420.5,310.8"/>
+  <path class="measure" d="M476 318L476 222"/>
+  <polygon class="ink-fill" points="476,222 472.5,229.2 479.5,229.2"/>
+  <path class="work" d="M538 326L630 326"/>
+  <circle class="ink-fill" cx="538" cy="326" r="6"/>
+  <path class="measure" d="M558 222L558 318"/>
+  <polygon class="ink-fill" points="558,318 561.5,310.8 554.5,310.8"/>
+  <path class="measure" d="M610 318L610 222"/>
+  <polygon class="ink-fill" points="610,222 606.5,229.2 613.5,229.2"/>
+  <text x="282" y="276" text-anchor="end">plan,</text>
+  <text x="282" y="293" text-anchor="end">directives</text>
+  <text x="350" y="276">measures</text>
+  <text x="170" y="372" class="note">Testing: design tests, set up the environment, run them, report any incidents.</text>
+  <path class="axis" d="M170 408L694 408"/>
+  <polygon class="axis-head" points="700,408 692.8,404.5 692.8,411.5"/>
+  <text x="700" y="425" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 462" data-pb-shows="time divergence-convergence feedback-delay gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Design Sprint: one week in which options widen and narrow, and questions set on Monday meet customers on Friday</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="462"/>
+  <text x="20" y="24" class="strong">Five days from a challenge to customer reactions, before the product is built.</text>
+  <text x="20" y="42" class="note">Schematic. Height is the range of options open.</text>
+  <text x="104" y="66" class="strong" text-anchor="middle">Monday</text>
+  <text x="104" y="83" class="note" text-anchor="middle">map</text>
+  <text x="232" y="66" class="strong" text-anchor="middle">Tuesday</text>
+  <text x="232" y="83" class="note" text-anchor="middle">sketch</text>
+  <text x="360" y="66" class="strong" text-anchor="middle">Wednesday</text>
+  <text x="360" y="83" class="note" text-anchor="middle">decide</text>
+  <text x="488" y="66" class="strong" text-anchor="middle">Thursday</text>
+  <text x="488" y="83" class="note" text-anchor="middle">prototype</text>
+  <text x="616" y="66" class="strong" text-anchor="middle">Friday</text>
+  <text x="616" y="83" class="note" text-anchor="middle">test</text>
+  <path class="work" d="M40 250C72 250 72 206 104 206"/>
+  <path class="work" d="M104 206C136 206 136 250 168 250"/>
+  <path class="work" d="M40 250C72 250 72 235 104 235"/>
+  <path class="work" d="M104 235C136 235 136 250 168 250"/>
+  <path class="work" d="M40 250C72 250 72 265 104 265"/>
+  <path class="work" d="M104 265C136 265 136 250 168 250"/>
+  <path class="work" d="M40 250C72 250 72 294 104 294"/>
+  <path class="work" d="M104 294C136 294 136 250 168 250"/>
+  <circle class="ink-fill" cx="168" cy="250" r="6"/>
+  <path class="work" d="M168 250C232 250 232 170 296 170"/>
+  <path class="work" d="M168 250C232 250 232 196 296 196"/>
+  <path class="work" d="M168 250C232 250 232 222 296 222"/>
+  <path class="work" d="M168 250C232 250 232 250 296 250"/>
+  <path class="work" d="M168 250C232 250 232 278 296 278"/>
+  <path class="work" d="M168 250C232 250 232 304 296 304"/>
+  <path class="work" d="M168 250C232 250 232 330 296 330"/>
+  <path class="ghost" d="M296 170C313 170 313 170 330 170"/>
+  <path class="reject" d="M330.5 165.5L339.5 174.5M330.5 174.5L339.5 165.5"/>
+  <path class="ghost" d="M296 196C313 196 313 196 330 196"/>
+  <path class="reject" d="M330.5 191.5L339.5 200.5M330.5 200.5L339.5 191.5"/>
+  <path class="work" d="M296 222C360 222 360 250 424 250"/>
+  <path class="ghost" d="M296 250C313 250 313 250 330 250"/>
+  <path class="reject" d="M330.5 245.5L339.5 254.5M330.5 254.5L339.5 245.5"/>
+  <path class="ghost" d="M296 278C313 278 313 278 330 278"/>
+  <path class="reject" d="M330.5 273.5L339.5 282.5M330.5 282.5L339.5 273.5"/>
+  <path class="ghost" d="M296 304C313 304 313 304 330 304"/>
+  <path class="reject" d="M330.5 299.5L339.5 308.5M330.5 308.5L339.5 299.5"/>
+  <path class="ghost" d="M296 330C313 330 313 330 330 330"/>
+  <path class="reject" d="M330.5 325.5L339.5 334.5M330.5 334.5L339.5 325.5"/>
+  <rect class="ink-fill" x="359" y="206" width="6" height="58"/>
+  <path class="work" d="M424 250L680 250"/>
+  <circle class="ink-fill" cx="580" cy="250" r="6"/>
+  <circle class="ink-fill" cx="598" cy="250" r="6"/>
+  <circle class="ink-fill" cx="616" cy="250" r="6"/>
+  <circle class="ink-fill" cx="634" cy="250" r="6"/>
+  <circle class="ink-fill" cx="652" cy="250" r="6"/>
+  <rect class="ink-fill" x="677" y="224" width="6" height="52"/>
+  <path class="loop" d="M104 198C206.4 123.5 513.6 167.5 616 242"/>
+  <polygon class="loop-head" points="616,242 612.2,234.9 608.1,240.6"/>
+  <text x="360" y="116" class="on-loop" text-anchor="middle">wait for an answer to Monday’s questions: the same week</text>
+  <text x="104" y="318" class="note" text-anchor="middle">one target</text>
+  <text x="240" y="350" class="note" text-anchor="middle">a sketch per person</text>
+  <text x="374" y="350" text-anchor="middle">the Decider picks</text>
+  <text x="488" y="278" class="note" text-anchor="middle">a realistic fake</text>
+  <text x="616" y="278" text-anchor="middle">five customers</text>
+  <text x="700" y="318" text-anchor="end">then the Decider</text>
+  <text x="700" y="335" class="note" text-anchor="end">sets the next step</text>
+  <path class="measure" d="M184 376H544M184 371V381M544 371V381"/>
+  <text x="360" y="397" class="note" text-anchor="middle">recruit Friday’s customers</text>
+  <path class="axis" d="M20 430L698 430"/>
+  <polygon class="axis-head" points="704,430 696.8,426.5 696.8,433.5"/>
+  <text x="704" y="447" class="note" text-anchor="end">time</text>
+</svg>

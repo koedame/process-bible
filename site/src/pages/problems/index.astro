@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { catalog, helpersOf, problemGroups } from '../../lib/catalog.js';
+import { pageData } from '../../lib/jsonld.js';
+import { TYPES } from '../../../../tools/lib/schema.js';
+
+const data = catalog();
+const groups = problemGroups(data).filter((g) => g.pages.length);
+const description = TYPES.problems.description;
+const helpers = (id) => {
+  const n = helpersOf(data, id).length;
+  return n === 0 ? 'No process listed yet' : `${n} ${n === 1 ? 'process answers' : 'processes answer'} it`;
+};
+---
+<Base title="Problems" description={description} path="/problems/" jsonLd={pageData({ title: 'Problems', description, path: '/problems/', trail: [] })}>
+  <Breadcrumb trail={[['Home', '/']]} />
+  <h1>Problems</h1>
+  <p class="lede">{description}</p>
+  <ul class="jump">{groups.map((g) => <li><a href={`#${g.key}`}>{g.title}</a></li>)}</ul>
+  {groups.map((group) => (
+    <section aria-labelledby={group.key}>
+      <h2 id={group.key}>{group.title}</h2>
+      <ul class="rows">
+        {group.pages.map((page) => (
+          <li>
+            <a href={`/problems/${page.id}/`}>{page.title}</a>
+            <div>
+              <p>{page.description}</p>
+              <p class="meta">{helpers(page.id)}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

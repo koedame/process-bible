@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 408" data-pb-shows="time gate" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>Human-centred design: planning, then four activities, with evaluation sending work back to any of the three earlier activities, until the design meets the user requirements</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="408"/>
+  <text x="20" y="24" class="strong">Evaluation can send the work back a short way or nearly to the start.</text>
+  <text x="20" y="42" class="note">Schematic. Lengths are not durations. The process may also start at a different point.</text>
+  <text x="381" y="82" text-anchor="middle">users are involved throughout</text>
+  <path class="measure" d="M120 96H642M120 91V101M642 91V101"/>
+  <path class="work" d="M40 180L642 180"/>
+  <circle class="commit" cx="40" cy="180" r="4.5"/>
+  <text x="80" y="146" text-anchor="middle">plan</text>
+  <text x="80" y="163" text-anchor="middle">the work</text>
+  <circle class="commit" cx="120" cy="180" r="4.5"/>
+  <text x="190" y="146" text-anchor="middle">understand the</text>
+  <text x="190" y="163" text-anchor="middle">context of use</text>
+  <circle class="commit" cx="260" cy="180" r="4.5"/>
+  <text x="330" y="146" text-anchor="middle">specify user</text>
+  <text x="330" y="163" text-anchor="middle">requirements</text>
+  <circle class="commit" cx="400" cy="180" r="4.5"/>
+  <text x="462.5" y="146" text-anchor="middle">produce design</text>
+  <text x="462.5" y="163" text-anchor="middle">solutions</text>
+  <circle class="commit" cx="525" cy="180" r="4.5"/>
+  <text x="583.5" y="146" text-anchor="middle">evaluate the</text>
+  <text x="583.5" y="163" text-anchor="middle">design</text>
+  <rect class="ink-fill" x="639" y="156" width="6" height="48"/>
+  <text x="704" y="220" text-anchor="end">design meets</text>
+  <text x="704" y="237" text-anchor="end">user</text>
+  <text x="704" y="254" text-anchor="end">requirements</text>
+  <path class="loop back optional" d="M565 188C532 243.9 433 243.9 400 188"/>
+  <polygon class="loop-head back" points="400,188 400.7,196 406.7,192.4"/>
+  <path class="loop back optional" d="M588 188C522.4 321 325.6 321 260 188"/>
+  <polygon class="loop-head back" points="260,188 260.1,196 266.3,192.9"/>
+  <path class="loop back optional" d="M611 188C512.8 400.8 218.2 400.8 120 188"/>
+  <polygon class="loop-head back" points="120,188 119.9,196 126.2,193.1"/>
+  <text x="482" y="246" class="on-loop" text-anchor="middle">redo the design</text>
+  <text x="414" y="304" class="on-loop" text-anchor="middle">or from the requirements</text>
+  <text x="366" y="365" class="on-loop" text-anchor="middle">or from the context of use</text>
+  <path class="axis" d="M20 384L698 384"/>
+  <polygon class="axis-head" points="704,384 696.8,380.5 696.8,387.5"/>
+  <text x="704" y="401" class="note" text-anchor="end">time</text>
+</svg>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 476" data-pb-shows="time handoff gate feedback-delay" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14">
+  <title>AI pair programming: a developer and an assistant pass small steps back and forth, and each change is checked before it is kept or thrown away</title>
+  <style>
+    .bg { fill: #ffffff; }
+    text { fill: #1f2328; }
+    .note { fill: #59636e; }
+    .on-work { fill: #0969da; }
+    .on-done { fill: #1a7f37; }
+    .on-loop { fill: #8250df; }
+    .on-wait { fill: #9a6700; }
+    .on-urgent { fill: #cf222e; }
+    .axis, .ghost { stroke: #59636e; }
+    .axis-head, .period { fill: #59636e; }
+    .work { stroke: #0969da; }
+    .commit, .envelope { fill: #0969da; }
+    .merge { stroke: #0969da; fill: #ffffff; }
+    .done { stroke: #1a7f37; }
+    .done-fill { fill: #1a7f37; }
+    .loop { stroke: #8250df; }
+    .loop-head { fill: #8250df; }
+    .wait { stroke: #9a6700; }
+    .wait-fill { fill: #9a6700; }
+    .card { stroke: #9a6700; fill: #ffffff; }
+    .urgent { stroke: #cf222e; }
+    .urgent-fill { fill: #cf222e; }
+    .ink-fill { fill: #1f2328; }
+    .measure, .reject { stroke: #1f2328; }
+    .axis, .ghost, .work, .done, .loop, .wait, .urgent, .measure, .reject { fill: none; }
+    .axis { stroke-width: 1; }
+    .work, .done, .urgent { stroke-width: 3; }
+    .loop { stroke-width: 2.5; }
+    .ghost, .wait, .measure, .card, .reject { stroke-width: 1.5; }
+    .merge { stroke-width: 2.5; }
+    .ghost, .optional { stroke-dasharray: 5 4; }
+    .period { opacity: 0.1; }
+    .envelope { opacity: 0.09; }
+    .wait-fill { opacity: 0.24; }
+    .note { font-size: 13px; }
+    .strong { font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      text { fill: #e6edf3; }
+      .note { fill: #9198a1; }
+      .on-work { fill: #58a6ff; }
+      .on-done { fill: #3fb950; }
+      .on-loop { fill: #bc8cff; }
+      .on-wait { fill: #e3b341; }
+      .on-urgent { fill: #ff7b72; }
+      .axis, .ghost { stroke: #9198a1; }
+      .axis-head, .period { fill: #9198a1; }
+      .work { stroke: #58a6ff; }
+      .commit, .envelope { fill: #58a6ff; }
+      .merge { stroke: #58a6ff; fill: #0d1117; }
+      .done { stroke: #3fb950; }
+      .done-fill { fill: #3fb950; }
+      .loop { stroke: #bc8cff; }
+      .loop-head { fill: #bc8cff; }
+      .wait { stroke: #e3b341; }
+      .wait-fill { fill: #e3b341; }
+      .card { stroke: #e3b341; fill: #0d1117; }
+      .urgent { stroke: #ff7b72; }
+      .urgent-fill { fill: #ff7b72; }
+      .ink-fill { fill: #e6edf3; }
+      .measure, .reject { stroke: #e6edf3; }
+    }
+  </style>
+  <rect class="bg" width="720" height="476"/>
+  <text x="20" y="24" class="strong">Small steps: each change is checked before the next one is asked for.</text>
+  <text x="20" y="42" class="note">Schematic. Lengths are not measured. A bar is the developer’s check: read the change, run the tests.</text>
+  <text x="20" y="155" class="strong">developer</text>
+  <text x="20" y="255" class="strong">assistant</text>
+  <path class="ghost" d="M110 150L700 150"/>
+  <path class="ghost" d="M110 250L700 250"/>
+  <text x="178" y="72" text-anchor="middle">talk it over</text>
+  <text x="178" y="90" class="note" text-anchor="middle">no files change</text>
+  <path class="measure" d="M130 158L160 242"/>
+  <polygon class="ink-fill" points="160,242 160.9,234 154.3,236.4"/>
+  <path class="measure" d="M180 242L210 158"/>
+  <polygon class="ink-fill" points="210,158 204.3,163.6 210.9,166"/>
+  <text x="336" y="72" text-anchor="middle">one step</text>
+  <text x="336" y="90" class="note" text-anchor="middle">passes: commit</text>
+  <path class="measure" d="M270 158L300 242"/>
+  <polygon class="ink-fill" points="300,242 300.9,234 294.3,236.4"/>
+  <path class="measure" d="M320 242L350 158"/>
+  <polygon class="ink-fill" points="350,158 344.3,163.6 350.9,166"/>
+  <circle class="commit" cx="310" cy="250" r="4.5"/>
+  <path class="loop" d="M270 142C289.6 110.1 348.4 98.1 368 130"/>
+  <polygon class="loop-head" points="368,130 367.2,122 361.3,125.7"/>
+  <rect class="ink-fill" x="371" y="134" width="6" height="32"/>
+  <circle class="commit" cx="400" cy="150" r="4.5"/>
+  <text x="486" y="72" text-anchor="middle">next step</text>
+  <text x="486" y="90" class="note" text-anchor="middle">fails: discard</text>
+  <path class="measure" d="M420 158L450 242"/>
+  <polygon class="ink-fill" points="450,242 450.9,234 444.3,236.4"/>
+  <path class="measure" d="M470 242L500 158"/>
+  <polygon class="ink-fill" points="500,158 494.3,163.6 500.9,166"/>
+  <circle class="commit" cx="460" cy="250" r="4.5"/>
+  <path class="loop" d="M420 142C439.6 110.1 498.4 98.1 518 130"/>
+  <polygon class="loop-head" points="518,130 517.2,122 511.3,125.7"/>
+  <rect class="ink-fill" x="521" y="134" width="6" height="32"/>
+  <path class="ghost" d="M527 150L548 124"/>
+  <path class="reject" d="M548.5 113.5L557.5 122.5M548.5 122.5L557.5 113.5"/>
+  <text x="636" y="72" text-anchor="middle">asked again</text>
+  <text x="636" y="90" class="note" text-anchor="middle">passes: commit</text>
+  <path class="measure" d="M570 158L600 242"/>
+  <polygon class="ink-fill" points="600,242 600.9,234 594.3,236.4"/>
+  <path class="measure" d="M620 242L650 158"/>
+  <polygon class="ink-fill" points="650,158 644.3,163.6 650.9,166"/>
+  <circle class="commit" cx="610" cy="250" r="4.5"/>
+  <path class="loop" d="M570 142C589.6 110.1 648.4 98.1 668 130"/>
+  <polygon class="loop-head" points="668,130 667.2,122 661.3,125.7"/>
+  <rect class="ink-fill" x="671" y="134" width="6" height="32"/>
+  <circle class="commit" cx="696" cy="150" r="4.5"/>
+  <text x="20" y="308" class="strong">For comparison: one large request, checked once at the end.</text>
+  <text x="20" y="395" class="strong">developer</text>
+  <path class="ghost" d="M110 390L700 390"/>
+  <path class="loop" d="M130 382C232 323.5 538 323.5 640 382"/>
+  <polygon class="loop-head" points="640,382 635.5,375.4 632,381.4"/>
+  <rect class="ink-fill" x="647" y="374" width="6" height="32"/>
+  <rect class="card" x="560" y="414" width="30" height="18" rx="3"/>
+  <rect class="card" x="563" y="409" width="30" height="18" rx="3"/>
+  <rect class="card" x="566" y="404" width="30" height="18" rx="3"/>
+  <rect class="card" x="569" y="399" width="30" height="18" rx="3"/>
+  <rect class="card" x="572" y="394" width="30" height="18" rx="3"/>
+  <text x="548" y="420" class="on-wait" text-anchor="end">changes nobody has read yet</text>
+  <path class="axis" d="M20 450L698 450"/>
+  <polygon class="axis-head" points="704,450 696.8,446.5 696.8,453.5"/>
+  <text x="704" y="467" class="note" text-anchor="end">time in one session</text>
+</svg>

@@ -126,3 +126,21 @@ test('when a kit asks an agent to create a GitHub Actions workflow, it says whic
   assert.ok(steps.length > 0);
   assert.deepEqual(steps.filter(([, step]) => !/permissions? contents: read/.test(step.replace(/\s+/g, ' '))).map(([name]) => name), []);
 });
+
+test('when a kit asks an agent to run checks on release branches, it keeps jobs that deploy or use secrets out', () => {
+  const root = fileURLToPath(new URL('../../bundle/en/start', import.meta.url));
+  const steps = readdirSync(root)
+    .filter((name) => name.endsWith('.md'))
+    .flatMap((name) => readText(join(root, name)).split('\n').filter((line) => /^\d+\. .*\bmain, .*release\/\*\*/.test(line)).map((line) => [name, line]));
+  assert.ok(steps.length > 0);
+  assert.deepEqual(steps.filter(([, line]) => !/deploys, publishes or uses secrets, leave it as it is/.test(line)).map(([name]) => name), []);
+});
+
+test('when a workflow template deploys to an environment, its kit says to let only main deploy there', () => {
+  const root = fileURLToPath(new URL('../../bundle/en/start', import.meta.url));
+  const kits = readdirSync(root, { recursive: true })
+    .filter((name) => /\.ya?ml$/.test(name) && /^\s+environment:/m.test(readText(join(root, name))))
+    .map((name) => `${name.split(/[\\/]/)[0]}.md`);
+  assert.ok(kits.length > 0);
+  assert.deepEqual(kits.filter((name) => !readText(join(root, name)).includes('deployment branches of that environment, allow `main` only')), []);
+});

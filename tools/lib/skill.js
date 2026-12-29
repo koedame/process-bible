@@ -375,10 +375,17 @@ export function skillCatalog(bundle, listed) {
   ]);
 }
 
+const relPath = (skillDir, entry) => relative(skillDir, join(entry.parentPath, entry.name)).split(sep).join('/');
+
 const onDisk = (skillDir) =>
   readdirSync(skillDir, { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile() && entry.name !== '.DS_Store')
-    .map((entry) => relative(skillDir, join(entry.parentPath, entry.name)).split(sep).join('/'));
+    .map((entry) => relPath(skillDir, entry));
+
+const notPlainFiles = (skillDir) =>
+  readdirSync(skillDir, { recursive: true, withFileTypes: true })
+    .filter((entry) => !entry.isFile() && !entry.isDirectory())
+    .map((entry) => relPath(skillDir, entry));
 
 function assemble(skillDir, bundle, listed) {
   const written = onDisk(skillDir)
@@ -455,6 +462,7 @@ export function checkSkill(repoDir, listed, { maxBytes = MAX_SKILL_BYTES, maxFil
   if (!files.has('LICENSE') || !files.get('LICENSE').equals(readFileSync(join(repoDir, 'LICENSE')))) {
     add('LICENSE', 'must be the same text as the LICENSE at the root of the repository');
   }
+  for (const rel of notPlainFiles(skillDir)) add(rel, 'must be a plain file, not a link; the directory is installed as it is');
   if (!files.has('NOTICE.md')) add('NOTICE.md', 'missing; it says where the catalog text comes from');
   const stale = staleCatalogFiles(skillDir, files);
   if (stale.length) add(stale[0], `differs from what bundle/ gives${stale.length > 1 ? `, and so do ${stale.length - 1} more` : ''}; run ./build-skill and commit ${CATALOG}/`);

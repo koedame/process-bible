@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -64,6 +64,18 @@ test('when a page changes and build-skill has not run, the served card is new an
   r.buildSkill();
   assert.match(readFileSync(join(r.root, CARD_ON_DISK), 'utf8'), /then set a limit\./);
   assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
+});
+
+test('when the skill holds a symbolic link, check-skill names it', () => {
+  for (const rel of ['references/catalog/extra.md', 'references/extra.md', 'references/more']) {
+    const r = repo();
+    r.buildSkill();
+    mkdirSync(join(r.root, 'skills/process-bible/references'), { recursive: true });
+    symlinkSync(join(r.root, 'bundle'), join(r.root, 'skills/process-bible', rel));
+    const result = r.checkSkill();
+    assert.equal(result.status, 1);
+    assert.ok(result.stdout.includes(`skills/process-bible/${rel}: must be a plain file`), result.stdout);
+  }
 });
 
 test('when the committed catalog holds a card for a page that is gone, check-skill names it and build-skill removes it', () => {

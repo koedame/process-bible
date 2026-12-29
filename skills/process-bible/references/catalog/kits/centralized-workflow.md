@@ -23,7 +23,7 @@ One repository, a copy for each person, and the rule that you take in others' ch
 1. Make one repository and give the team push access.
 2. Add [the working agreement](centralized-workflow.md#file-working-agreementmd) to it.
 3. Add [the pre-push hook](centralized-workflow/pre-push) as `hooks/pre-push`, and a file named `check` at the root that runs the tests. Make both executable.
-4. Each person reads the hook and runs `cp hooks/pre-push .git/hooks/pre-push` in their copy, and again when the hook changes. **Our reading:** copy this one file rather than point Git at the shared folder, or anyone who can push could add a hook that runs on every machine.
+4. Each person reads the hook and runs `cp hooks/pre-push .git/hooks/pre-push` in their copy, and again when the hook changes. **Our reading:** copy this one file rather than point Git at the shared folder, where a new hook would run without anyone choosing it. The hook still runs the shared `check`, so whoever can push can change what runs on your machine. After a pull, look at changes to `check` and the tests before you run them.
 5. **Our reading:** refuse forced pushes and deletion of the shared branch. On your own server, set `receive.denyNonFastForwards` and `receive.denyDeletes` to `true`; on a hosting service, use its branch protection.
 
 ## First two weeks
@@ -100,6 +100,7 @@ git push
 ```
 
 - Push small changes, at least once a day.
+- `./check` runs code that others pushed. After a pull, look at what changed in it before you run it.
 - If a push is refused, pull, merge, test and push again. Never force it.
 - If the shared branch breaks, whoever pushed last fixes or reverts it first.
 - Tag each release: `git tag -a v1.0 -m "v1.0" && git push origin v1.0`

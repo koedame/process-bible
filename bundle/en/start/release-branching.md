@@ -26,7 +26,7 @@ A tag on every release. A branch only when one is needed, taking only what that 
 2. Tag the current release.
 3. Decide: branch a few days before a release, or later from its tag when a fix is needed.
 4. Add [the runbook](release-branching/runbook.md) and [the pull request template](release-branching/pull_request_template.md) to the repository.
-5. Run on `release/*` the same automated checks as on the main branch.
+5. Run on `release/*` the same automated checks as on the main branch. Leave out jobs that deploy, publish or use secrets.
 
 ## First two weeks
 
@@ -66,7 +66,7 @@ Set up release branching in this repository. Work only on files; do not push, ta
 1. Read the tags, the branch names, the changelog and the CI configuration.
 2. Create docs/release-runbook.md with exact git commands for: tagging a release with an annotated tag vX.Y.Z; creating release/X.Y from a tag or an earlier commit; fixing on main first and copying with git cherry-pick -x through a pull request into the release branch; tagging the patch release; deleting a retired branch after checking its last release is tagged.
 3. Create docs/release-branches.md: a table of branch, version in production, who uses it, support ends and owner. Fill only what the repository shows; use TODO otherwise.
-4. If CI runs only on main, add release/** to its push and pull_request branches.
+4. If the tests run only on main, make them run on pushes and pull requests to release/** too. Do this only for workflows that build and test. If a workflow also deploys, publishes or uses secrets, leave it as it is and tell me, so that a release branch cannot start a deployment.
 5. Add to .github/pull_request_template.md (create it if missing) a question: which release branches also need this change?
 6. Do not ask me questions. End by listing what I must decide and the settings I must change.
 ```

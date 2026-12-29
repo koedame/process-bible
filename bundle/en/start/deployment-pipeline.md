@@ -25,7 +25,7 @@ Two stages. The first compiles and runs fast tests, with slow services replaced 
 1. Fill in [the stage map](deployment-pipeline/stage-map.md) with what happens to a change today, including manual steps.
 2. Add five scripts under `scripts/`: `commit-stage.sh` (compile and fast tests), `package.sh` (writes `dist/`), `acceptance-stage.sh` (slow tests against `dist/`), `deploy.sh <environment>` and `smoke.sh <environment>`. Make them executable.
 3. Add [the workflow](deployment-pipeline/pipeline.yml) as `.github/workflows/pipeline.yml`, with the setup steps your language needs.
-4. Give the `staging` environment in your repository settings the secrets `deploy.sh` reads, and pass them to the step with `env`.
+4. Give the `staging` environment in your repository settings the secrets `deploy.sh` reads, and pass them to the step with `env`. Under the deployment branches of that environment, allow `main` only, or a changed copy of the workflow on another branch could read them.
 5. Push and follow one change to staging.
 
 ## First two weeks
@@ -68,5 +68,5 @@ Set up a deployment pipeline for this repository with GitHub Actions. Work only 
 2. Create executable scripts with "set -eu": scripts/commit-stage.sh (compile and fast tests), scripts/package.sh (put the deployable files in dist/), scripts/acceptance-stage.sh (slower tests run against dist/), scripts/deploy.sh <environment> and scripts/smoke.sh <environment>. Use real commands where the repository has them. Where it has none, the script must print what is missing and exit 1. Never write a script that succeeds without doing its job. If you cannot make a file executable, leave it as it is and tell me the command to run.
 3. Create .github/workflows/pipeline.yml: on push to main, job "commit" runs commit-stage.sh and package.sh and uploads dist/ as an artifact; job "acceptance" needs commit and downloads that artifact; job "staging" needs acceptance, uses the environment "staging", downloads the same artifact, runs deploy.sh staging and smoke.sh staging. No later job builds again. Give the workflow only the permission contents: read. An artifact drops file permissions, so restore them if dist/ holds executables.
 4. Create docs/pipeline.md with a table of stage, what it checks, how long it may take and who fixes it.
-5. Do not ask me questions. End by listing the scripts that still fail on purpose and the secrets and settings I must add.
+5. Do not ask me questions. End by listing the scripts that still fail on purpose and the secrets and settings I must add, including letting only main deploy to the staging environment.
 ```

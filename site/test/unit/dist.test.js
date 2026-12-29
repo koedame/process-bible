@@ -80,9 +80,9 @@ test('when the site is built, no page, stylesheet or script loads anything from 
   const found = [];
   for (const file of ending('.html')) {
     const html = read(file);
-    for (const [, tag, attributes] of html.matchAll(/<(script|img|iframe|source|video|audio|embed|object|link)\b([^>]*)>/g)) {
-      if (tag === 'link' && /rel="(?:canonical|alternate)"/.test(attributes)) continue;
-      for (const [, url] of attributes.matchAll(/\s(?:src|href|data|srcset|poster)="([^"]+)"/g)) if (offsite(url)) found.push(`${named(file)}: ${url}`);
+    for (const [, tag, attributes] of html.matchAll(/<(script|img|iframe|source|video|audio|embed|object|link)\b([^>]*)>/gi)) {
+      if (tag.toLowerCase() === 'link' && /rel="(?:canonical|alternate)"/i.test(attributes)) continue;
+      for (const [, url] of attributes.matchAll(/\s(?:src|href|data|srcset|poster)="([^"]+)"/gi)) if (offsite(url)) found.push(`${named(file)}: ${url}`);
     }
   }
   for (const file of [...ending('.css'), ...ending('.svg')]) {

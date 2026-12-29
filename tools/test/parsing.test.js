@@ -148,3 +148,8 @@ test('when a code block is left open at the end of a page with sources, it is re
   write(dir, page, `${text.slice(0, text.indexOf('## Sources'))}\`\`\`\n`);
   assertFinding(check(dir), 'unclosed-block', { path: at, message: /close the code block/ });
 });
+
+test('when text sits between two comments on the same line, it is reported', () => {
+  const dir = rebuilt(`<!-- a --> ${CLAIM} <!-- b -->`);
+  assertFinding(check(dir), 'raw-html', { path: at, message: /Markdown/ });
+});

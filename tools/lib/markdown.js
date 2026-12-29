@@ -4,11 +4,11 @@ import { gfm } from 'micromark-extension-gfm';
 
 export const FOOTNOTE_REF = /\[\^([^\]\s]+)\](?!:)/g;
 
-const COMMENT = /<!--[\s\S]*?-->/g;
+const ONLY_COMMENTS = /^(?:\s|<!--(?:(?!-->)[\s\S])*-->)*$/;
 
 export const parseTree = (markdown) => fromMarkdown(markdown, { extensions: [gfm()], mdastExtensions: [gfmFromMarkdown()] });
 
-export const isComment = (node) => node.type === 'html' && node.value.replace(COMMENT, '').trim() === '';
+export const isComment = (node) => node.type === 'html' && ONLY_COMMENTS.test(node.value);
 
 function definitions(tree) {
   const found = new Map();

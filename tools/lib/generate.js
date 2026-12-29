@@ -63,7 +63,7 @@ export const isProcessListSwallowed = (body) =>
 
 export const withoutProcessList = (body) => body.replace(LIST_BLOCK, (block) => block.replace(/[^\n]/g, ''));
 
-const linkText = (value) => oneLine(value).replace(/[[\]]/g, '\\$&');
+const linkText = (value) => oneLine(value).replace(/[\\[\]]/g, '\\$&');
 
 function claim(process, named) {
   const how = oneLine(named.how).replace(SPACED_FOOTNOTE_REF, '').replace(/([^.!?"”])$/, '$1.');

@@ -22,8 +22,18 @@ function outsideCode(text, change) {
   return change(masked + text.slice(at)).replace(/\u0000(\d+)\u0000/g, (whole, n) => text.slice(...ranges[Number(n)]));
 }
 
+function withoutComments(text) {
+  let rest = text;
+  let before;
+  do {
+    before = rest;
+    rest = rest.replace(/<!--[\s\S]*?-->\n*/g, '');
+  } while (rest !== before);
+  return rest;
+}
+
 const relink = (text, dir, data) =>
-  text.replace(/<!--[\s\S]*?-->\n*/g, '').replace(LINK, (whole, bang, label, href) => {
+  withoutComments(text).replace(LINK, (whole, bang, label, href) => {
     const url = resolveLink(href, dir, data, { markdown: true });
     return url ? `${bang}[${label}](${url})` : label;
   });

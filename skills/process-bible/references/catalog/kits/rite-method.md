@@ -66,7 +66,7 @@ Small samples between changes can let less frequent but important problems slip 
 
 ## Hand it to your agent
 
-Save the three templates into `docs/rite/`, then paste this. Real people take the test; do not count a simulated user as the participant who confirms a fix.
+Save the three templates into `docs/rite/`, then paste this. Real people take the test; do not count a simulated user as the participant who confirms a fix. Keep the filled session notes where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 We are running a RITE usability test. The templates are in docs/rite/: test-plan.md,

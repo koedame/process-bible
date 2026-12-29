@@ -66,7 +66,7 @@ The order below follows the outline of Blitz QFD on the method's page.
 
 ## Hand it to your agent
 
-Save the two templates into `docs/qfd/` in your repository, then paste this to your coding agent.
+Save the two templates into `docs/qfd/` in your repository, then paste this to your coding agent. Keep the filled visit notes where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 Set up Blitz QFD working files for this repository. The templates are in

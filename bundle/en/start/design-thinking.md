@@ -66,7 +66,7 @@ The two middle rows follow the d.school guide. A position paper by Hehn and othe
 
 ## Hand it to your agent
 
-Copy the three templates into `docs/design-thinking/`, write the design question, then paste this. People meet the users; the agent prepares and sorts.
+Copy the three templates into `docs/design-thinking/`, write the design question, then paste this. People meet the users; the agent prepares and sorts. Keep the filled interview and test notes where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 We are running one round of the d.school five modes in docs/design-thinking/.

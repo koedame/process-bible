@@ -62,7 +62,7 @@ Not working:
 
 ## Hand it to your agent
 
-Copy the three template files into `docs/discovery/` in your repository. Then paste this to your coding agent.
+Copy the three template files into `docs/discovery/` in your repository. Then paste this to your coding agent. Keep the filled interview notes where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 We are starting continuous discovery for the product in this repository.

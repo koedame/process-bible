@@ -59,7 +59,7 @@ Step 2 follows what NIST's document says about sharing tasks with providers, and
 
 ## Hand it to your agent
 
-Save the two templates into `docs/ssdf/`, then paste this to your coding agent. Applicability, risk and owners are your decisions.
+Save the two templates into `docs/ssdf/`, then paste this to your coding agent. Applicability, risk and owners are your decisions. If other people can read the repository, keep the filled worksheet and gap plan in a private place, because they show which protections are missing.
 
 ```text
 Start an SSDF (NIST SP 800-218 version 1.1) self-description for this repository.

@@ -70,7 +70,7 @@ Microsoft's practices page lists ten practices, from security standards and gove
 
 ## Hand it to your agent
 
-Save the two templates into `docs/security/`, then paste this to your coding agent.
+Save the two templates into `docs/security/`, then paste this to your coding agent. If other people can read the repository, keep the filled release review in a private place, because it lists flaws that are still open.
 
 ```text
 Set up security release files for this repository. Work only on files; do not push and do not change repository settings.

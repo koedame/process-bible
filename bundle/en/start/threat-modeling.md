@@ -63,7 +63,7 @@ The manifesto prefers several representations to one ideal picture. **Our readin
 
 ## Hand it to your agent
 
-Save the two templates into `docs/threat-model/`, then paste this to your coding agent. Treat what it writes as a draft to argue with.
+Save the two templates into `docs/threat-model/`, then paste this to your coding agent. Treat what it writes as a draft to argue with. If other people can read the repository, keep the filled threat model in a private place, because it lists threats that nothing stops yet.
 
 ```text
 Draft a threat model for this repository. Work only on files; do not push, and do not run the application against outside systems.

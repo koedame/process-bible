@@ -67,7 +67,7 @@ In one health system, staff who had not helped design a change quickly criticize
 
 ## Hand it to your agent
 
-Save the four templates into `docs/service-design/`, fill in the task in `brief.md`, then paste this. People do the research; the agent sorts it and reads the systems.
+Save the four templates into `docs/service-design/`, fill in the task in `brief.md`, then paste this. People do the research; the agent sorts it and reads the systems. Keep the filled research sheets where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 We are doing service design on one customer task. The templates are in

@@ -66,7 +66,7 @@ Goodwin says research for a simple product may need only a few days, and in many
 
 ## Hand it to your agent
 
-Save the three templates into `docs/goal-directed-design/`, add your visit notes to `docs/goal-directed-design/notes/`, then paste this.
+Save the three templates into `docs/goal-directed-design/`, add your visit notes to `docs/goal-directed-design/notes/`, then paste this. Keep the filled interview and visit notes where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 We are applying Goal-Directed Design. The templates are in docs/goal-directed-design/:

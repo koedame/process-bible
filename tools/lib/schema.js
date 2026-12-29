@@ -108,6 +108,10 @@ export const TYPES = {
     type: 'Starter Kit',
     title: 'Starter kits',
     description: 'What you need to start one process: steps and templates.',
+    note:
+      "Before you write down people's names or what they said, flaws that are not fixed yet or production data, check " +
+      'whether the repository is public. If it is, keep the filled files in a private place instead. An agent doing this ' +
+      'for someone leaves them out of the repository and tells that person.',
     required: ['x-pb-id', 'x-pb-process', 'x-pb-reviewed'],
     optional: [],
     headings: ['Before you start', 'Smallest version', 'First day', 'First two weeks', 'Templates', 'Signs it is working, signs it is not', 'What to add next', 'Hand it to your agent'],

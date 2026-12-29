@@ -68,7 +68,7 @@ Google's chapter says reviews cost time and effort and advises a trial period. *
 
 ## Hand it to your agent
 
-Save the two templates into `docs/postmortems/` in your repository, then paste this to your coding agent.
+Save the two templates into `docs/postmortems/` in your repository, then paste this to your coding agent. If other people can read the repository, keep the filled documents in a private place, because they can name people and show flaws that are not fixed yet.
 
 ```text
 Set up blameless postmortem files for this repository. The templates are in

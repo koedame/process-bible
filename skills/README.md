@@ -32,3 +32,8 @@ tool page gets no file, the license
 differs from the one at the root of the repository or the skill is over 5 MB unpacked or over 512 files. The
 [skills extension](https://github.com/modelcontextprotocol/ext-skills) of MCP sets 512 files as the most every
 client accepts for one skill.
+
+The plugin's source is the root of the repository, so whatever Claude Code loads from a plugin's root would be
+installed with the skill. `tools/check-skill` also fails when the root holds such a file or directory (`hooks/`,
+`commands/`, `agents/`, `bin/`, `.mcp.json`, `settings.json` and the like), when `skills/` holds a second directory
+and when a manifest in `.claude-plugin/` declares anything beyond a description of the plugin.

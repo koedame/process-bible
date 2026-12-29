@@ -11,13 +11,14 @@ export function getStaticPaths() {
 }
 
 const { section } = Astro.params;
-const { title, description } = TYPES[section];
+const { title, description, note } = TYPES[section];
 const path = `/${section}/`;
 ---
 <Base title={title} description={description} path={path} jsonLd={pageData({ title, description, path, trail: [] })}>
   <Breadcrumb trail={[['Home', '/']]} />
   <h1>{title}</h1>
   <p class="lede">{description}</p>
+  {note && <p>{note}</p>}
   <ul class="rows">
     {catalog().sections[section].map((page) => (
       <li><a href={`${path}${page.id}/`}>{page.title}</a><div><p>{page.description}</p></div></li>

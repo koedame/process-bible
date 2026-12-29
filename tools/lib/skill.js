@@ -4,6 +4,7 @@ import { parse } from 'yaml';
 import { INCLUSION_PAGE, LEFT_OUT_LISTS, sourceLine, withSources } from './generate.js';
 import { loadBundle, membersOf, parsePage, readText } from './load.js';
 import { FOOTNOTE_REF, isComment, parseTree } from './markdown.js';
+import { pluginProblems } from './plugin.js';
 import { AXES, ID_PATTERN, LAYERS, PROBLEM_GROUPS } from './schema.js';
 
 export const SKILL_NAME = 'process-bible';
@@ -450,7 +451,7 @@ function brokenLinks(rel, files) {
 
 export function checkSkill(repoDir, listed, { maxBytes = MAX_SKILL_BYTES, maxFiles = MAX_SKILL_FILES } = {}) {
   const skillDir = join(repoDir, 'skills', SKILL_NAME);
-  const findings = [];
+  const findings = pluginProblems(repoDir, SKILL_NAME);
   const add = (rel, message) => findings.push({ path: `skills/${SKILL_NAME}/${rel}`, message });
   if (!hasSkill(skillDir)) {
     add('SKILL.md', 'missing');

@@ -55,7 +55,7 @@ Ron Jeffries named three aspects: card, conversation and confirmation. **Our rea
 
 ## Hand it to your agent
 
-Save the two templates into `docs/stories/`, write your needs in plain words in `docs/stories/needs.md`, then paste this.
+Save the two templates into `docs/stories/`, write your needs in plain words in `docs/stories/needs.md`, then paste this. If other people can read the repository, keep the needs file and the filled cards in a private place, because they hold what real people said.
 
 ```text
 Turn the needs in docs/stories/needs.md into story cards in docs/stories/, one file per story,

@@ -66,6 +66,59 @@ test('when a page changes and build-skill has not run, the served card is new an
   assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
 });
 
+test('when the root of the repository holds something a plugin loads, check-skill names it', () => {
+  for (const rel of ['hooks/hooks.json', '.mcp.json', 'commands/go.md', 'agents/a.md', 'bin/run', 'settings.json', '.lsp.json', 'output-styles/x.md', 'monitors/monitors.json', 'themes/t.json', 'workflows/w.js', 'Hooks/hooks.json']) {
+    const r = repo();
+    r.buildSkill();
+    put(r.root, rel, '{}\n');
+    const result = r.checkSkill();
+    assert.equal(result.status, 1, rel);
+    assert.ok(result.stdout.includes(`${rel.split('/')[0]}: Claude Code would load it`), result.stdout);
+  }
+});
+
+test('when skills/ holds a second skill, check-skill names it', () => {
+  const r = repo();
+  r.buildSkill();
+  put(r.root, 'skills/other/SKILL.md', SKILL_MD);
+  const result = r.checkSkill();
+  assert.equal(result.status, 1);
+  assert.match(result.stdout, /^skills\/other: Claude Code would load it/m);
+});
+
+test('when the manifests only describe the plugin, check-skill passes', () => {
+  const r = repo();
+  r.buildSkill();
+  put(r.root, '.claude-plugin/plugin.json', JSON.stringify({ name: 'p', description: 'd', version: '1.0.0', keywords: [] }));
+  put(r.root, '.claude-plugin/marketplace.json', JSON.stringify({ name: 'm', plugins: [{ name: 'p', source: './', description: 'd' }] }));
+  assert.equal(r.checkSkill().status, 0, r.checkSkill().stdout);
+});
+
+test('when a manifest declares a component or another source, check-skill names the key', () => {
+  for (const [rel, manifest, expected] of [
+    ['.claude-plugin/plugin.json', { name: 'p', hooks: {} }, /plugin\.json: "hooks"/],
+    ['.claude-plugin/plugin.json', { name: 'p', mcpServers: './servers.json' }, /plugin\.json: "mcpServers"/],
+    ['.claude-plugin/marketplace.json', { plugins: [{ name: 'p', source: './', commands: './extra' }] }, /marketplace\.json: plugins\[0\]: "commands"/],
+    ['.claude-plugin/marketplace.json', { plugins: [{ name: 'p', source: './other' }] }, /marketplace\.json: plugins\[0\]: "source"/],
+  ]) {
+    const r = repo();
+    r.buildSkill();
+    put(r.root, rel, JSON.stringify(manifest));
+    const result = r.checkSkill();
+    assert.equal(result.status, 1, rel);
+    assert.match(result.stdout, expected);
+  }
+});
+
+test('when a manifest is not JSON, check-skill says so', () => {
+  const r = repo();
+  r.buildSkill();
+  put(r.root, '.claude-plugin/plugin.json', '{');
+  const result = r.checkSkill();
+  assert.equal(result.status, 1);
+  assert.match(result.stdout, /plugin\.json: is not valid JSON/);
+});
+
 test('when the skill holds a symbolic link, check-skill names it', () => {
   for (const rel of ['references/catalog/extra.md', 'references/extra.md', 'references/more']) {
     const r = repo();

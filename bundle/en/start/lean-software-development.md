@@ -77,7 +77,7 @@ Not working:
 
 ## Hand it to your agent
 
-Copy the two templates into the root of your repository, then paste the text below. The agent can measure from history. It cannot know when a person first asked.
+Copy the two templates into the root of your repository, then paste the text below. The agent can measure from history. It cannot know when a person first asked. If other people can read the repository, keep the filled request log in a private place, because it records who asked for what.
 
 ```text
 This repository holds request-log.csv and intake-rules.md, a starter kit for Lean Software

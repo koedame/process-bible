@@ -144,3 +144,12 @@ test('when a workflow template deploys to an environment, its kit says to let on
   assert.ok(kits.length > 0);
   assert.deepEqual(kits.filter((name) => !readText(join(root, name)).includes('deployment branches of that environment, allow `main` only')), []);
 });
+
+test('when a template has a place for what people said, its kit says to keep the filled form private', () => {
+  const root = fileURLToPath(new URL('../../bundle/en/start', import.meta.url));
+  const kits = readdirSync(root, { recursive: true })
+    .filter((name) => /[\\/].*\.md$/.test(name) && /(did and|did or|customers|they|user did and) said|their words|memorable quote/i.test(readText(join(root, name))))
+    .map((name) => `${name.split(/[\\/]/)[0]}.md`);
+  assert.ok(kits.length > 0);
+  assert.deepEqual([...new Set(kits)].filter((name) => !/where only the team can read|out of the repository/.test(readText(join(root, name)))), []);
+});

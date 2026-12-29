@@ -70,7 +70,7 @@ Not working, from Cagan's warnings and one study:
 
 ## Hand it to your agent
 
-Copy the two template files into `docs/discovery/` in your repository. Then paste this to your coding agent.
+Copy the two template files into `docs/discovery/` in your repository. Then paste this to your coding agent. Keep the filled session notes and test records where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 We are running product discovery on one idea in this repository.

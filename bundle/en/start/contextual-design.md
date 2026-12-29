@@ -65,7 +65,7 @@ This kit runs a cut-down first round of [Contextual Design](../processes/context
 
 ## Hand it to your agent
 
-Save the three templates into `docs/contextual-design/` and write raw visit notes in `docs/contextual-design/notes/`, then paste this. Keep the interpretation session with people; the agent prepares it and checks the grouping.
+Save the three templates into `docs/contextual-design/` and write raw visit notes in `docs/contextual-design/notes/`, then paste this. Keep the interpretation session with people; the agent prepares it and checks the grouping. Keep the filled visit and interpretation notes where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 We are running a cut-down Contextual Design round. The templates are in

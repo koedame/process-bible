@@ -64,7 +64,7 @@ Paste this into a coding agent in your repository. Setting up the list and your 
 Set this repository up for patch review by email. Work only on files; do not send any mail, do not push, and do not change git configuration outside this repository.
 
 1. Create CONTRIBUTING.md (or extend the existing one) with: the list address (<list address> if unknown); one logical change per patch; how to create patches with git format-patch and send them with git send-email; how to mail a patch to yourself first to check that it arrives intact; how to send a second version with -v2 and a note on what changed; that replies go inline under the quoted code; who applies patches (<maintainers> if unknown).
-2. Create docs/maintainer-checklist.md: check the thread for unanswered comments, save the mails, apply on a clean branch with git am, run the tests, abort with git am --abort if it fails, reply to the thread with the result.
+2. Create docs/maintainer-checklist.md: check the thread for unanswered comments, save the mails, read the whole patch including tests, build files and scripts before running anything from it, apply on a clean branch with git am, run the tests, abort with git am --abort if it fails, reply to the thread with the result.
 3. Do not add a Signed-off-by requirement unless the repository already uses one; ask me in your final report.
 4. If the repository has a test command, write it in both files. Do not invent one.
 5. Finish by listing the placeholders and the decisions left to me.
@@ -120,6 +120,7 @@ A maintainer applies accepted patches with `git am`. A patch on a testing branch
 
 - [ ] This is the latest version of the series
 - [ ] Every review comment has an answer
+- [ ] You have read the whole patch, including changes to tests, build files and scripts. Anyone can send mail to the list, and running the tests runs the code in the patch
 - [ ] Apply on a clean branch:
 
 ```sh

@@ -71,7 +71,7 @@ At the end of the cycle, hold the review with customers, then replan the remaini
 
 ## Hand it to your agent
 
-Save the three templates into `docs/asd/` in your repository, then paste this to your coding agent.
+Save the three templates into `docs/asd/` in your repository, then paste this to your coding agent. Keep the filled cycle reviews where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 Set up Adaptive Software Development working files for this repository. The

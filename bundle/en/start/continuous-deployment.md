@@ -26,7 +26,7 @@ Each commit that passes the tests reaches production with no further step by a p
 1. Write [the rollback rules](continuous-deployment/rollback-rules.md): which figures, what limit, how long to watch.
 2. Add `scripts/deploy.sh <canary|all>`, `scripts/healthy.sh <canary|all>` (exit 0 only if the figures are within the limits, after watching long enough) and `scripts/rollback.sh <canary|all>`. Add [the rollout script](continuous-deployment/rollout.sh) as `scripts/rollout.sh`. Make all executable.
 3. Break a canary on purpose, outside working hours for users, and check that it rolls back.
-4. Only then add [the workflow](continuous-deployment/deploy.yml) as `.github/workflows/deploy.yml`, with your test command in `scripts/check.sh`.
+4. Only then add [the workflow](continuous-deployment/deploy.yml) as `.github/workflows/deploy.yml`, with your test command in `scripts/check.sh`. Keep its secrets in the `production` environment in the repository settings. Under the deployment branches of that environment, allow `main` only, or a changed copy of the workflow on another branch could read them.
 
 ## First two weeks
 
@@ -70,5 +70,5 @@ Prepare this repository for Continuous Deployment. Work only on files; do not pu
 4. Test rollout.sh with temporary stand-ins for those three scripts in a temporary directory, for the success case and for a failing canary. Report what ran.
 5. Create docs/rollback-rules.md with a table of figure, source, limit and watch time, with TODO where you do not know, and a section on data changes that a rollback cannot undo.
 6. Do not add a workflow that deploys on push unless tests exist and the three scripts do real work. Say what is missing instead.
-7. Do not ask me questions. End by listing what I must decide or set up.
+7. Do not ask me questions. End by listing what I must decide or set up, including letting only main deploy to the production environment.
 ```

@@ -12,7 +12,7 @@ How to choose, read and use this catalog.
 * [The nine layers](layers.md) - What each layer of the catalog holds, and which layer to pick when a way of working touches several.
 * [Trademarks](trademarks.md) - Who owns some of the names used in this catalog, and how the catalog uses them.
 * [Updates](updates.md) - What has been added to the catalog, and when.
-* [Use the catalog with an agent](use-with-agents.md) - Install the skill, or point an agent at the Markdown version of any page and the file that lists them all.
+* [Use the catalog with an agent](use-with-agents.md) - Install the skill with one or two commands, connect over MCP, or point an agent at the Markdown pages.
 * [Ways of working in the AI era](ai-era.md) - Which ways of working appeared with AI agents, which are being argued about again, and which changed.
 * [What gets in](inclusion.md) - The criteria a way of working has to meet, and the candidates that do not have a page.
 * [Writing a comparison or combination page](authoring-comparisons.md) - How to pick the question, the rows, the figure, the sources and the verdict for a page about two or more processes.

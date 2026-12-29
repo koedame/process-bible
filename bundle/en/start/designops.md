@@ -62,7 +62,7 @@ Steps 1 and 2 follow Kate Kaplan's article for NN/g. Steps 3 to 5 are our readin
 
 ## Hand it to your agent
 
-Paste this into a coding agent in the repository where your team keeps its working documents.
+Paste this into a coding agent in the repository where your team keeps its working documents. Keep the filled pain log where only the team can read it, not in a repository that others can read: it holds what real people said.
 
 ```text
 Set up files for starting DesignOps as a part-time responsibility. Work only on files; do not push and do not send anything.

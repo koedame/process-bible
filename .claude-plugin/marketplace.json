@@ -1,0 +1,16 @@
+{
+  "name": "process-bible",
+  "owner": {
+    "name": "koedame"
+  },
+  "metadata": {
+    "description": "The process-bible skill for AI agents: a catalog of ways of working in software, product and design."
+  },
+  "plugins": [
+    {
+      "name": "koedame",
+      "source": "./",
+      "description": "Look up, compare, choose, start and review ways of working, from the Process Bible catalog that cites its sources: the process-bible skill, with the whole catalog in it."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Save as .gitlab-ci.yml and set an image and commands for your project.
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == "main"
+    - if: $CI_COMMIT_BRANCH == "pre-production"
+    - if: $CI_COMMIT_BRANCH == "production"
+    - if: $CI_COMMIT_BRANCH =~ /^[0-9]+-[0-9]+-stable$/
+
+test:
+  script:
+    - echo "Replace these two lines with your test command."
+    - exit 1

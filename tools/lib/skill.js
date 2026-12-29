@@ -1,5 +1,5 @@
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { join, posix, relative, sep } from 'node:path';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, join, posix, relative, sep } from 'node:path';
 import { parse } from 'yaml';
 import { INCLUSION_PAGE, LEFT_OUT_LISTS, sourceLine, withSources } from './generate.js';
 import { loadBundle, membersOf, parsePage, readText } from './load.js';
@@ -313,7 +313,9 @@ const templateNames = (bundleRoot, id) => {
 const isInKitFile = (name) => name.endsWith('.md');
 const anchorOf = (heading) => heading.toLowerCase().replace(/[^a-z0-9_ -]/g, '').replaceAll(' ', '-');
 
-const templatePath = (id, name) => (isInKitFile(name) ? `${CATALOG}/kits/${id}.md#${anchorOf(name)}` : `${CATALOG}/kits/${id}/${name}`);
+const templateHeading = (name) => `File: ${name}`;
+
+const templatePath = (id, name) => (isInKitFile(name) ? `${CATALOG}/kits/${id}.md#${anchorOf(templateHeading(name))}` : `${CATALOG}/kits/${id}/${name}`);
 
 function fenced(text) {
   const inside = [...text.matchAll(/^ {0,3}(`+)/gm)].map(([, run]) => run.length);
@@ -326,8 +328,8 @@ function templateSection(templates) {
   if (!inline.length) return [];
   return [
     '## Template files',
-    'Each block below is one template file of this kit. Its heading is the file name, and the file holds the lines between the fences, unchanged.',
-    ...inline.flatMap(([name, text]) => [`### ${name}`, fenced(text)]),
+    'Each block below is one template file of this kit. Its heading gives the file name, and the file holds the lines between the fences, unchanged.',
+    ...inline.flatMap(([name, text]) => [`### ${templateHeading(name)}`, fenced(text)]),
   ];
 }
 
@@ -373,10 +375,17 @@ export function skillCatalog(bundle, listed) {
   ]);
 }
 
+const relPath = (skillDir, entry) => relative(skillDir, join(entry.parentPath, entry.name)).split(sep).join('/');
+
 const onDisk = (skillDir) =>
   readdirSync(skillDir, { recursive: true, withFileTypes: true })
     .filter((entry) => entry.isFile() && entry.name !== '.DS_Store')
-    .map((entry) => relative(skillDir, join(entry.parentPath, entry.name)).split(sep).join('/'));
+    .map((entry) => relPath(skillDir, entry));
+
+const notPlainFiles = (skillDir) =>
+  readdirSync(skillDir, { recursive: true, withFileTypes: true })
+    .filter((entry) => !entry.isFile() && !entry.isDirectory())
+    .map((entry) => relPath(skillDir, entry));
 
 function assemble(skillDir, bundle, listed) {
   const written = onDisk(skillDir)
@@ -388,6 +397,24 @@ function assemble(skillDir, bundle, listed) {
 
 export function skillFiles(repoDir, listed) {
   return assemble(join(repoDir, 'skills', SKILL_NAME), loadBundle(join(repoDir, 'bundle')), listed);
+}
+
+export function writeCatalog(repoDir, listed) {
+  const skillDir = join(repoDir, 'skills', SKILL_NAME);
+  const catalog = skillCatalog(loadBundle(join(repoDir, 'bundle')), listed);
+  rmSync(join(skillDir, CATALOG), { recursive: true, force: true });
+  for (const [rel, text] of catalog) {
+    mkdirSync(dirname(join(skillDir, rel)), { recursive: true });
+    writeFileSync(join(skillDir, rel), text);
+  }
+  return catalog.size;
+}
+
+function staleCatalogFiles(skillDir, files) {
+  const inCatalog = (rel) => rel.startsWith(`${CATALOG}/`);
+  const committed = new Set(onDisk(skillDir).filter(inCatalog));
+  const changed = [...files.keys()].filter((rel) => inCatalog(rel) && !(committed.has(rel) && files.get(rel).equals(readFileSync(join(skillDir, rel)))));
+  return [...changed, ...[...committed].filter((rel) => !files.has(rel))].sort();
 }
 
 const FRONTMATTER_KEYS = new Set(['name', 'description', 'license', 'compatibility', 'metadata', 'allowed-tools']);
@@ -435,7 +462,10 @@ export function checkSkill(repoDir, listed, { maxBytes = MAX_SKILL_BYTES, maxFil
   if (!files.has('LICENSE') || !files.get('LICENSE').equals(readFileSync(join(repoDir, 'LICENSE')))) {
     add('LICENSE', 'must be the same text as the LICENSE at the root of the repository');
   }
+  for (const rel of notPlainFiles(skillDir)) add(rel, 'must be a plain file, not a link; the directory is installed as it is');
   if (!files.has('NOTICE.md')) add('NOTICE.md', 'missing; it says where the catalog text comes from');
+  const stale = staleCatalogFiles(skillDir, files);
+  if (stale.length) add(stale[0], `differs from what bundle/ gives${stale.length > 1 ? `, and so do ${stale.length - 1} more` : ''}; run ./build-skill and commit ${CATALOG}/`);
   for (const page of bundle.pages.filter((p) => p.dir === 'processes' || OVER_PROCESSES.some(({ dir }) => dir === p.dir))) {
     const file = fileOf(page);
     const what = page.dir === 'processes' ? 'card' : 'file';

@@ -104,3 +104,52 @@ test('when two templates use one action, they use the same major version', () =>
   assert.ok(majors.size > 0);
   assert.deepEqual([...majors].filter(([, found]) => found.size > 1).map(([action, found]) => `${action}: v${[...found].join(', v')}`), []);
 });
+
+test('when a template is a GitHub Actions workflow, it states the permissions of its token', () => {
+  const root = fileURLToPath(new URL('../../bundle/en/start', import.meta.url));
+  const workflows = readdirSync(root, { recursive: true })
+    .filter((name) => /\.ya?ml$/.test(name))
+    .map((name) => [name, readText(join(root, name))])
+    .filter(([, text]) => /^\s+runs-on:/m.test(text));
+  assert.ok(workflows.length > 0);
+  assert.deepEqual(workflows.filter(([, text]) => !/^permissions:/m.test(text)).map(([name]) => name), []);
+});
+
+test('when a kit asks an agent to create a GitHub Actions workflow, it says which permissions to give', () => {
+  const root = fileURLToPath(new URL('../../bundle/en/start', import.meta.url));
+  const steps = readdirSync(root)
+    .filter((name) => name.endsWith('.md'))
+    .flatMap((name) => [...readText(join(root, name)).matchAll(/```text\n([\s\S]*?)```/g)]
+      .flatMap(([, prompt]) => prompt.split(/\n(?=\d+\. )/))
+      .filter((step) => /(create|add)\s+\.github\/workflows\/|\.github\/workflows\/\S+[\s\S]*create it/i.test(step))
+      .map((step) => [name, step]));
+  assert.ok(steps.length > 0);
+  assert.deepEqual(steps.filter(([, step]) => !/permissions? contents: read/.test(step.replace(/\s+/g, ' '))).map(([name]) => name), []);
+});
+
+test('when a kit asks an agent to run checks on release branches, it keeps jobs that deploy or use secrets out', () => {
+  const root = fileURLToPath(new URL('../../bundle/en/start', import.meta.url));
+  const steps = readdirSync(root)
+    .filter((name) => name.endsWith('.md'))
+    .flatMap((name) => readText(join(root, name)).split('\n').filter((line) => /^\d+\. .*\bmain, .*release\/\*\*/.test(line)).map((line) => [name, line]));
+  assert.ok(steps.length > 0);
+  assert.deepEqual(steps.filter(([, line]) => !/deploys, publishes or uses secrets, leave it as it is/.test(line)).map(([name]) => name), []);
+});
+
+test('when a workflow template deploys to an environment, its kit says to let only main deploy there', () => {
+  const root = fileURLToPath(new URL('../../bundle/en/start', import.meta.url));
+  const kits = readdirSync(root, { recursive: true })
+    .filter((name) => /\.ya?ml$/.test(name) && /^\s+environment:/m.test(readText(join(root, name))))
+    .map((name) => `${name.split(/[\\/]/)[0]}.md`);
+  assert.ok(kits.length > 0);
+  assert.deepEqual(kits.filter((name) => !readText(join(root, name)).includes('deployment branches of that environment, allow `main` only')), []);
+});
+
+test('when a template has a place for what people said, its kit says to keep the filled form private', () => {
+  const root = fileURLToPath(new URL('../../bundle/en/start', import.meta.url));
+  const kits = readdirSync(root, { recursive: true })
+    .filter((name) => /[\\/].*\.md$/.test(name) && /(did and|did or|customers|they|user did and) said|their words|memorable quote/i.test(readText(join(root, name))))
+    .map((name) => `${name.split(/[\\/]/)[0]}.md`);
+  assert.ok(kits.length > 0);
+  assert.deepEqual([...new Set(kits)].filter((name) => !/where only the team can read|out of the repository/.test(readText(join(root, name)))), []);
+});

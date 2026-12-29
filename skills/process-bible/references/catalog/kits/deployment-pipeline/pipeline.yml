@@ -1,0 +1,43 @@
+name: pipeline
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./scripts/commit-stage.sh
+      - run: ./scripts/package.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: package
+          path: dist/
+          if-no-files-found: error
+          retention-days: 30
+  acceptance:
+    needs: commit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: package
+          path: dist/
+      - run: ./scripts/acceptance-stage.sh
+  staging:
+    needs: acceptance
+    runs-on: ubuntu-latest
+    environment: staging
+    concurrency: staging
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: package
+          path: dist/
+      - run: ./scripts/deploy.sh staging
+      - run: ./scripts/smoke.sh staging

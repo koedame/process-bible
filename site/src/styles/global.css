@@ -300,7 +300,7 @@ button:hover {
   margin-top: 0.4rem;
 }
 
-.prose code {
+.prose :not(pre) > code {
   font-size: 0.9em;
   background: var(--tint);
   padding: 0.1em 0.3em;

@@ -67,7 +67,7 @@ Paste this into a coding agent in your repository. Turning on the queue is a rep
 Prepare this repository for GitHub's merge queue. Work only on files; do not push and do not change repository settings.
 
 1. Find the workflows under .github/workflows/ that run on pull requests. Add the merge_group event to each one that reports a required check, keeping its other triggers and job names unchanged. If a workflow has path filters or job conditions that would skip a required check for merge_group, tell me.
-2. If there is no workflow, create .github/workflows/ci.yml that runs on pull_request and merge_group, with one job named "test" that runs the repository's test command. If there is no test command, make the step fail with a message saying to add one, so that it cannot pass by accident.
+2. If there is no workflow, create .github/workflows/ci.yml that runs on pull_request and merge_group, with one job named "test" that runs the repository's test command. Give it only the permission contents: read. If there is no test command, make the step fail with a message saying to add one, so that it cannot pass by accident.
 3. Create docs/merge-queue.md: what the queue does, when it is allowed to jump it (only for something broken for users), and a table for ejections (date, pull request, check, cause, fixed by).
 4. Finish by listing what I must do myself: merge these files first, then turn on "Require merge queue" for the main branch and make the "test" check (or your existing checks) required.
 ```

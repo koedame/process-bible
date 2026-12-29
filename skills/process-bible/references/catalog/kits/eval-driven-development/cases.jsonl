@@ -1,0 +1,3 @@
+{"id": "refund-ask", "input": "I want my money back for my order.", "must_contain": ["order number"], "must_not_contain": ["refund has been issued"]}
+{"id": "refund-window", "input": "Can I still get a refund after a week?", "must_contain": ["30 days"], "must_not_contain": []}
+{"id": "delivery-unchanged", "input": "When will my parcel arrive?", "must_contain": [], "must_not_contain": ["refund"]}

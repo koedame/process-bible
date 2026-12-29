@@ -68,7 +68,7 @@ Set up Continuous Integration files for this repository. Work only on files; do 
 
 1. Read the README and build files to find the real build and test commands.
 2. Create scripts/check.sh: a shell script with "set -eu" that runs those commands. Make it executable. If there is no test command, make the script print "add a test command to scripts/check.sh" and exit 1, so that it cannot pass by accident. Run it and report the result. If you cannot make a file executable, leave it as it is and tell me the command to run.
-3. Create .github/workflows/ci.yml (or add to the existing workflow) that runs on push to the main branch and on pull_request, installs what the script needs, and runs scripts/check.sh. Use a current major version of each action.
+3. Create .github/workflows/ci.yml (or add to the existing workflow) that runs on push to the main branch and on pull_request, installs what the script needs, and runs scripts/check.sh. Use a current major version of each action. Give a new workflow only the permission contents: read.
 4. Create docs/continuous-integration.md with these rules: merge to main at least once a day; run scripts/check.sh before pushing; fix or revert a red main at once; do not disable a test to get green without an issue and an owner; hide unfinished features.
 5. Do not ask me questions. End by listing the settings I must change myself, such as requiring the check on the main branch.
 ```

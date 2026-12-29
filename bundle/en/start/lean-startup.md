@@ -76,7 +76,7 @@ Not working:
 
 ## Hand it to your agent
 
-Copy the two template files into `docs/experiments/` in your repository. Then paste this to your coding agent.
+Copy the two template files into `docs/experiments/` in your repository. Then paste this to your coding agent. Keep the filled experiment cards where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 We are starting one Lean Startup experiment in this repository.

@@ -30,21 +30,28 @@ For every process the catalog records what it is and where it comes from, what i
 
 ## For AI agents
 
-Connect over MCP. The server needs no account and only reads. In Claude Code:
+**Install the skill.** It carries the whole catalog, so it also works without network access. In Claude Code:
+
+```bash
+claude plugin marketplace add koedame/process-bible
+claude plugin install koedame@process-bible
+```
+
+In Codex, Cursor, GitHub Copilot, Gemini CLI and other agents the [skills CLI](https://github.com/vercel-labs/skills) knows:
+
+```bash
+npx skills add koedame/process-bible
+```
+
+Claude Desktop and claude.ai take [the zip file](https://process-bible.koeda.me/skill/process-bible.zip) as an uploaded skill.
+
+**Or connect over MCP.** The server needs no account and only reads. In Claude Code:
 
 ```bash
 claude mcp add --transport http process-bible https://process-bible.koeda.me/mcp
 ```
 
 Other clients take the same address as a remote server. It has tools to recommend, search, list, read and compare processes, to read a problem, to follow relations and to get a starter kit.
-
-To install the agent skill, which also works without network access:
-
-```bash
-curl -fsSLO https://process-bible.koeda.me/skill/process-bible.zip
-mkdir -p ~/.claude/skills
-unzip process-bible.zip -d ~/.claude/skills/
-```
 
 Without either, an agent can start from [llms.txt](https://process-bible.koeda.me/llms.txt), which lists every page as Markdown. [Use the catalog with an agent](https://process-bible.koeda.me/for-agents/) says more.
 
@@ -55,8 +62,8 @@ Without either, an agent can start from [llms.txt](https://process-bible.koeda.m
 | [`bundle/en/`](bundle/en/index.md) | The catalog, as an [OKF](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) v0.3 bundle: one Markdown file per page, figures beside it |
 | `tools/` | The checks, the index and figure builders, the figure sources and the list of processes to cover (`catalog.json`) |
 | [`site/`](site/README.md) | The website, generated from `bundle/`, and the MCP server at `/mcp` |
-| [`server.json`](server.json) | The server's entry for the MCP Registry (not submitted) |
-| [`skills/`](skills/README.md) | The agent skill `process-bible`, served by the site as a zip: an agent finds, reads and compares processes, suggests candidates for a situation, sets one up and reviews the current way of working. Its catalog is built from `bundle/` |
+| [`server.json`](server.json) | The server's entry for the [MCP Registry](https://registry.modelcontextprotocol.io) |
+| [`skills/`](skills/README.md) | The agent skill `process-bible`, installed from here as a plugin (`.claude-plugin/`) or with the skills CLI, and served by the site as a zip: an agent finds, reads and compares processes, suggests candidates for a situation, sets one up and reviews the current way of working. Its catalog is built from `bundle/` |
 
 Directories under `bundle/en/`: `processes/`, `problems/`, `compare/`, `combine/`, `start/`, `tools/` and `guides/`.
 
@@ -69,6 +76,7 @@ cd tools
 npm ci
 ./build-figures
 ./build-index
+./build-skill
 npm test
 ./check-bundle
 ./check-skill
@@ -76,10 +84,9 @@ npm test
 
 `check-bundle` prints one line per problem, with the file, the line and how to fix it. `build-index` writes every `index.md`, each page's `## Sources` section, and the lists of processes on the problem pages, and `build-figures` writes the SVGs that have a source in `tools/figures/`, so do not edit those by hand. Commit what `build-index` changes together with the page. `./check-bundle --strict` also fails on what has to be finished before publishing: links to processes that have no page yet, starter kits marked `planned`, and problems that no process names.
 
-The catalog the agent skill carries is made from the pages when the site is built and is not committed. To try the
-skill on your machine, `./build-skill ../dist` writes it to `dist/process-bible/`.
+`build-skill` writes the catalog the agent skill carries, `skills/process-bible/references/catalog/`, from the pages. It is committed because installing the skill copies it from this repository, and `check-skill` fails when it is out of date. Run it after `build-index` and commit what it changes; do not edit the catalog by hand.
 
-After rebasing onto other people's pages, run `./build-index` again. If a rebase conflicts in an `index.md` or in the list on a problem page, keep either side and run `./build-index`.
+After rebasing onto other people's pages, run `./build-index` and `./build-skill` again. If a rebase conflicts in an `index.md`, in the list on a problem page or in the skill's catalog, keep either side and run both.
 
 ## Writing a page
 
@@ -95,7 +102,7 @@ Read [Writing a process page](bundle/en/guides/authoring.md) first, and [Writing
 
 ## CI
 
-A push to `main` and every pull request run the tests, `check-bundle` and `check-skill`, build and check the site, audit the npm dependencies and scan the code with [Semgrep](.github/workflows/semgrep.yml) and [CodeQL](.github/workflows/codeql.yml). To check a change locally, run the commands under [Run the checks](#run-the-checks) and `npm audit --package-lock-only --audit-level=high` in `tools/` and `site/`. The site's commands are in [`site/README.md`](site/README.md).
+A push to `main` and every pull request run the tests, `check-bundle` and `check-skill`, build and check the site, audit the npm dependencies and scan the code with [CodeQL](.github/workflows/codeql.yml). To check a change locally, run the commands under [Run the checks](#run-the-checks) and `npm audit --package-lock-only --audit-level=high` in `tools/` and `site/`. The site's commands are in [`site/README.md`](site/README.md).
 
 ## Contributing
 
@@ -107,4 +114,4 @@ The catalog is a summary of public sources and our reading of them, without warr
 
 ## License
 
-The text and figures under `bundle/` are released under CC BY 4.0 (see [`LICENSE-CONTENT`](LICENSE-CONTENT)). The code and the skill files distributed from the site are released under the MIT License (see [`LICENSE`](LICENSE)).
+The text and figures under `bundle/` are released under CC BY 4.0 (see [`LICENSE-CONTENT`](LICENSE-CONTENT)). The code and the skill files are released under the MIT License (see [`LICENSE`](LICENSE)).

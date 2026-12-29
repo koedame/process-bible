@@ -28,6 +28,12 @@ jobs:
             echo "not a passed pipeline run on main: $info" >&2
             exit 1
           fi
+          main=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          status=$(gh api "repos/$GITHUB_REPOSITORY/compare/$sha...$main" --jq .status)
+          case "$status" in
+            ahead|identical) ;;
+            *) echo "$sha is not in the history of the main branch" >&2; exit 1 ;;
+          esac
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v7
         with:

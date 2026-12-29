@@ -2,7 +2,7 @@
 import '@fontsource-variable/source-serif-4/wght.css';
 import '../styles/global.css';
 import 'virtual:figures.css';
-import { absolute, markdownUrl, SITE_NAME } from '../lib/urls.js';
+import { absolute, markdownUrl, REPOSITORY_URL, SITE_NAME } from '../lib/urls.js';
 
 const { title, description, path, markdown = true, jsonLd = [], noindex = false } = Astro.props;
 const fullTitle = path === '/' ? `${SITE_NAME}: ways of working, what they solve and what they do not` : `${title} · ${SITE_NAME}`;
@@ -17,7 +17,7 @@ const nav = [
   ['/about/', 'About'],
 ];
 const report = 'https://github.com/koedame/security/security/advisories/new';
-const reportError = 'https://github.com/koedame/process-bible/issues/new/choose';
+const reportError = `${REPOSITORY_URL}/issues/new/choose`;
 ---
 <!doctype html>
 <html lang="en">
@@ -77,6 +77,7 @@ const reportError = 'https://github.com/koedame/process-bible/issues/new/choose'
     <footer class="site-footer">
       <div class="wrap">
         <ul>
+          <li><a href={REPOSITORY_URL}>Source on GitHub</a></li>
           <li><a href={reportError}>Report an error</a></li>
           <li><a href={report}>Report a security issue</a></li>
           <li><a href="/privacy/">Privacy</a></li>

@@ -2,6 +2,12 @@ import { posix } from 'node:path';
 
 export const SITE_URL = 'https://process-bible.koeda.me';
 export const SITE_NAME = 'Process Bible';
+export const REPOSITORY = 'koedame/process-bible';
+export const REPOSITORY_URL = `https://github.com/${REPOSITORY}`;
+
+export const INSTALL_IN_CLAUDE_CODE = `claude plugin marketplace add ${REPOSITORY}
+claude plugin install koedame@process-bible`;
+export const INSTALL_WITH_SKILLS_CLI = `npx skills add ${REPOSITORY}`;
 
 export const absolute = (path) => new URL(path, SITE_URL).href;
 

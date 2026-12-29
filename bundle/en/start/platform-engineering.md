@@ -77,7 +77,7 @@ DORA says platform work often follows a J-curve: organizations may see early gai
 
 ## Hand it to your agent
 
-Copy the four templates into `platform/` in a repository that the platform team owns. Put a repository that already does the chosen task next to it, and fill in the two lines at the end of the text.
+Copy the four templates into `platform/` in a repository that the platform team owns. Put a repository that already does the chosen task next to it, and fill in the two lines at the end of the text. Keep the filled interview notes where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 Draft the first golden path for our internal platform. The templates are in

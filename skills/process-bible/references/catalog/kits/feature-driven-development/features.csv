@@ -1,0 +1,2 @@
+subject_area,business_activity,feature,status,chief_programmer,classes,design_inspected,code_inspected,in_build,source
+Selling,Recording a sale,EXAMPLE calculate the total of a sale,planned,,Sale; SaleLine,,,,example row: delete before use

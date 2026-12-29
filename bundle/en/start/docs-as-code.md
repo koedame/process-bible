@@ -71,7 +71,8 @@ Copy the three templates into the root of your repository, then paste this to yo
 Set up docs as code in this repository. page.md, pull_request_template.md and docs-check.yml
 should be in the root. If one is missing, create it: a page with purpose, steps and owner; a
 pull request template that asks which documents changed; a GitHub Actions workflow that fails
-a pull request that changes source code and no file under docs/.
+a pull request that changes source code and no file under docs/, with only the permission
+contents: read.
 
 1. Read the README, the source layout and any existing documentation.
 2. Move page.md to docs/templates/page.md, pull_request_template.md to

@@ -64,7 +64,7 @@ The review also reports developers who felt judged by security staff. Ask about 
 
 ## Hand it to your agent
 
-Save the two templates into `docs/devsecops/`, then paste this to your coding agent. Blocking rules and access rights stay with people.
+Save the two templates into `docs/devsecops/`, then paste this to your coding agent. Blocking rules and access rights stay with people. If other people can read the repository, keep the filled exceptions table and check map in a private place, because they show which weaknesses are still open and who can change the pipeline.
 
 ```text
 Prepare DevSecOps working files for this repository. Templates may be in

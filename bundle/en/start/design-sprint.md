@@ -66,7 +66,7 @@ The Wednesday choice and Friday's answers follow the authors' guide, and in the 
 
 ## Hand it to your agent
 
-Copy the three templates into `docs/sprint/`, write the challenge and the Decider in `week.md`, then paste this. Sketching, deciding and interviewing stay with people.
+Copy the three templates into `docs/sprint/`, write the challenge and the Decider in `week.md`, then paste this. Sketching, deciding and interviewing stay with people. Keep the filled interview notes and scorecards where only the team can read them, not in a repository that others can read: they hold what real people said.
 
 ```text
 Help us prepare a Design Sprint in docs/sprint/.

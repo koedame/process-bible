@@ -25,7 +25,7 @@ One repository, a copy for each person, and the rule that you take in others' ch
 1. Make one repository and give the team push access.
 2. Add [the working agreement](centralized-workflow/working-agreement.md) to it.
 3. Add [the pre-push hook](centralized-workflow/pre-push) as `hooks/pre-push`, and a file named `check` at the root that runs the tests. Make both executable.
-4. Each person runs `git config core.hooksPath hooks` in their copy.
+4. Each person reads the hook and runs `cp hooks/pre-push .git/hooks/pre-push` in their copy, and again when the hook changes. **Our reading:** copy this one file rather than point Git at the shared folder, where a new hook would run without anyone choosing it. The hook still runs the shared `check`, so whoever can push can change what runs on your machine. After a pull, look at changes to `check` and the tests before you run them.
 5. **Our reading:** refuse forced pushes and deletion of the shared branch. On your own server, set `receive.denyNonFastForwards` and `receive.denyDeletes` to `true`; on a hosting service, use its branch protection.
 
 ## First two weeks
@@ -71,6 +71,6 @@ Set up the centralized workflow for this repository. The templates are docs/team
 2. Create an executable file named check at the repository root that runs the real test command. If there are no tests, make it print that there are none and exit with status 1, and tell me.
 3. Copy docs/team/pre-push to hooks/pre-push and make it executable. If you cannot make a file executable, leave it as it is and tell me the command to run.
 4. In the working agreement, fill in the test command and the name of the shared branch.
-5. In the README, add the one command each person has to run once: git config core.hooksPath hooks
+5. In the README, tell each person to read hooks/pre-push and then run this once, and again when that file changes: cp hooks/pre-push .git/hooks/pre-push
 6. Run ./check and report the result. Do not push, do not rewrite history and do not change server settings. Do not ask me questions. End with what I have to do by hand, including push access and refusing forced pushes.
 ```

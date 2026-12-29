@@ -5,6 +5,10 @@
   "description": "Ways of working in software, product and design: what each solves, when it fits, and sources.",
   "version": "1.0.0",
   "websiteUrl": "https://process-bible.koeda.me/",
+  "repository": {
+    "url": "https://github.com/koedame/process-bible",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",

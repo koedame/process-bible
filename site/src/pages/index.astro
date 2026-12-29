@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { catalog, layerGroups, problemGroups } from '../lib/catalog.js';
 import { websiteData } from '../lib/jsonld.js';
-import { MORE_SECTIONS, SITE_NAME } from '../lib/urls.js';
+import { INSTALL_IN_CLAUDE_CODE, INSTALL_WITH_SKILLS_CLI, MORE_SECTIONS, SITE_NAME } from '../lib/urls.js';
 import { TYPES } from '../../../tools/lib/schema.js';
 
 const data = catalog();
@@ -20,9 +20,11 @@ const count = (n, one) => `${n} ${one}${n === 1 ? '' : one.endsWith('s') ? 'es' 
   </section>
   <section aria-labelledby="with-agent">
     <h2 id="with-agent">Ask through your AI agent</h2>
-    <p>An agent connected to the catalog can look up a process, compare several and fetch a starter kit. In Claude Code:</p>
-    <pre><code>claude mcp add --transport http process-bible https://process-bible.koeda.me/mcp</code></pre>
-    <p>Or <a href="/skill/process-bible.zip">download the skill</a>. <a href="/for-agents/">Other agents, the tools and the Markdown pages</a>.</p>
+    <p>With the skill, an agent can look up a process, compare several and set one up with you. In Claude Code:</p>
+    <pre><code>{INSTALL_IN_CLAUDE_CODE}</code></pre>
+    <p>In Codex, Cursor, GitHub Copilot, Gemini CLI and others:</p>
+    <pre><code>{INSTALL_WITH_SKILLS_CLI}</code></pre>
+    <p><a href="/for-agents/">Connect over MCP instead, or see the other ways to install and update</a>.</p>
   </section>
   <section aria-labelledby="going-wrong">
     <h2 id="going-wrong">What is going wrong?</h2>

@@ -218,6 +218,13 @@ test('when the first Tab is pressed, a skip link leads to the content', async ({
   await expect(page.locator('main')).toBeFocused();
 });
 
+test('when a block of commands is shown, its first line starts at the same place as the others', async ({ page }) => {
+  await page.goto('/for-agents/');
+  const code = page.locator('.prose pre > code').first();
+  await expect(code).toContainText('claude plugin install');
+  expect(await code.evaluate((element) => getComputedStyle(element).paddingLeft)).toBe('0px');
+});
+
 test('when a footnote number is followed, the source it names is on the same page', async ({ page }) => {
   await page.goto('/processes/scrum/');
   const cite = page.locator('sup.cite a').first();

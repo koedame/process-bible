@@ -28,13 +28,40 @@ const assertAbout = (result) => {
   if (result.structuredContent) assert.equal(result.structuredContent.about.version, built.version);
 };
 
-test('when the endpoint is asked for its tools, it names exactly the eight, all marked read-only and refusing unknown arguments', async () => {
+test('when the endpoint is asked for its tools, it names exactly the eight, all read-only, with an output schema and refusing unknown arguments', async () => {
   const { body } = await rpc(env, 'tools/list');
   assert.deepEqual(body.result.tools.map((t) => t.name).sort(), NAMES);
   for (const listed of body.result.tools) {
     assert.equal(listed.annotations.readOnlyHint, true, listed.name);
     assert.equal(listed.inputSchema.additionalProperties, false, listed.name);
+    assert.equal(listed.outputSchema?.type, 'object', listed.name);
     assert.equal(listed.run, undefined);
+  }
+});
+
+test('when the endpoint is asked for its tools, the list stays within 2,500 tokens at four characters a token', async () => {
+  const { body } = await rpc(env, 'tools/list');
+  const length = JSON.stringify({ tools: body.result.tools }).length;
+  assert.ok(length <= 10000, `${length} characters`);
+});
+
+test('when get_process, get_problem or get_starter_kit answer with text, structuredContent carries the same text', async () => {
+  const adopted = data.sections.processes.find((p) => p.data['x-pb-kit']?.none).id;
+  for (const [name, args] of [
+    ['get_process', { id: 'scrum' }],
+    ['get_problem', { id: 'late-integration' }],
+    ['get_starter_kit', { id: 'scrum' }],
+    ['get_starter_kit', { id: 'daily-scrum' }],
+    ['get_starter_kit', { id: adopted }],
+  ]) {
+    const { content, structuredContent: answer } = await tool(env, name, args);
+    const written = content.slice(0, -1).map((part) => part.text).join('\n\n');
+    const carried = name === 'get_starter_kit'
+      ? [answer.markdown, ...answer.files.map((file) => `File "${file.name}" (${file.url}):\n\n${file.text}`)].join('\n\n')
+      : `Page: ${answer.url}\n\n${answer.markdown}`;
+    assert.equal(carried, written, `${name} ${args.id}`);
+    assert.equal(answer.about.version, built.version);
+    if (name === 'get_starter_kit') assert.equal(answer.available, args.id !== adopted);
   }
 });
 

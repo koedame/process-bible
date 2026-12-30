@@ -97,6 +97,7 @@ for (const [era, options] of [
     before(async () => {
       client = new Client({ name: 'endpoint-test', version: '1.0.0' }, options);
       await client.connect(new StreamableHTTPClientTransport(new URL(`${base}/mcp`), { fetch: tracedFetch }));
+      await client.listTools();
     });
     after(async () => {
       await client?.close();
@@ -106,6 +107,7 @@ for (const [era, options] of [
       assert.equal(client.getServerVersion()?.name, 'process-bible');
       const { tools } = await client.listTools();
       assert.deepEqual(tools.map((t) => t.name).sort(), NAMES);
+      for (const tool of tools) assert.equal(tool.outputSchema?.type, 'object', tool.name);
     });
 
     const calls = {
@@ -123,6 +125,7 @@ for (const [era, options] of [
         const [args, wanted] = calls[name];
         const result = await call(name, args);
         assert.notEqual(result.isError, true, written(result));
+        assert.ok(result.structuredContent, 'no structuredContent');
         assert.match(written(result), wanted);
         assert.match(written(result), /Process Bible \(https:\/\/process-bible\.koeda\.me\), content version .+CC BY 4\.0/);
       });
@@ -138,6 +141,19 @@ for (const [era, options] of [
       assert.deepEqual(strip(structuredContent.candidates), expected.candidates.slice(0, 20));
       assert.deepEqual(strip(structuredContent.near), expected.near.slice(0, 20));
     });
+
+    const otherAnswers = [
+      ['get_problem', 'without an id', {}],
+      ['get_starter_kit', 'for a process started as part of another', { id: 'daily-scrum' }],
+      ['get_starter_kit', 'for a process with no kit', { id: 'automotive-spice' }],
+    ];
+    for (const [name, which, args] of otherAnswers) {
+      test(`when it calls ${name} ${which}, the client accepts the answer against the listed output schema`, async () => {
+        const result = await call(name, args);
+        assert.notEqual(result.isError, true, written(result));
+        assert.ok(result.structuredContent, 'no structuredContent');
+      });
+    }
 
     test('when it calls a tool that does not exist, it gets an error', async () => {
       await assert.rejects(call('delete_process', {}), /Unknown tool/);

@@ -45,13 +45,33 @@ npx skills add koedame/process-bible
 
 Claude Desktop and claude.ai take [the zip file](https://process-bible.koeda.me/skill/process-bible.zip) as an uploaded skill.
 
+To copy the skill by hand, put `skills/process-bible/` where your agent reads skills: `~/.agents/skills/` for Codex, Gemini CLI, GitHub Copilot and Cursor, or `~/.claude/skills/` for Claude Code:
+
+```bash
+git clone --depth 1 https://github.com/koedame/process-bible.git
+mkdir -p ~/.agents/skills ~/.claude/skills
+cp -R process-bible/skills/process-bible ~/.agents/skills/
+cp -R process-bible/skills/process-bible ~/.claude/skills/
+```
+
 **Or connect over MCP.** The server needs no account and only reads. In Claude Code:
 
 ```bash
 claude mcp add --transport http process-bible https://process-bible.koeda.me/mcp
 ```
 
-Other clients take the same address as a remote server. It has tools to recommend, search, list, read and compare processes, to read a problem, to follow relations and to get a starter kit.
+Other clients take the same address as a remote server. Its tools:
+
+| Tool | What it does |
+|---|---|
+| `search` | Finds pages by words or a name |
+| `list_processes` | Lists processes by kind, layer and status in the AI era |
+| `get_process` | Reads the page of one process |
+| `get_problem` | Reads the page of one problem, or lists all problems |
+| `compare` | Puts two to four processes side by side |
+| `recommend` | Lists processes for a situation, problems or both |
+| `get_starter_kit` | Returns the starter kit of a process |
+| `get_relations` | Lists how a process relates to others |
 
 Without either, an agent can start from [llms.txt](https://process-bible.koeda.me/llms.txt), which lists every page as Markdown. [Use the catalog with an agent](https://process-bible.koeda.me/for-agents/) says more.
 

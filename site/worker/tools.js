@@ -14,14 +14,19 @@ const printable = (maxLength, description) => ({ type: 'string', minLength: 1, m
 const whole = (minimum, maximum, description) => ({ type: 'integer', minimum, maximum, description });
 const oneOf = (values, description) => ({ type: 'string', enum: values, description });
 
-const PROCESS_ID = printable(200, 'A process: its id such as "scrum", its name or another name for it, or the address of its page.');
-const OFFSET = whole(0, 1000, 'How many entries to skip. Defaults to 0.');
+const PROCESS_ID = printable(200, 'A process id such as "scrum", a name of it or its page address.');
+const OFFSET = whole(0, 1000, 'Entries to skip. Defaults to 0.');
+
+const answerDescription = ({ label, values: meanings }, values) => {
+  const unclear = values.filter((value) => meanings[value].toLowerCase().replaceAll(' ', '-') !== value);
+  return unclear.length ? `${label}: ${unclear.map((value) => `${value} = ${meanings[value]}`).join('; ')}.` : `${label}.`;
+};
 
 const ANSWERS = object(
   Object.fromEntries(
     Object.entries(AXES).map(([axis, values]) => [
       axis,
-      oneOf(values, `${QUESTIONS[axis].label}: ${values.map((value) => `${value} = ${QUESTIONS[axis].values[value]}`).join('; ')}.`),
+      oneOf(values, answerDescription(QUESTIONS[axis], values)),
     ]),
   ),
 );
@@ -66,9 +71,10 @@ const structured = (catalog, data, body) => {
   return { content: [{ type: 'text', text: `${body}\n\n${text.footer(about)}` }], structuredContent: { ...data, about } };
 };
 
-const documents = (catalog, ...bodies) => ({
-  content: [...bodies, text.footer(aboutOf(catalog))].map((body) => ({ type: 'text', text: body })),
-});
+const documents = (catalog, data, ...bodies) => {
+  const about = aboutOf(catalog);
+  return { content: [...bodies, text.footer(about)].map((body) => ({ type: 'text', text: body })), structuredContent: { ...data, about } };
+};
 
 const addressed = (catalog, path) => new URL(path, catalog.site).href;
 const markdownOf = async (env, catalog, path) => (await loadFile(env, path)).replaceAll('](/', `](${catalog.site}/`);
@@ -95,8 +101,7 @@ const TOOL_LIST = [
     name: 'search',
     title: 'Search the catalog',
     description:
-      'Full-text search over every page: processes, problems, comparisons, combinations, starter kits, tools and guides. ' +
-      'Use it when you have words or a name. Returns the best matches first with a snippet; a page matches when it has any word of the query.',
+      'Searches the full text of every page. Best matches first, with a snippet; a page matches when it has any word of the query.',
     inputSchema: object(
       {
         query: printable(200, `Words to look for, at most ${MAX_QUERY_WORDS}.`),
@@ -142,12 +147,12 @@ const TOOL_LIST = [
     name: 'list_processes',
     title: 'List processes',
     description:
-      'Lists the processes in the catalog, sorted by name, filtered by kind, layer (which part of the work it organizes) and status in the AI era. ' +
-      'Filters combine. To search by words use search; for a situation or a problem use recommend.',
+      'Lists processes by name, filtered by kind, layer (the part of the work it organizes) and status in the AI era. Filters combine. ' +
+      'For words use search; for a situation or a problem use recommend.',
     inputSchema: object({
       kind: oneOf(KINDS, 'Only this kind.'),
-      layer: oneOf(Object.keys(LAYERS), `Only this layer: ${Object.entries(LAYERS).map(([key, name]) => `${key} = ${name}`).join('; ')}.`),
-      ai_era: oneOf(AI_STATUS, 'Only this status in the AI era: new, re-evaluated, changed or no-change-reported.'),
+      layer: oneOf(Object.keys(LAYERS), 'Only this layer.'),
+      ai_era: oneOf(AI_STATUS, 'Only this status in the AI era.'),
       limit: whole(1, 100, 'Most entries to return. Defaults to 50.'),
       offset: OFFSET,
     }),
@@ -174,21 +179,29 @@ const TOOL_LIST = [
     name: 'get_process',
     title: 'Read a process',
     description:
-      'Returns the whole page of one process as Markdown: structured frontmatter (problems it solves and does not solve, relations, fit, sources), ' +
-      'then what it is, when it fits, how it goes wrong, how to adopt it and what changes with AI.',
+      'Returns the whole page of one process as Markdown: what it solves and does not, relations, fit, how it goes wrong, ' +
+      'how to adopt it, changes with AI and sources.',
     inputSchema: object({ id: PROCESS_ID }, ['id']),
+    outputSchema: output({ id: string, title: string, url: string, markdown: string }),
     async run(env, catalog, { id }) {
       const found = findProcess(catalog, id);
-      return documents(catalog, `Page: ${addressed(catalog, found.path)}`, await markdownOf(env, catalog, `/processes/${found.id}.md`));
+      const url = addressed(catalog, found.path);
+      const markdown = await markdownOf(env, catalog, `/processes/${found.id}.md`);
+      return documents(catalog, { id: found.id, title: found.title, url, markdown }, `Page: ${url}`, markdown);
     },
   },
   {
     name: 'get_problem',
     title: 'Read a problem',
     description:
-      'With an id, returns the page of one problem a team runs into: what it looks like, what helps and what does not solve it, with sources. ' +
-      'Without an id, lists every problem and its id; recommend takes those ids.',
+      'With an id, returns the page of one problem a team runs into, with what helps and what does not. ' +
+      'Without an id, lists every problem and its id.',
     inputSchema: object({ id: printable(200, 'A problem id such as "late-integration", or its title. Leave out to list all problems.') }),
+    outputSchema: {
+      type: 'object',
+      properties: { problems: list, id: string, title: string, url: string, markdown: string, about: { type: 'object' } },
+      required: ['about'],
+    },
     async run(env, catalog, { id }) {
       if (id === undefined) {
         const problems = catalog.problems.map((p) => ({ id: p.id, title: p.title, group: p.group, url: addressed(catalog, p.path) }));
@@ -201,15 +214,17 @@ const TOOL_LIST = [
       const wanted = fold(id.trim());
       const found = catalog.problems.find((p) => p.id === wanted) ?? catalog.problems.find((p) => fold(p.title) === wanted);
       if (!found) throw new ToolInputError(`there is no problem "${echo(id)}"; call get_problem without an id to list them`);
-      return documents(catalog, `Page: ${addressed(catalog, found.path)}`, await markdownOf(env, catalog, `/problems/${found.id}.md`));
+      const url = addressed(catalog, found.path);
+      const markdown = await markdownOf(env, catalog, `/problems/${found.id}.md`);
+      return documents(catalog, { id: found.id, title: found.title, url, markdown }, `Page: ${url}`, markdown);
     },
   },
   {
     name: 'compare',
     title: 'Compare processes',
     description:
-      'Puts two to four processes side by side on the same fields: what each is, what people mean by its name, the words its page defines, origin, what it solves and does not solve, when it fits or strains, ' +
-      'strengths and weaknesses, what changes with AI, relations among them and sources.',
+      'Puts two to four processes side by side: what each is, origin, what it solves and does not, fit, strengths and weaknesses, ' +
+      'changes with AI, relations and sources.',
     inputSchema: object({ ids: { type: 'array', items: PROCESS_ID, minItems: 2, maxItems: 4, description: 'Two to four processes.' } }, ['ids']),
     outputSchema: output({ processes: list, pages: list }),
     async run(env, catalog, { ids }) {
@@ -259,13 +274,12 @@ const TOOL_LIST = [
     name: 'recommend',
     title: 'Processes for a situation',
     description:
-      'Lists processes for a situation, problems or both, each with why it was listed and the source. It is the same function as the chooser on the site, ' +
-      'and there is no score. A process whose page says it strains under an answer is listed separately under "near". ' +
-      'Give only the answers you know. Get problem ids from get_problem without an id.',
+      'Lists processes for a situation, problems or both, each with why and the source, as the chooser on the site does; no score. ' +
+      'Those that strain under an answer are listed under "near". Give only the answers you know. Get problem ids from get_problem without an id.',
     inputSchema: object({
       answers: { ...ANSWERS, description: 'What the work is like.' },
       problems: { type: 'array', items: printable(100, 'A problem id.'), maxItems: 20, uniqueItems: true, description: 'Ids of what is going wrong.' },
-      limit: whole(1, 20, 'Most processes to return in each of the two lists. Defaults to 5.'),
+      limit: whole(1, 20, 'Most processes in each of the two lists. Defaults to 5.'),
       offset: OFFSET,
     }),
     outputSchema: output({
@@ -311,9 +325,10 @@ const TOOL_LIST = [
     name: 'get_starter_kit',
     title: 'Get a starter kit',
     description:
-      'Returns the starter kit of a process (first day, first two weeks and template files). Not every process has one yet; ' +
-      'then it says so and returns the "How to adopt it" part of the process page.',
+      'Returns the starter kit of a process (first day, first two weeks, template files), or says there is none and ' +
+      'returns how to adopt it.',
     inputSchema: object({ id: printable(200, 'A process (id, name or page address), or the id of a starter kit.') }, ['id']),
+    outputSchema: output({ id: string, title: string, url: string, available: { type: 'boolean' }, markdown: string, files: list }),
     async run(env, catalog, { id }) {
       const kit = catalog.kits.find((k) => k.id === id);
       const found = kit ? findProcess(catalog, kit.process) : findProcess(catalog, id);
@@ -321,18 +336,21 @@ const TOOL_LIST = [
       if (found.kit.status === 'available') {
         const page = catalog.kits.find((k) => k.id === found.kit.id);
         const files = await Promise.all(
-          found.kit.files.map(async (file) => {
-            const path = `/start/${page.id}/${file}`;
-            return `File "${file}" (${addressed(catalog, path)}):\n\n${await loadFile(env, path)}`;
+          found.kit.files.map(async (name) => {
+            const path = `/start/${page.id}/${name}`;
+            return { name, url: addressed(catalog, path), text: await loadFile(env, path) };
           }),
         );
         const parent = found.kit.via && catalog.processes.find((p) => p.id === found.kit.via).title;
         const shared = parent ? `${found.title} is started as part of ${parent}; what follows is the starter kit of ${parent}.\n` : '';
+        const head = `${shared}Starter kit for ${found.title}: ${addressed(catalog, page.path)}\nProcess page: ${url}`;
+        const kitPage = await markdownOf(env, catalog, `/start/${page.id}.md`);
         return documents(
           catalog,
-          `${shared}Starter kit for ${found.title}: ${addressed(catalog, page.path)}\nProcess page: ${url}`,
-          await markdownOf(env, catalog, `/start/${page.id}.md`),
-          ...files,
+          { id: found.id, title: found.title, url, available: true, markdown: `${head}\n\n${kitPage}`, files },
+          head,
+          kitPage,
+          ...files.map((file) => `File "${file.name}" (${file.url}):\n\n${file.text}`),
         );
       }
       const why =
@@ -342,15 +360,16 @@ const TOOL_LIST = [
       const adopt = found.howToAdopt
         ? `## How to adopt it\n\n${found.howToAdopt}\n\nSources of the page:\n${text.sourceLines(found.sources)}`
         : 'Its page has no "How to adopt it" part.';
-      return documents(catalog, `${why}\nProcess page: ${url}`, adopt);
+      const head = `${why}\nProcess page: ${url}`;
+      const data = { id: found.id, title: found.title, url, available: false, markdown: `${head}\n\n${adopt}`, files: [] };
+      return documents(catalog, data, head, adopt);
     },
   },
   {
     name: 'get_relations',
     title: 'Relations of a process',
     description:
-      'Lists how one process relates to others (part of, derived from, a reaction to, a way to do, used with, alternative to, often confused with), ' +
-      'with a sentence each, and the comparison, combination and tool pages it appears on.',
+      'Lists how one process relates to others, with a sentence each, and the comparison, combination and tool pages it appears on.',
     inputSchema: object({ id: PROCESS_ID }, ['id']),
     outputSchema: output({ id: string, title: string, url: string, relations: list, pages: list, sources: list }),
     async run(env, catalog, { id }) {

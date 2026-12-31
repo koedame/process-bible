@@ -134,4 +134,4 @@ The catalog is a summary of public sources and our reading of them, without warr
 
 ## License
 
-The text and figures under `bundle/` are released under CC BY 4.0 (see [`LICENSE-CONTENT`](LICENSE-CONTENT)). The code and the skill files are released under the MIT License (see [`LICENSE`](LICENSE)).
+The text and figures under `bundle/` are released under CC BY 4.0 (see [`LICENSE-CONTENT`](LICENSE-CONTENT)), except the template files of the starter kits, which are the files in the folders under `bundle/en/start/`. Those, the code and the skill files are released under the MIT License (see [`LICENSE`](LICENSE)).

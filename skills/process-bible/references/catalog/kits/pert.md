@@ -39,6 +39,8 @@ A network of activities, three times for each, the expected time, and the longes
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Estimate table](pert/estimates.csv): six example activities. Their longest path is `A`, `C`, `D`, `E`, `F` at 14 days. `B` has only half a day of slack and a pessimistic time of 10.
 - [Status report](pert.md#file-status-reportmd): the date range, the paths and the decisions needed.
 

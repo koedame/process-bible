@@ -39,6 +39,8 @@ This kit starts [InnerSource](../processes/innersource.md) between two teams, on
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [CONTRIBUTING.md](innersource.md#file-contributingmd)
 - [Trusted committer](innersource.md#file-trusted-committermd)
 - [Contribution agreement](innersource.md#file-contribution-agreementmd): the change, who does what and the warranty.

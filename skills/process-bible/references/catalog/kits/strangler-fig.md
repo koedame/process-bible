@@ -39,6 +39,8 @@ Step 1 follows Martin Fowler's advice to agree the outcome, and step 2 his advic
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Migration plan](strangler-fig.md#file-migration-planmd)
 - [Slice card](strangler-fig.md#file-slice-cardmd), one per part
 

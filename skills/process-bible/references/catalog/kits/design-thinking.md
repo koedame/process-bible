@@ -41,6 +41,8 @@ The guide tells teams to iterate. Go back to any mode when a finding calls for i
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the questions and layouts in these templates are ours, not the guide's.
 
 - [point-of-view.md](design-thinking.md#file-point-of-viewmd)

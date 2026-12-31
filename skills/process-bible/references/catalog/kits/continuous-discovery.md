@@ -36,6 +36,8 @@ These steps follow Teresa Torres's 2023 article on opportunity solution trees. H
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Opportunity solution tree](continuous-discovery.md#file-treemd)
 - [Interview notes](continuous-discovery.md#file-interview-notesmd)
 - [Assumption test](continuous-discovery.md#file-assumption-testmd)

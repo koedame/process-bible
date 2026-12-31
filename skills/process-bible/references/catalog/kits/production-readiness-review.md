@@ -39,6 +39,8 @@ This kit starts a light [Production Readiness Review](../processes/production-re
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Checklist](production-readiness-review.md#file-checklistmd): design and pre-production items in the six areas Google's chapter names.
 - [Review record](production-readiness-review.md#file-review-recordmd): the decision, the gaps and who accepted them.
 

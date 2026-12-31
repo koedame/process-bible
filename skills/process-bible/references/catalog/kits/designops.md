@@ -37,6 +37,8 @@ Steps 1 and 2 follow Kate Kaplan's article for NN/g. Steps 3 to 5 are our readin
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Listening tour guide](designops.md#file-listening-tourmd): the questions.
 - [Pain log](designops.md#file-pain-logmd): what was heard and how often.
 - [Charter](designops.md#file-chartermd): one problem, one page.

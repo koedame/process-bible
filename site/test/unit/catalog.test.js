@@ -7,7 +7,7 @@ import { appearsIn, loadCatalog, relationsOf } from '../../src/lib/catalog.js';
 import { rewrite } from '../../src/lib/markdown-pages.js';
 import { inlineFigure } from '../../src/lib/figure.js';
 import { citations, renderBody, renderPage } from '../../src/lib/render.js';
-import { TYPES } from '../../../tools/lib/schema.js';
+import { TEMPLATE_LICENSE, TYPES } from '../../../tools/lib/schema.js';
 import { resolveLink } from '../../src/lib/urls.js';
 
 const data = loadCatalog();
@@ -134,6 +134,13 @@ test('when a starter kit is read as a page or as Markdown, the note for all kits
   assert.ok(data.sections.start.length > 0);
   for (const kit of data.sections.start) {
     for (const text of [kit.body, kit.text]) assert.ok(text.includes(`## Hand it to your agent\n\n${note}\n\n`), kit.id);
+  }
+});
+
+test('when a starter kit is read as a page or as Markdown, the license of its template files stands at the head of the templates', () => {
+  assert.ok(data.sections.start.length > 0);
+  for (const kit of data.sections.start) {
+    for (const text of [kit.body, kit.text]) assert.ok(text.includes(`## Templates\n\n${TEMPLATE_LICENSE}\n\n`), kit.id);
   }
 });
 

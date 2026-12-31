@@ -38,6 +38,8 @@ Step 4 matches what GitHub's own deploy tool did in 2015 with a branch that was 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Workflow](github-flow/ci.yml): the check on every pushed branch.
 - [Pull request template](github-flow.md#file-pull_request_templatemd)
 - [Deploy note](github-flow.md#file-deploymd): the order, the commands and the way back.

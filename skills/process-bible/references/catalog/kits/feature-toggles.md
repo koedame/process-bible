@@ -41,6 +41,8 @@ One flag, checked only at the entry points that lead users to the feature, with 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Toggle register](feature-toggles.md#file-toggle-registermd): every live flag, its kind, owner, default and removal date.
 - [Removal task](feature-toggles.md#file-remove-togglemd): the steps that take a flag out of the code.
 

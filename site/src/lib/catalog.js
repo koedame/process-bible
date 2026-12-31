@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { loadBundle, membersOf, parsePage, readText } from '../../../tools/lib/load.js';
-import { LAYERS, PROBLEM_GROUPS, RELATION_TYPES, SYMMETRIC_RELATIONS, TYPES } from '../../../tools/lib/schema.js';
+import { LAYERS, PROBLEM_GROUPS, RELATION_TYPES, SYMMETRIC_RELATIONS, TYPES, withTemplateLicense } from '../../../tools/lib/schema.js';
 
 export { membersOf };
 
@@ -40,10 +40,11 @@ export const oneLine = (value) => String(value ?? '').replace(/\s+/g, ' ').trim(
 
 const byTitle = (a, b) => a.title.localeCompare(b.title, 'en') || a.id.localeCompare(b.id);
 
-function withNote(page) {
-  const { note } = TYPES[page.dir];
-  if (!note) return page;
-  const add = (text) => text.replace(/^## Hand it to your agent\n\n/m, (heading) => `${heading}${note}\n\n`);
+function withNotes(page) {
+  const { note, license } = TYPES[page.dir];
+  if (!note && !license) return page;
+  const withNote = (text) => (note ? text.replace(/^## Hand it to your agent\n\n/m, (heading) => `${heading}${note}\n\n`) : text);
+  const add = (text) => (license ? withTemplateLicense(withNote(text)) : withNote(text));
   return { ...page, text: add(page.text), body: add(page.body) };
 }
 
@@ -67,7 +68,7 @@ export function loadCatalog(repoDir = resolve('..')) {
   const sections = Object.fromEntries(Object.keys(TYPES).map((dir) => [dir, []]));
   for (const page of bundle.pages) {
     if (!page.data) throw new Error(`bundle/en/${page.rel} has no frontmatter. Run tools/check-bundle.`);
-    sections[page.dir].push({ ...withNote(page), title: oneLine(page.data.title), description: oneLine(page.data.description) });
+    sections[page.dir].push({ ...withNotes(page), title: oneLine(page.data.title), description: oneLine(page.data.description) });
   }
   for (const pages of Object.values(sections)) pages.sort(byTitle);
   const templates = templatesIn(bundle.root);

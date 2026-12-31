@@ -44,6 +44,8 @@ A 2026 study found that context files added inference cost without a general gai
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [AGENTS.md](harness-engineering.md#file-agentsmd): commands, limits and a section for observed mistakes.
 - [check.sh](harness-engineering/check.sh): one command that runs every check and fails if any fails.
 - [mistakes.md](harness-engineering.md#file-mistakesmd): what went wrong, what changed, whether it came back.

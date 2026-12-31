@@ -40,6 +40,8 @@ The guide treats an incident as an unplanned service event. It becomes a problem
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Incident and problem log](itil/incident-problem-log.csv): one row per incident or problem.
 - [Change record](itil.md#file-change-recordmd): what, who authorized, when and how to go back.
 - [Who authorizes changes](itil.md#file-change-authoritymd): routine, normal and emergency changes.

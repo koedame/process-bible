@@ -38,6 +38,8 @@ Step 1 draws on Brad Frost's process, and steps 2 to 4 on the GOV.UK Design Syst
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Contribution guide](design-system-contribution-model.md#file-contributingmd): who may propose, the two criteria lists and the steps.
 - [Proposal](design-system-contribution-model.md#file-proposalmd): what the proposer fills in.
 - [Review checklist](design-system-contribution-model.md#file-reviewmd): what the reviewers record.

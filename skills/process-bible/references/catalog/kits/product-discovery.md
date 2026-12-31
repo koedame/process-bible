@@ -41,6 +41,8 @@ The sources for what the kit takes from Marty Cagan and a study are on the [Prod
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Discovery test record](product-discovery.md#file-test-recordmd)
 - [Session notes](product-discovery.md#file-session-notesmd)
 

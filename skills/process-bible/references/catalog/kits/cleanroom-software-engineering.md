@@ -45,6 +45,8 @@ A NASA report says the two teams need frequent communication, including about sp
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Usage model](cleanroom-software-engineering.md#file-usage-modelmd): the uses and their probabilities.
 - [Increment plan](cleanroom-software-engineering.md#file-increment-planmd): what each increment adds and who tests it.
 - [Verification record](cleanroom-software-engineering.md#file-verification-recordmd): the argument for one design, and the verdict.

@@ -39,6 +39,8 @@ The practices in these five steps come from revision 2 of the specification, RFC
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [CONTRIBUTING.md](collective-code-construction-contract.md#file-contributingmd)
 - [Maintainer checklist](collective-code-construction-contract.md#file-maintainer-checklistmd)
 

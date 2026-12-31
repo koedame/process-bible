@@ -42,6 +42,8 @@ A large company may need far longer. A review reports a case of 12 months of cat
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Annual plan](hoshin-kanri.md#file-annual-planmd): vision, objectives, targets and what is dropped.
 - [Catchball sheet](hoshin-kanri.md#file-catchball-sheetmd): a team's answer to the draft.
 - [Monthly review](hoshin-kanri.md#file-monthly-reviewmd): agenda and table.

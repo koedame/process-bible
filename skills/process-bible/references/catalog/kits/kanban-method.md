@@ -45,6 +45,8 @@ This kit puts the [Kanban Method](../processes/kanban-method.md) on top of the w
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Board, limits and rules](kanban-method.md#file-boardmd)
 - [Flow log](kanban-method/flow-log.csv): one row per item, with the dates lead time is counted from.
 - [Flow review agenda](kanban-method.md#file-flow-reviewmd)

@@ -38,6 +38,8 @@ Steps 3 and 4 follow Martin Fowler's account of release trains. Steps 1, 2, 5 an
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Train schedule](release-train.md#file-schedulemd)
 - [Train rules](release-train.md#file-rulesmd)
 - [Cut script](release-train/cut-train.sh): creates `release/<date>` from the remote main branch.

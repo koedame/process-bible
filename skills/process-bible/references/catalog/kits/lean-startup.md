@@ -48,6 +48,8 @@ The sources for what the kit takes from Eric Ries, the Lean Startup site and two
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Experiment card](lean-startup.md#file-experiment-cardmd): one per belief.
 - [Pivot-or-persevere meeting](lean-startup.md#file-decision-meetingmd): agenda and decision record.
 

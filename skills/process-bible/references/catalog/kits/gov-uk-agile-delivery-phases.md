@@ -43,6 +43,8 @@ In alpha, test the riskiest assumptions with prototypes that the public cannot u
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Discovery plan](gov-uk-agile-delivery-phases.md#file-discoverymd): the problem, the goal and what to learn.
 - [Assumption list](gov-uk-agile-delivery-phases.md#file-assumptionsmd): what could be wrong and how alpha will find out.
 - [Phase decision](gov-uk-agile-delivery-phases.md#file-phase-decisionmd): the evidence, the verdict and the fixes.

@@ -38,6 +38,8 @@ A press release for the first release you could ship, a FAQ, and one review that
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layouts and prompts in these templates are ours.
 
 - [Press release](working-backwards.md#file-press-releasemd)

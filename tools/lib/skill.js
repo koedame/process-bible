@@ -5,7 +5,7 @@ import { INCLUSION_PAGE, LEFT_OUT_LISTS, sourceLine, withSources } from './gener
 import { loadBundle, membersOf, parsePage, readText } from './load.js';
 import { FOOTNOTE_REF, isComment, parseTree } from './markdown.js';
 import { pluginProblems } from './plugin.js';
-import { AXES, ID_PATTERN, LAYERS, PROBLEM_GROUPS } from './schema.js';
+import { AXES, ID_PATTERN, LAYERS, PROBLEM_GROUPS, withTemplateLicense } from './schema.js';
 
 export const SKILL_NAME = 'process-bible';
 export const hasSkill = (skillDir) => existsSync(join(skillDir, 'SKILL.md'));
@@ -341,7 +341,7 @@ function kitFiles(page, context, bundleRoot) {
     `# ${oneLine(page.data.title)}`,
     oneLine(page.data.description),
     `This page as Markdown: ${SITE}/start/${page.id}.md`,
-    pageBody(page, rel, context),
+    withTemplateLicense(pageBody(page, rel, context)),
     ...templateSection(templates),
     ATTRIBUTION,
   ]);

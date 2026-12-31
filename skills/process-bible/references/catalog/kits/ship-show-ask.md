@@ -36,6 +36,8 @@ The three routes are Rouan Wilsenach's. How to set them up on the first day is o
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Routes](ship-show-ask.md#file-routesmd)
 - [Pull request template](ship-show-ask.md#file-pull_request_templatemd)
 

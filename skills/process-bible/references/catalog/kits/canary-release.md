@@ -36,6 +36,8 @@ One small first stage, a comparison with the old version over the same period, a
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Canary plan](canary-release.md#file-canary-planmd): split, metrics, stages and rules.
 - [Canary log](canary-release/canary-log.csv): one line per stage.
 

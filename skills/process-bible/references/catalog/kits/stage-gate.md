@@ -46,6 +46,8 @@ The overview says a gate commits resources and is not a status review.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Stage plan](stage-gate.md#file-stage-planmd): the stages, what each gate must see, and the gatekeepers.
 - [Gate scorecard](stage-gate.md#file-scorecardmd): criteria for readiness and business value, and the decision.
 - [Gate meeting](stage-gate.md#file-gate-meetingmd): a 45-minute agenda that ends in one of four answers.

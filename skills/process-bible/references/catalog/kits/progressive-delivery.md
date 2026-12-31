@@ -35,6 +35,8 @@ One group that receives changes first, a few signals of harm to users, a stated 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Rollout policy](progressive-delivery.md#file-rollout-policymd): audiences, signals, limits and who decides.
 - [Rollout record](progressive-delivery.md#file-rollout-recordmd): one per change.
 

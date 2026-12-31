@@ -45,6 +45,8 @@ This kit starts an [on-call rotation](../processes/on-call-rotation.md) for one 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [On-call policy](on-call-rotation.md#file-policymd): response time, paging rules, limits and pay.
 - [Schedule](on-call-rotation/schedule.csv): who is primary and secondary each week.
 - [Page log](on-call-rotation/page-log.csv): one row per page.

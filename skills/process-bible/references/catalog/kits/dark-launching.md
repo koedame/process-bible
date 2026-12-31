@@ -42,6 +42,8 @@ Watching the load, comparing the two paths and adding the entry point once perfo
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Dark launch plan](dark-launching.md#file-planmd): question, side effects, limits and end.
 - [Comparison log](dark-launching/comparison-log.csv): mismatches and their causes.
 

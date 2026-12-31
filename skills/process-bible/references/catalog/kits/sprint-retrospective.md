@@ -37,6 +37,8 @@ Step 1 follows the Scrum Guide. Varying the format, as in step 4, draws on a stu
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Running sheet](sprint-retrospective.md#file-running-sheetmd)
 - [Action log](sprint-retrospective.md#file-action-logmd)
 

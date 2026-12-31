@@ -37,6 +37,8 @@ What a jump costs, in step 3, is from GitHub's documentation. What to do in thes
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [GitHub Actions workflow](merge-queue/ci.yml) with both triggers. Replace the test step with your own.
 - [Queue log](merge-queue.md#file-queue-logmd)
 

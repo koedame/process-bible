@@ -45,6 +45,8 @@ Gilb's draft rules ask that a step planned above 5% of a budget be split, or els
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Goals and budgets](evolutionary-delivery.md#file-goalsmd)
 - [Step sheet](evolutionary-delivery.md#file-stepmd)
 

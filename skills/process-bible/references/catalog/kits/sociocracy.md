@@ -42,6 +42,8 @@ The proposers plan an introduction through a circle that includes the chief exec
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Circle sheet](sociocracy.md#file-circle-sheetmd): aim, domain, roles, links and decisions.
 - [Meeting format](sociocracy.md#file-meetingmd): rounds, consent and elections.
 

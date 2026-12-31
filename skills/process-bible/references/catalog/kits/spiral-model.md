@@ -46,6 +46,8 @@ Step 1 draws on Barry Boehm's 2000 report, and steps 2 to 4 follow the cycle in 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Cycle sheet](spiral-model.md#file-cycle-sheetmd)
 - [Risk list](spiral-model.md#file-risk-listmd)
 

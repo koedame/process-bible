@@ -39,6 +39,8 @@ Step 1 is Preston-Werner's point. Steps 3 and 4 are our reading, and so is the e
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [README](readme-driven-development.md#file-readmemd)
 - [Reading questions](readme-driven-development.md#file-reader-questionsmd)
 

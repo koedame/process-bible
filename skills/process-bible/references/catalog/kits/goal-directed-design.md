@@ -39,6 +39,8 @@ Goodwin says research for a simple product may need only a few days, and in many
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layouts and questions in these templates are ours.
 
 - [Interview and observation guide](goal-directed-design.md#file-interviewmd)

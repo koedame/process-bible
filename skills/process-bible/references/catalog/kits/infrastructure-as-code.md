@@ -42,6 +42,8 @@ Definition files for one service in source control, tested and applied from ther
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Check script](infrastructure-as-code/check.sh): fails until you put your commands in it.
 - [GitHub Actions workflow](infrastructure-as-code/check.yml): runs the script on each pull request.
 - [Pull request template](infrastructure-as-code.md#file-pull_request_templatemd)

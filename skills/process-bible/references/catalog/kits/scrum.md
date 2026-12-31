@@ -81,6 +81,8 @@ Then hold the [Sprint Retrospective](sprint-retrospective.md), which the guide g
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Product Backlog](scrum.md#file-product-backlogmd): the Product Goal and the ordered items.
 - [Sprint Backlog](scrum.md#file-sprint-backlogmd): the Sprint Goal, a three-column board and the day's plan.
 - [Definition of Done](scrum.md#file-definition-of-donemd): a first list to cut down or add to.

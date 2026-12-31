@@ -41,6 +41,8 @@ The check may fall after these two weeks. Standardize what worked, and start a f
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [A3 sheet](a3-problem-solving.md#file-a3md): the sections in order, to print on A3 or keep as a file.
 - [Coaching questions](a3-problem-solving.md#file-coaching-questionsmd): what the mentor asks of a draft.
 

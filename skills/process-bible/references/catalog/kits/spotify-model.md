@@ -40,6 +40,8 @@ Our reading of what has to be true before you start:
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layout of these files, including their columns and questions, is ours.
 
 - [Team sheet](spotify-model.md#file-teammd): mission, ownership and accountability.

@@ -44,6 +44,8 @@ Then comes Validation: founders sell to early customers until the sale can be re
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Hypothesis sheet](customer-development.md#file-hypothesesmd)
 - [Interview record](customer-development.md#file-interviewmd)
 

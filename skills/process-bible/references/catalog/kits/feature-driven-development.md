@@ -43,6 +43,8 @@ This kit starts [Feature-Driven Development](../processes/feature-driven-develop
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Features list](feature-driven-development/features.csv)
 - [Plan and class owners](feature-driven-development.md#file-planmd)
 - [Design and code inspection](feature-driven-development.md#file-inspectionsmd)

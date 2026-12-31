@@ -37,6 +37,8 @@ Steps 1 and 3 follow Martin Fowler. Step 2, and the matching versions in step 4,
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Pipeline workflow](deployment-pipeline/pipeline.yml): commit stage, acceptance stage, staging.
 - [Stage map](deployment-pipeline.md#file-stage-mapmd)
 

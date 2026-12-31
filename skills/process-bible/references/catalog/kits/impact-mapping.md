@@ -41,6 +41,8 @@ Use the [workshop guide](impact-mapping.md#file-workshopmd).
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Workshop guide](impact-mapping.md#file-workshopmd)
 - [Impact map](impact-mapping.md#file-mapmd)
 - [Measures table](impact-mapping.md#file-measuresmd)

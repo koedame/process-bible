@@ -39,6 +39,8 @@ Steps 1 to 3 follow Moesta's account. Steps 4 to 6 are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Interview guide](jobs-to-be-done.md#file-interview-guidemd)
 - [Switch record and job story](jobs-to-be-done.md#file-switch-recordmd)
 

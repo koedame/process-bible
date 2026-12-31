@@ -45,6 +45,8 @@ Where a condition names no source, it is **Our reading**.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Baseline](earned-value-management/baseline.csv): one row per package, with budget, due period and crediting rule. The rows are examples to replace.
 - [Period log](earned-value-management/periods.csv): planned value, earned value and actual cost, cumulative. The numbers are invented.
 

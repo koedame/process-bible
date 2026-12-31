@@ -55,6 +55,8 @@ At the end of week six, fill in the [cycle review](shape-up.md#file-cycle-review
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Pitch](shape-up.md#file-pitchmd): the shaped project, on a page or two. Its first five headings are the five parts of a pitch in Shape Up.
 - [Scope sheet](shape-up.md#file-scopesmd): a text form of the book's hill chart.
 - [Cycle review](shape-up.md#file-cycle-reviewmd): what shipped, what happens to the rest and what to try next.

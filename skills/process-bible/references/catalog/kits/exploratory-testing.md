@@ -39,6 +39,8 @@ The last two conditions are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Session notes](exploratory-testing.md#file-session-notesmd): the question, what was tried, surprises, gaps and bugs.
 - [Question starters](exploratory-testing.md#file-questionsmd): prompts for when you do not know what to try next.
 

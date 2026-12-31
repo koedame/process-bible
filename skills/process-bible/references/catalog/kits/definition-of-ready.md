@@ -34,6 +34,8 @@ This kit sets up a [Definition of Ready](../processes/definition-of-ready.md), a
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Definition of Ready](definition-of-ready.md#file-definition-of-readymd)
 - [Item with the questions](definition-of-ready.md#file-ready-itemmd)
 

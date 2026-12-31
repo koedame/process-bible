@@ -40,6 +40,8 @@ Google's definition of review needs a second reader. Apart from that and from wh
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Team agreement](code-review.md#file-team-agreementmd): who reviews, how fast, how to mark comments and what to do in a disagreement.
 - [Reviewer checklist](code-review.md#file-reviewer-checklistmd): what to look at, in the order to look.
 

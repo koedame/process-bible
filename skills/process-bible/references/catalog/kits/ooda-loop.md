@@ -42,6 +42,8 @@ Boyd's sketch has observation, orientation, decision and action, with feedback a
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Situation sheet](ooda-loop.md#file-situation-sheetmd): the picture, its assumptions and its sources.
 - [Action log](ooda-loop.md#file-action-logmd): hypothesis, test, result and what changed.
 

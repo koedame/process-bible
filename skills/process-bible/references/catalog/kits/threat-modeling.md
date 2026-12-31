@@ -41,6 +41,8 @@ A drawing of the data flows and trust boundaries, the four questions, and a deci
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Model sheet](threat-modeling.md#file-threat-modelmd): the drawing, the threats and the decisions.
 - [Session agenda](threat-modeling.md#file-session-agendamd): the four questions with time for each.
 

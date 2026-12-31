@@ -43,6 +43,8 @@ One bot, one command for a task the team repeats, run in a shared channel so oth
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Command register](chatops.md#file-command-registermd): what each command does, who may run it and who owns it.
 - [Channel rules](chatops.md#file-channel-rulesmd): where to run commands and what to post.
 

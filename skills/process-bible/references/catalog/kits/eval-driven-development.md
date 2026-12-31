@@ -42,6 +42,8 @@ Outputs vary between runs. **Our reading:** run a case that flips several times 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [behavior.md](eval-driven-development.md#file-behaviormd): when the behavior applies, what to do, what not to do, what must keep working.
 - [cases.jsonl](eval-driven-development/cases.jsonl): one case per line, with words the answer must and must not contain.
 - [run_eval.py](eval-driven-development/run_eval.py): runs the cases, saves results and lists regressions. It needs only Python 3.

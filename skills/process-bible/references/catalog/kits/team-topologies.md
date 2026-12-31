@@ -40,6 +40,8 @@ Our reading of what you need first:
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Flow sheet](team-topologies.md#file-flow-sheetmd): waits, loads, team types, interactions and the one change.
 - [Team page](team-topologies.md#file-team-apimd): what a team owns and how to reach it.
 

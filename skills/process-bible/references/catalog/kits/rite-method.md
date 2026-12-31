@@ -40,6 +40,8 @@ The paper sets no fixed number and points to binomial probability tables. **Our 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layouts and wording in these templates are ours.
 
 - [Test plan](rite-method.md#file-test-planmd)

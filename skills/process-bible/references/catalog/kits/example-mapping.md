@@ -38,6 +38,8 @@ Map each story shortly before it is built. Wynne recommends frequent sessions, o
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layouts in these templates are ours.
 
 - [Run sheet](example-mapping.md#file-run-sheetmd): the 25 minutes, step by step.

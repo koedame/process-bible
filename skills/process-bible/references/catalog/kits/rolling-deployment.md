@@ -37,6 +37,8 @@ Steps 2 and 3 rest on how Kubernetes' documentation says rollouts behave. The ac
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Strategy patch](rolling-deployment/strategy.yaml): only the fields that control the rollout. It is not a complete manifest.
 - [Compatibility check](rolling-deployment.md#file-compatibility-checkmd): what two versions must agree on.
 

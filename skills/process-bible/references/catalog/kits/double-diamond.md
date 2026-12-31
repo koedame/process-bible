@@ -41,6 +41,8 @@ The four phase names are the Design Council's. What to do in each is our reading
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [brief.md](double-diamond.md#file-briefmd): the starting question and the problem you chose.
 - [log.md](double-diamond.md#file-logmd): closing dates, returns and dropped options.
 

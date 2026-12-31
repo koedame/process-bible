@@ -40,6 +40,8 @@ The five-day window in step 2 and the merging of declined proposals in step 4 ar
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Process page](rfc-process.md#file-readmemd): when to write one and how it closes.
 - [Proposal template](rfc-process.md#file-0000-templatemd)
 

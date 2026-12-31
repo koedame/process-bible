@@ -34,6 +34,8 @@ The milestones in step 3, with an explicit check on whether to go on, come from 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layout of these files, including their columns and agendas, is ours.
 
 - [Way of working](disciplined-agile.md#file-way-of-workingmd): life cycle, factors, choices and their history.

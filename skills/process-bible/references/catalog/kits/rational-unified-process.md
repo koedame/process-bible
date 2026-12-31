@@ -47,6 +47,8 @@ At the end of elaboration, the Lifecycle Architecture milestone, watch the execu
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Development case](rational-unified-process.md#file-development-casemd)
 - [Risk list](rational-unified-process.md#file-risk-listmd)
 - [Iteration plan](rational-unified-process.md#file-iteration-planmd)

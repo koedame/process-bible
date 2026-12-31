@@ -41,6 +41,8 @@ This kit tries the [AI-Driven Development Lifecycle](../processes/ai-driven-deve
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Gate review](ai-driven-development-lifecycle.md#file-gate-reviewmd): what the approver checks and writes down.
 - [Baseline](ai-driven-development-lifecycle.md#file-baselinemd): before and after figures.
 

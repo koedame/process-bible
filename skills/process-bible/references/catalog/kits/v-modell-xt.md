@@ -45,6 +45,8 @@ This kit starts [V-Modell XT](../processes/v-modell-xt.md) on one project. It fo
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 These are our own working sheets. They do not replace the model's product descriptions, which the project assistant and the edition give you.
 
 - [Tailoring record](v-modell-xt.md#file-tailoring-recordmd)

@@ -41,6 +41,8 @@ An image built from a script in version control, tested, and rolled out by repla
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [State inventory](immutable-infrastructure.md#file-state-inventorymd): what must not be lost with an instance.
 - [Rollout runbook](immutable-infrastructure.md#file-rollout-runbookmd): build, test, replace, roll back.
 

@@ -38,6 +38,8 @@ This kit starts [Docs as Code](../processes/docs-as-code.md) with one set of doc
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Page](docs-as-code.md#file-pagemd)
 - [Pull request template](docs-as-code.md#file-pull_request_templatemd)
 - [GitHub Actions check](docs-as-code/docs-check.yml): fails a pull request that changes `src/` and nothing in `docs/`.

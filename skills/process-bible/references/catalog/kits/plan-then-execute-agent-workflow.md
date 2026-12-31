@@ -40,6 +40,8 @@ Ask for a plan, correct it until it matches your intent, then let the agent make
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Request](plan-then-execute-agent-workflow.md#file-requestmd): what you want and the limits.
 - [Plan](plan-then-execute-agent-workflow.md#file-planmd): the shape to ask for.
 - [Plan check](plan-then-execute-agent-workflow.md#file-plan-checkmd): what to verify before approving.

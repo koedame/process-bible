@@ -41,6 +41,8 @@ The roles, limits and follow-up in these steps are from NASA's standard, except 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Entry and exit criteria](fagan-inspection.md#file-criteriamd)
 - [Inspection checklist](fagan-inspection.md#file-checklistmd): a first list for interface requirements.
 - [Defect log](fagan-inspection.md#file-defect-logmd): defects, severity, verification and effort.

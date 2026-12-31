@@ -37,6 +37,8 @@ Steps 3 and 4 follow Timothy Fitz's account of the practice at IMVU. Steps 1 and
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Deploy workflow](continuous-deployment/deploy.yml)
 - [Rollout script](continuous-deployment/rollout.sh): canary, check, everything, check, roll back on failure.
 - [Rollback rules](continuous-deployment.md#file-rollback-rulesmd)

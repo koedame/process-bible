@@ -44,6 +44,8 @@ The authors ask for the complete structure to be in place for the product group 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layout of these files, including their columns and agendas, is ours.
 
 - [Product group](large-scale-scrum.md#file-product-groupmd): the product, the Product Owner and the teams.

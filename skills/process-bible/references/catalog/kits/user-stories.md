@@ -30,6 +30,8 @@ Ron Jeffries named three aspects: card, conversation and confirmation. **Our rea
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layout of these files, including their columns and agendas, is ours.
 
 - [Story card](user-stories.md#file-storymd): the need, the notes and the tests.

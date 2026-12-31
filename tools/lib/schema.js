@@ -57,6 +57,13 @@ export const FIGURE_HEADING = 'At a glance';
 const COMMON_KEYS = ['type', 'title', 'description'];
 const OPTIONAL_KEYS = ['tags', 'timestamp'];
 
+export const TEMPLATE_LICENSE =
+  'The template files of the starter kits are released under the ' +
+  '[MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is ' +
+  'licensed under CC BY 4.0.';
+
+export const withTemplateLicense = (text) => text.replace(/^## Templates\n\n/m, (heading) => `${heading}${TEMPLATE_LICENSE}\n\n`);
+
 export const TYPES = {
   processes: {
     type: 'Process',
@@ -106,6 +113,7 @@ export const TYPES = {
   },
   start: {
     type: 'Starter Kit',
+    license: TEMPLATE_LICENSE,
     title: 'Starter kits',
     description: 'What you need to start one process: steps and templates.',
     note:

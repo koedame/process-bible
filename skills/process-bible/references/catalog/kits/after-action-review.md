@@ -42,6 +42,8 @@ NASA's guide lists eight steps. **Our reading:** the smallest version that is st
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Run sheet](after-action-review.md#file-run-sheetmd): the opening words and the questions in order.
 - [Record](after-action-review.md#file-recordmd): objective, what happened, reasons and actions.
 

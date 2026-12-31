@@ -37,6 +37,8 @@ This kit sets up [pull request review](../processes/pull-request-review.md) on G
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Pull request template](pull-request-review.md#file-pull_request_templatemd)
 - [Branch protection sheet](pull-request-review.md#file-branch-protectionmd): each setting, what it does and your choice.
 

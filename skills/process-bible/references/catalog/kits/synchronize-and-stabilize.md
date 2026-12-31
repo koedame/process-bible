@@ -45,6 +45,8 @@ A 2003 study of 29 projects found that daily builds did not predict the defect r
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Milestone plan](synchronize-and-stabilize.md#file-milestone-planmd): the features of each milestone and its dates.
 - [Build rules](synchronize-and-stabilize.md#file-build-rulesmd): the command, the schedule and what happens on a failure.
 - [Stabilization list](synchronize-and-stabilize.md#file-stabilizationmd): the defects to fix now and those that may wait.

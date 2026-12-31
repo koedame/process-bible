@@ -45,6 +45,8 @@ Steps 4 and 5 are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Request log](lean-software-development/request-log.csv): one row per request, with the dates and hours the measure needs.
 - [Intake rules](lean-software-development.md#file-intake-rulesmd)
 

@@ -40,6 +40,8 @@ The guide says to begin with work that writes no code. **Our reading:** the rest
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [tasks.md](multi-agent-orchestration-for-coding.md#file-tasksmd): tasks, owned files and state.
 - [brief.md](multi-agent-orchestration-for-coding.md#file-briefmd): what one worker is told.
 - [merge-checklist.md](multi-agent-orchestration-for-coding.md#file-merge-checklistmd): checks before a result is joined.

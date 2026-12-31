@@ -40,6 +40,8 @@ Alistair Cockburn's slides give seven properties of successful projects. To get 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Project sheet](crystal.md#file-project-sheetmd): the scale, the people and the seven properties.
 - [Conventions](crystal.md#file-conventionsmd): how this team works, changed at each workshop.
 - [Reflection workshop](crystal.md#file-reflectionmd): keep, try and ongoing problems.

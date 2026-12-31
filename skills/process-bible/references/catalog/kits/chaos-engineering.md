@@ -42,6 +42,8 @@ The Netflix authors automate experiments so they run again as the system changes
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Experiment](chaos-engineering.md#file-experimentmd): measure, hypothesis, groups, injection and stop rule.
 - [Experiment log](chaos-engineering/experiment-log.csv): one row per run.
 

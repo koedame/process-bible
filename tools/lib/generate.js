@@ -104,6 +104,7 @@ function directoryIndex(dir, pages) {
   const listed = pages.filter((p) => p.dir === dir && p.data).sort(byTitle);
   const out = [`# ${spec.title}`, '', GENERATED, '', spec.description, ''];
   if (spec.note) out.push(spec.note, '');
+  if (spec.license) out.push(spec.license, '');
   const grouped = dir === 'processes' ? [LAYERS, 'x-pb-layer'] : dir === 'problems' ? [PROBLEM_GROUPS, 'x-pb-group'] : null;
   if (!listed.length) out.push('No pages yet.', '');
   else if (!grouped) out.push(...listed.map(entry), '');

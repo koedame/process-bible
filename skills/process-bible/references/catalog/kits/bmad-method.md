@@ -41,6 +41,8 @@ The documentation's four activities are Clarify, Plan, Build and verify, and Lea
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [request.md](bmad-method.md#file-requestmd): the short request given to the developer agent.
 - [spec-review.md](bmad-method.md#file-spec-reviewmd): what to check before approving a spec.
 - [trial-log.md](bmad-method.md#file-trial-logmd): time and outcome per change.

@@ -38,6 +38,8 @@ Steps 3 to 5 are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Working agreement](centralized-workflow.md#file-working-agreementmd)
 - [pre-push hook](centralized-workflow/pre-push): runs `./check` and stops the push if it fails. It tests your working copy, so commit or set aside other edits first. `git push --no-verify` skips it.
 

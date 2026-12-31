@@ -47,6 +47,8 @@ This kit starts the [Incident Command System for software incidents](../processe
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Roles and declaration](incident-command-system-for-software-incidents.md#file-rolesmd): when to declare and who does what.
 - [Incident document](incident-command-system-for-software-incidents.md#file-incident-documentmd): status, roles, changes and timeline.
 - [Handoff](incident-command-system-for-software-incidents.md#file-handoffmd): what the next commander is told and answers.

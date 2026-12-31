@@ -38,6 +38,8 @@ This kit is for a pilot on one product or subsystem. The [set-based concurrent e
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Set sheet](set-based-concurrent-engineering.md#file-set-sheetmd): targets, designs and open questions.
 - [Integration event run sheet](set-based-concurrent-engineering.md#file-integration-eventmd): what to bring and what to decide.
 - [Removal log](set-based-concurrent-engineering.md#file-removal-logmd): each removed design and the fact that removed it.

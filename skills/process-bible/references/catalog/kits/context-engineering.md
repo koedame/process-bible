@@ -43,6 +43,8 @@ Birgitta Böckeler advises building up rules gradually. A 2026 study found that 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [instructions.md](context-engineering.md#file-instructionsmd): commands, what the code cannot show and pointers to scoped rules.
 - [context-log.md](context-engineering.md#file-context-logmd): what was missing, what you added and whether it changed the result.
 

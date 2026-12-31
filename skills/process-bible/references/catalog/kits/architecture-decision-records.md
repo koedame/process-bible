@@ -38,6 +38,8 @@ Steps 2 and 4 are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Record template](architecture-decision-records.md#file-templatemd): the five parts, with what goes in each.
 - [First record](architecture-decision-records.md#file-0001-record-architecture-decisionsmd): the decision to keep records.
 

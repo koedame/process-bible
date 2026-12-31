@@ -40,6 +40,8 @@ The Kaizen Institute describes involving every person, looking at the problem wh
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Improvement board](kaizen.md#file-boardmd): problems, trials, standards and later checks.
 - [Change card](kaizen.md#file-change-cardmd): one change from problem to check.
 

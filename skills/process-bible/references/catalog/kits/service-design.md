@@ -39,6 +39,8 @@ In one health system, staff who had not helped design a change quickly criticize
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layouts and questions in these templates are ours.
 
 - [Brief](service-design.md#file-briefmd): task, people and limits.

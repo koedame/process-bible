@@ -41,6 +41,8 @@ This kit starts [evolutionary prototyping](../processes/evolutionary-prototyping
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Prototype charter](evolutionary-prototyping.md#file-chartermd)
 - [Kept-code checklist](evolutionary-prototyping.md#file-kept-code-checklistmd)
 - [Trial notes](evolutionary-prototyping.md#file-trial-notesmd)

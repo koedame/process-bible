@@ -143,7 +143,7 @@ export function llmsText(data) {
     '',
     `> ${data.description}`,
     '',
-    'Each claim cites a public source or is marked "Our reading". Every page below is Markdown. Process pages carry structured frontmatter: the problems each one solves and does not solve, its relations and its sources. Text and figures are CC BY 4.0.',
+    'Each claim cites a public source or is marked "Our reading". Every page below is Markdown. Process pages carry structured frontmatter: the problems each one solves and does not solve, its relations and its sources. Text and figures are CC BY 4.0, except the template files of the starter kits, which are MIT.',
     '',
     '## Start here',
     '',

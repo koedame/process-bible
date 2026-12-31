@@ -38,6 +38,8 @@ This kit starts [Acceptance Test-Driven Development](../processes/acceptance-tes
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Acceptance test sheet](acceptance-test-driven-development.md#file-acceptance-testsmd): the story, its rules, examples, results and who agreed.
 
 ## Signs it is working, signs it is not

@@ -50,6 +50,8 @@ Run one-week iterations, so that two of them fit.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Story card](planning-game.md#file-story-cardmd)
 - [Release plan](planning-game.md#file-release-planmd): the chosen stories, the speed and the date.
 - [Iteration plan](planning-game.md#file-iteration-planmd): stories, tasks, the limit and what was put off.

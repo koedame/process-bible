@@ -41,6 +41,8 @@ A thesis describes these parts: estimates cut to even odds, a chain that counts 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Task list](critical-chain-project-management.md#file-task-listmd): tasks, estimates, resources and chain.
 - [Buffer report](critical-chain-project-management.md#file-buffer-reportmd): use of each buffer against progress.
 

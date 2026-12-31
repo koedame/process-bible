@@ -40,6 +40,8 @@ Steps 1 and 4 follow Wells, and steps 2 and 3 are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [stories.csv](release-planning/stories.csv): story, estimate, order and release.
 - [meeting.md](release-planning.md#file-meetingmd): the meeting, in order.
 - [release-plan.md](release-planning.md#file-release-planmd): the plan and its history.

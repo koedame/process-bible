@@ -47,6 +47,8 @@ Writing the test first in step 4 and the one-day limit in step 5 come from Don W
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Story card](extreme-programming.md#file-storymd)
 - [Working agreement](extreme-programming.md#file-working-agreementmd): Beck's XP has rules the team may change, if it agrees on the change and assesses its effects.
 - [CI workflow](extreme-programming/xp-ci.yml): runs `test.sh` on each push and pull request.

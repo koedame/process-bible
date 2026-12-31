@@ -45,6 +45,8 @@ Woody Zuill describes the whole team sharing one task, one time, one room and on
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Working agreement](mob-programming.md#file-agreementmd)
 - [Session sheet](mob-programming.md#file-sessionmd): the item, the turn order and the look back.
 

@@ -34,7 +34,7 @@ We are five people, and every release brings new bugs. What should we change?
 
 The skill carries the lists of processes, problems and situations, one card per process, the comparison, combination
 and tool pages and the starter kits, so it also works without network access. The skill files are released under
-the MIT License.
+the MIT License, and so are the template files of the starter kits, both in the skill and on this site.
 
 ### Get newer pages
 

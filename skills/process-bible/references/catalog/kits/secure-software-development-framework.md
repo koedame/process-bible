@@ -37,6 +37,8 @@ Step 2 follows what NIST's document says about sharing tasks with providers, and
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Worksheet](secure-software-development-framework.md#file-worksheetmd): the four groups, applicability, evidence and owner.
 - [Gap plan](secure-software-development-framework.md#file-gap-planmd): the few gaps you will close first.
 

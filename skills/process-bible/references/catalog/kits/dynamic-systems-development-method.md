@@ -45,6 +45,8 @@ This kit starts the core of the [Dynamic Systems Development Method](../processe
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Feasibility questions](dynamic-systems-development-method.md#file-feasibilitymd)
 - [MoSCoW priority list](dynamic-systems-development-method.md#file-requirementsmd)
 - [Timebox sheet](dynamic-systems-development-method.md#file-timeboxmd)

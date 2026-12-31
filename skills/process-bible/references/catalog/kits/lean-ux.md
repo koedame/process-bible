@@ -40,6 +40,8 @@ Steps 3 to 5 are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [canvas.md](lean-ux.md#file-canvasmd): the eight boxes.
 - [experiment.md](lean-ux.md#file-experimentmd): one hypothesis and its test.
 

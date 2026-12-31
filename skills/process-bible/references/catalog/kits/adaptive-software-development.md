@@ -44,6 +44,8 @@ At the end of the cycle, hold the review with customers, then replan the remaini
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Mission](adaptive-software-development.md#file-missionmd): the purpose, the end and what is outside it.
 - [Cycle plan](adaptive-software-development.md#file-cycle-planmd): the cycles, their objectives and components.
 - [Cycle review](adaptive-software-development.md#file-cycle-reviewmd): what was shown, what was learned and what changes.

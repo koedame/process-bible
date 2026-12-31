@@ -49,6 +49,8 @@ This kit starts [MLOps](../processes/mlops.md) around one model. The order follo
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Run record](mlops.md#file-run-recordmd): data, code, settings and results of one training run.
 - [Monitoring sheet](mlops.md#file-monitoringmd): the measure, segments, thresholds and who acts.
 - [promotion-check.py](mlops/promotion-check.py): compares a candidate with the current model, segment by segment. It needs Python 3 and no packages.

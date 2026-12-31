@@ -42,6 +42,8 @@ Step 2 applies a Scrum Guide rule: an item that misses the Definition of Done ca
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Definition of Done](definition-of-done.md#file-definition-of-donemd)
 - [Pull request template](definition-of-done.md#file-pull_request_templatemd)
 - [Check workflow](definition-of-done/done-check.yml) for GitHub Actions; it belongs in `.github/workflows/`.

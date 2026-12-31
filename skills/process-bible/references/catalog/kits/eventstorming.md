@@ -53,6 +53,8 @@ Two things to watch come from field reports. If people start solving a problem i
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layouts, the times and the facilitator's lines in these templates are ours.
 
 - [Invitation sheet](eventstorming.md#file-invitationmd): goal, participants and room.

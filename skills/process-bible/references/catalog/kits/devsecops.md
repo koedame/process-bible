@@ -38,6 +38,8 @@ The three kinds of analysis in step 3 are NIST's. Steps 4 and 5 draw on a 2021 r
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Pipeline check map](devsecops.md#file-check-mapmd): each stage, its check and who reads it.
 - [Finding rules](devsecops.md#file-finding-rulesmd): severity, deadlines and exceptions.
 

@@ -39,6 +39,8 @@ Steps 1 and 4 are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [box.md](timeboxing.md#file-boxmd): goal, ranked work, definition of done and the end review.
 
 ## Signs it is working, signs it is not

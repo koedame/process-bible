@@ -41,6 +41,8 @@ This kit sets up [AI pair programming](../processes/ai-pair-programming.md) for 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [session.md](ai-pair-programming.md#file-sessionmd): goal, small steps and notes for one session.
 - [before-commit.md](ai-pair-programming.md#file-before-commitmd): what to check before keeping a change.
 

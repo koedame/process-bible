@@ -38,6 +38,8 @@ This kit runs a cut-down first round of [Contextual Design](../processes/context
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layouts and wording in these templates are ours.
 
 - [Visit guide](contextual-design.md#file-visitmd)

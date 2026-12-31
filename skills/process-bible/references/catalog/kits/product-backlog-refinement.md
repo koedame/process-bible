@@ -37,6 +37,8 @@ Our reading: use these two weeks to find out how much refinement your team needs
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Item template](product-backlog-refinement.md#file-item-templatemd)
 - [Session guide](product-backlog-refinement.md#file-session-guidemd)
 

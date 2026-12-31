@@ -37,6 +37,8 @@ Wardley's steps run from user need to action. **Our reading:** get as far as a c
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Map sheet](wardley-mapping.md#file-map-sheetmd): the user need, components, dependencies, disputes and the chosen action.
 
 ## Signs it is working, signs it is not

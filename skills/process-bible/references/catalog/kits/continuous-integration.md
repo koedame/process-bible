@@ -37,6 +37,8 @@ Steps 2 and 3, and the first cut in step 1, follow Martin Fowler's article on th
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Check script](continuous-integration/check.sh): the one command that people and the server both run.
 - [GitHub Actions workflow](continuous-integration/ci.yml): runs it on pushes to main and on pull requests.
 - [Team rules](continuous-integration.md#file-working-agreementmd)

@@ -35,6 +35,8 @@ Google's guide to small changes is behind steps 2 and 3, including the rule that
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Pull request text for one layer](stacked-changes.md#file-stack-pull-requestmd)
 - [Stacking rules](stacked-changes.md#file-stacking-rulesmd)
 

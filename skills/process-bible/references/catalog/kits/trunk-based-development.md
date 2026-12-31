@@ -38,6 +38,8 @@ Apart from DORA's advice in step 4, these are our reading of the habits to settl
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Team rules](trunk-based-development.md#file-working-agreementmd)
 - [Workflow](trunk-based-development/ci.yml): the check on the trunk and on pull requests.
 - [Branch age script](trunk-based-development/branch-age.sh): each remote branch and how old its oldest unmerged commit is.

@@ -42,6 +42,8 @@ One plan that holds the whole scope, a stated horizon for detail, and a fixed ca
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Plan](rolling-wave-planning.md#file-planmd): the horizon, the detailed tasks, the later blocks and the handovers.
 - [Wave session](rolling-wave-planning.md#file-wave-sessionmd): 45 minutes to roll the horizon forward.
 

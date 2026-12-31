@@ -40,6 +40,8 @@ These steps are our reading too, apart from what a step says a named person does
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [decisions.md](noestimates.md#file-decisionsmd): what each estimate is used for today.
 - [throughput.csv](noestimates/throughput.csv): one row per week.
 - [forecast.md](noestimates.md#file-forecastmd): the arithmetic and a worked example. **Our reading:** the low and high method is ours.

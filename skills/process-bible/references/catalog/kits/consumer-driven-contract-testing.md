@@ -37,6 +37,8 @@ Step 3 deals with a problem that Pact's documentation describes and answers with
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Agreement](consumer-driven-contract-testing.md#file-agreementmd): who writes, where files live and how they change.
 - [Expectation file](consumer-driven-contract-testing/orders.json): one request and the parts of the response the consumer reads.
 - [Provider test](consumer-driven-contract-testing/test_contracts.py): checks status and field types; extra fields pass.

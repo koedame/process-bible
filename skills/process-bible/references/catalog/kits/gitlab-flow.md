@@ -45,6 +45,8 @@ Steps 2 to 5 follow GitLab's 2014 text. Step 1, and rehearsing the fix in step 4
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [.gitlab-ci.yml](gitlab-flow/gitlab-ci.yml): tests merge requests and the long-lived branches.
 - [Merge request template](gitlab-flow.md#file-merge_request_templatemd)
 - [Runbook](gitlab-flow.md#file-runbookmd): promotion, release branches and fixes.

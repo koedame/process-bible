@@ -48,6 +48,8 @@ This kit starts [agentic engineering](../processes/agentic-engineering.md) in on
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [AGENTS.md](agentic-engineering.md#file-agentsmd): commands, limits and what has been learned.
 - [Task brief](agentic-engineering.md#file-taskmd): what to change, what not to touch and how to check it.
 - [Pre-commit checklist](agentic-engineering.md#file-before-commitmd): what the person reads before the commit.

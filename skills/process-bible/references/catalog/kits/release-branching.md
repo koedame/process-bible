@@ -36,6 +36,8 @@ The order of fixes in step 1 is the site's advice. Steps 2 and 3 are our reading
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Runbook](release-branching.md#file-runbookmd): the Git commands for tagging, branching, fixing and retiring.
 - [Branch register](release-branching.md#file-registermd)
 - [Pull request template](release-branching.md#file-pull_request_templatemd)

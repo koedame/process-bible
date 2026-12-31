@@ -45,6 +45,8 @@ The NASA handbook asks for the path to be found again after each update and comp
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Activity table](critical-path-method/activities.csv): six example activities with both passes worked. `B` can slip one day; the others set the date of day 13.
 - [Update log](critical-path-method.md#file-update-logmd): the end date, the path and what changed.
 

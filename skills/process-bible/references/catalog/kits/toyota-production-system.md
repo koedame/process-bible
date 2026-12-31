@@ -42,6 +42,8 @@ Toyota describes work that stops when something is abnormal, and a preceding pro
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Standard work sheet](toyota-production-system.md#file-standard-workmd): the steps, the check and the stock limit.
 - [Stop rule](toyota-production-system.md#file-stop-rulemd): what is abnormal and who answers.
 - [Stop log](toyota-production-system.md#file-stop-logmd): each stop, its cause and the change.

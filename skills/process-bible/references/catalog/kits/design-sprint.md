@@ -41,6 +41,8 @@ Follow [week.md](design-sprint.md#file-weekmd). In order:
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the wording of the interview script and the checklist is ours, not the authors'.
 
 - [week.md](design-sprint.md#file-weekmd): each day's output as a checklist.

@@ -43,6 +43,8 @@ This kit starts the [W-model](../processes/w-model.md) on one project: test work
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Test design sheet](w-model.md#file-test-design-sheetmd)
 - [Findings log](w-model.md#file-findings-logmd)
 

@@ -37,6 +37,8 @@ Steps 1 to 3 follow Jonathan Bach's article. The review after about ten sessions
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Charter list](session-based-test-management.md#file-chartersmd)
 - [Session sheet](session-based-test-management.md#file-session-sheetmd): charter, tester, start, time split, notes, bugs and issues.
 - [Debriefing agenda](session-based-test-management.md#file-debriefmd)

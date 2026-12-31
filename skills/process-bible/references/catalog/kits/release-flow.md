@@ -35,6 +35,8 @@ One protected main branch, short topic branches merged by pull request, a `relea
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Release runbook](release-flow.md#file-release-runbookmd): cutting, deploying, fixing and retiring a release branch.
 - [Pull request template](release-flow.md#file-pull_request_templatemd): asks whether a change must also reach the running release.
 

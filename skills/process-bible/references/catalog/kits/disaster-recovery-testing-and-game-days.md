@@ -41,6 +41,8 @@ A role-play about one failure, a short debrief and actions with owners. NIST cal
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Role-play](disaster-recovery-testing-and-game-days.md#file-role-playmd): the game master's sheet for one hour.
 - [Exercise plan](disaster-recovery-testing-and-game-days.md#file-exercise-planmd): scenario, expected effect, way back and approval.
 - [After action report](disaster-recovery-testing-and-game-days.md#file-after-action-reportmd): what happened and who does what next.

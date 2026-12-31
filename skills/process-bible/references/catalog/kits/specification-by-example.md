@@ -38,6 +38,8 @@ This kit starts [Specification by Example](../processes/specification-by-example
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Specification](specification-by-example.md#file-specificationmd): goal, scope, rules, key examples and the last check.
 
 ## Signs it is working, signs it is not

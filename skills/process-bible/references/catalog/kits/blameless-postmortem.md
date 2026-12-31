@@ -42,6 +42,8 @@ Google's chapter says reviews cost time and effort and advises a trial period. *
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Postmortem](blameless-postmortem.md#file-postmortemmd): the record, from impact to follow-ups.
 - [Facilitator's guide](blameless-postmortem.md#file-discussion-guidemd): the opening words and the questions.
 

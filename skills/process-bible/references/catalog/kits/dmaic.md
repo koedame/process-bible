@@ -45,6 +45,8 @@ After that, confirm root causes with data, try solutions, assess the result, and
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Charter](dmaic.md#file-chartermd): problem, goal, scope and people.
 - [Measurement plan](dmaic.md#file-measurement-planmd): the defect, the data and the baseline.
 - [Control plan](dmaic.md#file-control-planmd): what is checked after the change and what happens then.

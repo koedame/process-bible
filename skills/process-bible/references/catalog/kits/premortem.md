@@ -42,6 +42,8 @@ A UK digital health team reports that it ran out of time before assigning owners
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Run sheet](premortem.md#file-run-sheetmd): timings and the words that set the exercise.
 - [Risk sheet](premortem.md#file-risksmd): failure, causes, the decisions behind them and actions.
 

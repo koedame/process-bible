@@ -42,6 +42,8 @@ GitHub describes four phases, Specify, Plan, Tasks and Implement, with a check b
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [spec.md](spec-driven-development.md#file-specmd): behavior, acceptance lines and open points.
 - [plan.md](spec-driven-development.md#file-planmd): how it will be built.
 - [tasks.md](spec-driven-development.md#file-tasksmd): the steps and how each is checked.

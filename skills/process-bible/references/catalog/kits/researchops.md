@@ -37,6 +37,8 @@ NN/g is behind the early look at participants in step 2 and the users' help in s
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Consent and data handling](researchops.md#file-consent-and-datamd): the headings your text needs.
 - [Participant register](researchops.md#file-participantsmd)
 - [Study checklist](researchops.md#file-study-checklistmd): before, during and after.

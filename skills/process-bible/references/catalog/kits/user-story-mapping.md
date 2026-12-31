@@ -40,6 +40,8 @@ Steps 1 and 2 follow the Story Map Concepts quick reference, and steps 3 and 4 J
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Product brief](user-story-mapping.md#file-briefmd)
 - [Session guide](user-story-mapping.md#file-session-guidemd)
 - [Story map](user-story-mapping.md#file-story-mapmd)

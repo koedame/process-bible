@@ -42,6 +42,8 @@ Two reviews of healthcare projects found that many did not document repeated cyc
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [cycle.md](pdca-pdsa-cycle.md#file-cyclemd): aim, measure, prediction, results and decision.
 - [data.csv](pdca-pdsa-cycle/data.csv): one measurement per row.
 

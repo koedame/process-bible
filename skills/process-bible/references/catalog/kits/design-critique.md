@@ -39,6 +39,8 @@ Step 1 follows a post from the UK Government Digital Service, and steps 2 and 3 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Critique request](design-critique.md#file-requestmd): users, objective, stage and the feedback wanted.
 - [Run sheet](design-critique.md#file-run-sheetmd): a 30-minute session, step by step.
 - [Notes](design-critique.md#file-notesmd): observations, open questions and actions.

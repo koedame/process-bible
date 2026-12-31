@@ -39,6 +39,8 @@ Ask whether cause and effect are evident, can be found by analysis, or show only
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Decision sheet](cynefin-framework.md#file-decision-sheetmd): the domains, the parts of one decision and what was learned.
 
 ## Signs it is working, signs it is not

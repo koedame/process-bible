@@ -42,6 +42,8 @@ An agreed availability target, a measure of the time spent on operations work, a
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Service sheet](site-reliability-engineering.md#file-service-sheetmd): indicator, target and agreement.
 - [Time log](site-reliability-engineering.md#file-time-logmd): operations work and engineering work by week.
 - [Postmortem](site-reliability-engineering.md#file-postmortemmd): what happened and what changes.

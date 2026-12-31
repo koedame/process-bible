@@ -37,6 +37,8 @@ A map of the current state with waits, a drawing of the state you want, and a pl
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Data sheet](value-stream-mapping.md#file-data-sheetmd): one row for each step, with work and wait time.
 - [Session run sheet](value-stream-mapping.md#file-sessionmd): the order of the mapping session.
 - [Improvement plan](value-stream-mapping.md#file-improvement-planmd): one constraint, one change and its measure.

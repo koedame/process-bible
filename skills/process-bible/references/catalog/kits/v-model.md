@@ -45,6 +45,8 @@ This kit starts the [V-model](../processes/v-model.md) on one project. The page 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Level sheet](v-model.md#file-level-sheetmd): requirements and their checks for one level.
 - [Gate record](v-model.md#file-gate-recordmd): what was approved, by whom, and what goes back.
 - [Trace table](v-model.md#file-trace-tablemd): needs to requirements to checks to results.

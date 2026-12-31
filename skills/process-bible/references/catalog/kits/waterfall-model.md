@@ -44,6 +44,8 @@ This kit starts the [waterfall model](../processes/waterfall-model.md) on one pr
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Stage plan](waterfall-model.md#file-stage-planmd)
 - [Review record](waterfall-model.md#file-review-recordmd)
 - [Change record](waterfall-model.md#file-change-recordmd)

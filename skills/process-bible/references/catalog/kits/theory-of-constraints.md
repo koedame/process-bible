@@ -41,6 +41,8 @@ Identify the constraint, exploit it, subordinate the rest to it, elevate it, and
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Constraint sheet](theory-of-constraints.md#file-constraint-sheetmd): the goal and the five steps.
 - [Queue log](theory-of-constraints.md#file-queue-logmd): waiting items by step and day.
 

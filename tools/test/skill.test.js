@@ -4,6 +4,7 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, symli
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
+import { TEMPLATE_LICENSE } from '../lib/schema.js';
 import { checkSkill, skillFiles, writeCatalog } from '../lib/skill.js';
 import { catalog, edit, tempDir, validBundle, write, read } from './helpers.js';
 
@@ -259,6 +260,7 @@ Copy [the board](kanban-method/board.md) and [the log](kanban-method/flow-log.cs
   write(r.bundle, 'start/kanban-method/flow-log.csv', 'item,started\n');
   assert.match(skillFile(r.root, 'references/catalog/processes/kanban-method.md'), /Starter kit: \[Start Kanban\]\(\.\.\/kits\/kanban-method\.md\)/);
   const kit = skillFile(r.root, 'references/catalog/kits/kanban-method.md');
+  assert.ok(kit.includes(`## Templates\n\n${TEMPLATE_LICENSE}\n\n`), kit);
   assert.match(kit, /\[the page\]\(\.\.\/processes\/kanban-method\.md\)/);
   assert.match(kit, /\[the problem\]\(https:\/\/process-bible\.koeda\.me\/problems\/too-much-wip\.md\)/);
   assert.match(kit, /\[the board\]\(kanban-method\.md#file-boardmd\)/);

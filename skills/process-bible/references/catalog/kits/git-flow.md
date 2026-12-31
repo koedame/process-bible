@@ -40,6 +40,8 @@ The branch moves in steps 1, 3 and 4 follow Vincent Driessen's model. The limit 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Runbook](git-flow.md#file-runbookmd): commands for features, releases and hotfixes.
 - [Pull request template](git-flow.md#file-pull_request_templatemd): asks for the target branch.
 - [Workflow](git-flow/ci.yml): runs the check on every branch the model uses.

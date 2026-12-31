@@ -41,6 +41,8 @@ Write a test for the next piece of behavior, see it fail, write code until it pa
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Test list](test-driven-development.md#file-test-listmd): cases, the one in hand and what you noticed.
 - [Agent instructions](test-driven-development.md#file-agent-instructionsmd): the cycle as rules for a coding agent.
 

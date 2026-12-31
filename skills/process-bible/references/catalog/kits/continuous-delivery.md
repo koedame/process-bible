@@ -37,6 +37,8 @@ Step 3 is Martin Fowler's test. The other steps are our reading.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Releasability checklist](continuous-delivery.md#file-releasabilitymd)
 - [Release workflow](continuous-delivery/release.yml): a person picks a passed build.
 - [Release log](continuous-delivery.md#file-release-logmd)

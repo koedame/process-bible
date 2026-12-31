@@ -35,6 +35,8 @@ A branch for each feature, a merge into the main line only when the work is comp
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Working agreement](feature-branch-workflow.md#file-branchingmd)
 - [Pull request template](feature-branch-workflow.md#file-pull_request_templatemd)
 - [branch-age.sh](feature-branch-workflow/branch-age.sh): unmerged branches on `origin`, oldest first. It assumes the main line is `main`. A branch merged by squash stays listed until it is deleted.

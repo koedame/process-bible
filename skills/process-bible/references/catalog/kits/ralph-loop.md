@@ -41,6 +41,8 @@ Huntley's loop is `while :; do cat PROMPT.md | claude-code ; done`: the same pro
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [PROMPT.md](ralph-loop.md#file-promptmd): the instructions every pass reads.
 - [PLAN.md](ralph-loop.md#file-planmd): open and done items.
 - [loop.sh](ralph-loop/loop.sh): runs a fixed number of passes and stops when the agent command exits with an error. A failing check inside a pass does not stop it.

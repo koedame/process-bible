@@ -49,6 +49,8 @@ The 2005 paper says the Final Security Review is not simply pass or fail. **Our 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Security standards for a release](microsoft-security-development-lifecycle.md#file-security-standardsmd): what blocks a release and who decides.
 - [Release review](microsoft-security-development-lifecycle.md#file-release-reviewmd): the sheet the reviewer fills in.
 - [Threat model sheet](threat-modeling.md#file-threat-modelmd): shared with the threat modeling kit.

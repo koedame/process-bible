@@ -40,6 +40,8 @@ The events, the Executive Action Team and the four metrics come from the Scrum@S
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 **Our reading:** the layout of these files, including their columns and agendas, is ours.
 
 - [Scaled Daily Scrum](scrum-at-scale.md#file-scaled-daily-scrummd): the fifteen minutes.

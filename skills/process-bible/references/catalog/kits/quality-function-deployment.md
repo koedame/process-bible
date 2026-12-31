@@ -42,6 +42,8 @@ The order below follows the outline of Blitz QFD on the method's page.
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Visit notes](quality-function-deployment.md#file-visit-notesmd): goals, segment, observations and the needs drawn from them.
 - [Maximum Value table](quality-function-deployment/maximum-value-table.csv): one row per top need, with its target, part, test and owner. The rows are examples to delete.
 

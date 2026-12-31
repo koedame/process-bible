@@ -40,6 +40,8 @@ At the end of the quarter, grade each key result. The guide puts the sweet spot 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [OKR sheet](okr.md#file-okrsmd): objectives, key results, links upward and final grades.
 - [Check-in](okr.md#file-check-inmd): 30 minutes on the numbers, not a task report.
 

@@ -43,6 +43,8 @@ One service, one environment, one store, one agent. A pipeline that pushes and n
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Store README](gitops.md#file-state-store-readmemd): layout and rules of the desired state.
 - [Agent decisions](gitops.md#file-agent-decisionsmd): failure, drift, pause and secrets.
 - [Emergency change](gitops.md#file-emergency-changemd): the steps when waiting for review is not possible.

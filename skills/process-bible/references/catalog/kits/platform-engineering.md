@@ -47,6 +47,8 @@ The white paper notes that the thinnest viable platform can be a wiki page that 
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Developer interview sheet](platform-engineering.md#file-developer-interviewmd): questions about the last time, not about wishes.
 - [Platform page](platform-engineering.md#file-platform-pagemd): the thinnest platform, one page that lists what exists and how to get it.
 - [Golden path](platform-engineering.md#file-golden-pathmd): one common task from start to checked result.

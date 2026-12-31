@@ -6,8 +6,13 @@ Copyright (c) 2026 koedame
 
 Attribution: "Process Bible" by koedame, https://process-bible.koeda.me
 
+The template files of the starter kits, which are the files in the folders under
+bundle/en/start/ (for example bundle/en/start/scrum/product-backlog.md), are not
+covered by this file. They are released under the MIT License; see LICENSE. The
+text of the kit pages (bundle/en/start/<name>.md) is covered by this file.
+
 The skill files distributed from the site, and the code in this repository, are
-not covered by this file; see LICENSE (MIT).
+not covered by this file either; see LICENSE (MIT).
 Quotations and the names of processes, books and products belong to their
 respective owners and are not relicensed here.
 

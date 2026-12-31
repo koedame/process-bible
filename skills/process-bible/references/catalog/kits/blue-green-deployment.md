@@ -40,6 +40,8 @@ Steps 1, 4 and 5 follow Martin Fowler's description of the pattern. The rehearsa
 
 ## Templates
 
+The template files of the starter kits are released under the [MIT License](https://github.com/koedame/process-bible/blob/main/LICENSE). The text of the kit pages is licensed under CC BY 4.0.
+
 - [Switch runbook](blue-green-deployment.md#file-switch-runbookmd): state list, checks, switch, way back.
 - [Schema change sheet](blue-green-deployment.md#file-schema-changemd): three separate releases for one change.
 
